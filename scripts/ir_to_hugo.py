@@ -92,12 +92,16 @@ def extract_title(blocks, meta, category, slug):
     first one is reliably the kanda/parva's own name: \\chapt{बालकाण्डः} or
     \\part{आदिपर्व}, immediately followed by the first chapter's heading with
     nothing in between; verified against the real corpus, not assumed) ->
-    wiki_title -> humanized slug."""
+    an opening \\dnsub -> wiki_title -> humanized slug."""
     if (category, slug) in TITLE_OVERRIDES:
         return TITLE_OVERRIDES[(category, slug)], blocks
     headings = [b for b in blocks if b["type"] == "heading"]
     if headings:
         return headings[0]["text"], blocks
+    # no heading, but the text opens with a \dnsub (a short piece set under
+    # another in the book, like the grahaṇa ślokas): its Devanagari name
+    if blocks and blocks[0]["type"] == "subheading":
+        return blocks[0]["text"], blocks
     if meta.get("wiki_title"):
         return meta["wiki_title"], blocks
     return slug.replace("-", " ").title(), blocks
@@ -107,6 +111,14 @@ def is_blank_verse(block):
     if block["type"] != "verse-4-plain":
         return False
     return all(not line["text"].strip() for line in block["lines"])
+
+
+def is_verse_tail(block):
+    """A verse block ending in a single danda (\\onelineshloka* after an
+    uvaca, say) is the rest of a verse, not a verse: the numbering runs on
+    past it, so it is not counted."""
+    lines = block.get("lines") or []
+    return bool(lines) and lines[-1].get("ending") == "danda"
 
 
 def drop_blank_verses(blocks):
@@ -357,7 +369,7 @@ def render_body(blocks, stotra_type=None, source_file=None, pdf_repo=DEFAULT_PDF
 
 def build_front_matter(ir, title):
     meta = dict(ir["meta"])
-    verse_count = sum(1 for b in ir["blocks"] if b["type"].startswith("verse-")) - sum(
+    verse_count = sum(1 for b in ir["blocks"] if b["type"].startswith("verse-") and not is_verse_tail(b)) - sum(
         1 for b in ir["blocks"] if is_blank_verse(b)
     )
 

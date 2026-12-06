@@ -479,14 +479,26 @@ def strip_comments_and_extract_meta(text):
             i += 1
         body_lines.append("".join(out))
 
+    # "% key: value"; an indented line ("%   more text") continues the
+    # previous key's value, so a long value can wrap without a colon in its
+    # continuation being read as a key of its own.
     meta = {}
+    key = None
     for ml in meta_lines:
         s = ml.strip()
         if s.startswith("%"):
-            s = s[1:].strip()
+            s = s[1:]
+        indented = len(s) - len(s.lstrip()) >= 2
+        s = s.strip()
+        if not s:
+            continue
+        if key is not None and indented:
+            meta[key] = (meta[key] + " " + s).strip()
+            continue
         if ":" in s:
             k, v = s.split(":", 1)
-            meta[k.strip()] = v.strip()
+            key = k.strip()
+            meta[key] = v.strip()
     return "\n".join(body_lines), meta
 
 
