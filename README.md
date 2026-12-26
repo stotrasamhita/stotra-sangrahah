@@ -8,21 +8,32 @@ This repository is the LaTeX source behind [stotrasamhita.github.io](https://sto
 
 The texts are organised at three levels:
 
-- **The full book** — `shloka.tex` and its variants (below), which pull together essentially every stotra in the repository into one volume, `स्तोत्रसङ्ग्रहः`.
+- **Two books** — `स्तोत्रसङ्ग्रहः` (`shloka.tex`), the original handy collection, and `स्तोत्रमहोदधिः` (`stotramahodadhi.tex`), which pulls together essentially every stotra in the repository.
 - **Themed compilations** — `compilations/`, smaller standalone booklets built around a festival, a practice, or a purpose (Navarātri, daily recitation, a children's primer, and so on).
-- **Individual stotras** — `stotras/`, the underlying `.tex` source for each hymn, one file per stotra, organised by deity. These are the building blocks that both the full book and the compilations `\input{}`. Pre-built single-stotra PDFs (handy for sharing or printing just one hymn) live alongside in `stotras-pdf/`, `stotras-kindle-pdf/`, and `stotras-kindle-scribe-pdf/`, mirroring the same deity-wise folder structure.
+- **Individual stotras** — `stotras/`, the underlying `.tex` source for each hymn, one file per stotra, organised by deity. These are the building blocks that both books and the compilations `\input{}`. Pre-built single-stotra PDFs (handy for sharing or printing just one hymn) live alongside in `stotras-pdf/`, `stotras-kindle-pdf/`, and `stotras-kindle-scribe-pdf/`, mirroring the same deity-wise folder structure.
 
 Most stotra texts were originally sourced from [sanskritdocuments.org](http://sanskritdocuments.org/) and [prapatti.com](http://prapatti.com/), then corrected and typeset over several editions.
 
-## The full book: format variants
+## The two books
 
-`shloka.tex` is the master document (it `\input`s `frontmatter.tex`, the prefaces, and `stotras.tex`, which in turn pulls in every stotra under `stotras/`). It is built in several page-size variants, one `.tex`/`.pdf` pair each, since a layout that works on a phone screen doesn't work on a printed page:
+| Book | Master file | List of stotras | What goes in |
+|---|---|---|---|
+| `स्तोत्रसङ्ग्रहः` (revised edition) | `shloka.tex` | `stotras-sangrahah.tex` | A **closed list**, based on the third edition (December 27, 2013) with a few later favourites; about 490 pages |
+| `स्तोत्रमहोदधिः` | `stotramahodadhi.tex` | `stotras.tex` | Everything; about 720 pages, and growing |
+
+**New stotras are added to `stotras.tex` only.** Do not add them to `stotras-sangrahah.tex`: that book is meant to stay small. Text corrections are made in the files under `stotras/`, and so reach both books.
+
+Both books share `preamble.tex` and `frontmatter.tex`. The `stotramahodadhi*.tex` files define the title and preface (`\booktitle`, `\booksubtitle`, `\bookprefaces`) before they input `frontmatter.tex`; without those, it gives the `स्तोत्रसङ्ग्रहः` title and its four prefaces.
+
+### Format variants
+
+Each book is built in several page-size variants, one `.tex`/`.pdf` pair each, since a layout that works on a phone screen doesn't work on a printed page. `स्तोत्रमहोदधिः` has the same variants under the same suffixes (`stotramahodadhi-print.tex`, `-kindle.tex`, `-kindle-scribe.tex`), except 6×9:
 
 | Source | Output | Trim size | Notes |
 |---|---|---|---|
 | `shloka.tex` | [📄 `shloka.pdf`](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/shloka.pdf) | 148×210 mm (A5-ish) | Default digital edition |
 | `shloka-print.tex` | [📄 `shloka-print.pdf`](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/shloka-print.pdf) | 148×210 mm | Same size, with wider gutter margins for physical binding |
-| `shloka-6x9.tex` | [📄 `shloka-6x9.pdf`](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/shloka-6x9.pdf) | 6×9 in | US trade paperback trim size |
+| `shloka-6x9.tex` | [📄 `shloka-6x9.pdf`](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/shloka-6x9.pdf) | 6×9 in | US trade paperback trim size (the PDF was last built in 2018) |
 | `shloka-kindle.tex` | [📄 `shloka-kindle.pdf`](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/shloka-kindle.pdf) | 144×192 mm | Sized for Kindle paperback print-on-demand |
 | `shloka-kindle-scribe.tex` | [📄 `shloka-kindle-scribe.pdf`](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/shloka-kindle-scribe.pdf) | 192×254 mm, 2 columns | Larger page for the Kindle Scribe's screen |
 
@@ -50,6 +61,7 @@ To build a given edition, run XeLaTeX (ideally via `latexmk`) on the correspondi
 
 ```sh
 latexmk -xelatex shloka.tex          # default edition -> shloka.pdf
+latexmk -xelatex stotramahodadhi.tex # the full collection
 latexmk -xelatex shloka-6x9.tex      # 6x9in print edition
 latexmk -xelatex shloka-kindle.tex   # Kindle paperback edition
 ```
@@ -60,7 +72,7 @@ latexmk -xelatex shloka-kindle.tex   # Kindle paperback edition
 
 ## History and acknowledgements
 
-The prefaces to all three editions (`preface.tex`, `preface-1e.tex`, `preface-2e.tex`) open with the same invocation to the guru-paramparā — *sadāśiva-samārambhāṃ śaṅkarācārya-madhyamām / asmad-ācārya-paryantāṃ vande guru-paramparām* — and are signed by the author, Karthik Raman.
+The prefaces to the first three editions (`preface-1e.tex`, `preface-2e.tex`, `preface.tex`) open with the same invocation to the guru-paramparā — *sadāśiva-samārambhāṃ śaṅkarācārya-madhyamām / asmad-ācārya-paryantāṃ vande guru-paramparām* — and are signed by the author, Karthik Raman.
 
 The first edition (May 2008) describes the book's origin: it was primarily inspired by two things — the author's *thāthā's* (grandfather's) own handwritten collection of ślokas, made for his grandchildren, and the *mantrapushpam*, a compilation of Vedic mantras and stotras published by the Ramakrishna Mutt. The stated aim was simple: to gather stotras otherwise scattered across many separate books into one portable volume, entirely in Devanāgarī — the author notes having often had access to stotras only in Tamil script, and finding Devanāgarī "more conducive to correct pronunciation" — and simple enough that children could learn from it, singling out *Nāma Rāmāyaṇam* as one every child should be taught. The preface points to M. S. Subbulakshmi's renditions of many of these stotras as a model for both *bhakti* and correct pronunciation, while stressing that one's daily *nityakarma* — especially *sandhyāvandanam* — always takes precedence, quoting *vipro vṛkṣas tasya mūlaṃ ca sandhyā...* ("a brāhmaṇa is a tree, and sandhyā its root — protect the root, or neither branch nor leaf survives"). It closes by dedicating the book to Śrī Kṛṣṇa with the Gītā's own verse on offering all one's acts to him (*yat karoṣi yad aśnāsi...*, Bhagavad Gītā 9.27).
 
@@ -70,6 +82,8 @@ The second edition (February 2011) added several large stotras — *Saundarya La
 
 The (revised) third edition preface is shorter, noting the addition of more stotras — *Kāmākṣī Suprabhātam*, *Dakṣiṇāmūrti Aṣṭakam*, *Santāna-gopāla Stotram*, *Dāmodarāṣṭakam*, *Āpaduddhāraṇa Dvādaśa-mukha Hanumān Stotram*, *Ranganātha Gadyam*, and enough *śatanāma* (108-name) stotras that they were moved into a section of their own — and thanks **Sāketh** again, this time by name for proofreading the *Gakārādi Gaṇapati Sahasranāma Stotram* and for encoding many of the *aṣṭottara-śatanāma* stotras.
 
+The third edition is dated December 27, 2013. The book kept growing after that, to 730 pages by December 2026. It was then split in two: `स्तोत्रसङ्ग्रहः` went back to a list close to the third edition (`preface-revised.tex`), and the full collection became `स्तोत्रमहोदधिः` (`preface-mahodadhi.tex`).
+
 Typesetting relies heavily on XeLaTeX and the Sanskrit 2003 font, with LaTeX macros originally developed by H. L. Prasād, and early-edition encoding done with Itranslator 2003 and the Mudgala Sanskrit input method.
 
 ## Usage
@@ -78,9 +92,11 @@ The compiled book is offered for personal use and study. Please see the colophon
 
 ## 📑 Index
 
-**Jump to:** [What's here](#whats-here) · [Format variants](#the-full-book-format-variants) · [Thematic compilations](#thematic-compilations) · [Shared build assets](#shared-build-assets) · [Building](#building) · [History and acknowledgements](#history-and-acknowledgements) · [Usage](#usage)
+**Jump to:** [What's here](#whats-here) · [The two books](#the-two-books) · [Format variants](#format-variants) · [Thematic compilations](#thematic-compilations) · [Shared build assets](#shared-build-assets) · [Building](#building) · [History and acknowledgements](#history-and-acknowledgements) · [Usage](#usage)
 
 **All release PDFs:**
+
+**`स्तोत्रसङ्ग्रहः`**
 
 | Edition | PDF |
 |---|---|
@@ -89,6 +105,15 @@ The compiled book is offered for personal use and study. Please see the colophon
 | 6×9in trade paperback | [📄 shloka-6x9.pdf](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/shloka-6x9.pdf) |
 | Kindle | [📄 shloka-kindle.pdf](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/shloka-kindle.pdf) |
 | Kindle Scribe | [📄 shloka-kindle-scribe.pdf](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/shloka-kindle-scribe.pdf) |
+
+**`स्तोत्रमहोदधिः`**
+
+| Edition | PDF |
+|---|---|
+| Default digital | [📄 stotramahodadhi.pdf](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotramahodadhi.pdf) |
+| Print | [📄 stotramahodadhi-print.pdf](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotramahodadhi-print.pdf) |
+| Kindle | [📄 stotramahodadhi-kindle.pdf](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotramahodadhi-kindle.pdf) |
+| Kindle Scribe | [📄 stotramahodadhi-kindle-scribe.pdf](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotramahodadhi-kindle-scribe.pdf) |
 
 Thematic booklets, each with its own compiled PDFs: [compilations/](compilations/README.md#pdf-index) (9 booklets, 38 PDFs)
 

@@ -1,5 +1,17 @@
 % !TeX program = XeLaTeX
 % !TeX root = shloka.tex
+% Shared by स्तोत्रसङ्ग्रहः (shloka*.tex) and स्तोत्रमहोदधिः (stotramahodadhi*.tex).
+% The mahodadhi files define \booktitle, \booksubtitle and \bookprefaces before \input{frontmatter}.
+\providecommand{\booktitle}{स्तोत्रसङ्ग्रहः}
+\providecommand{\booksubtitle}{Revised Edition}
+\providecommand{\bookprefaces}{%
+\input{preface-1e}
+\clearemptydoublepage
+\input{preface-2e}
+\clearemptydoublepage
+\input{preface}
+\clearemptydoublepage
+\input{preface-revised}}
 \pagenumbering{Roman}
 \thispagestyle{empty}
 %\begin{titlepage}
@@ -10,7 +22,9 @@
 %\thispagestyle{empty}\clearpage
 \begin{titlepage}
 %\ThisCenterWallPaper{0.7}{ShriRama.jpg}
-\vspace*{6.5cm}\centerline{\font\x="Sanskrit 2003:script=deva,mapping=tex-text" at 64pt \x स्तोत्रसङ्ग्रहः}
+\vspace*{6.5cm}\centerline{\font\x="Sanskrit 2003:script=deva,mapping=tex-text" at 64pt \x \booktitle}
+
+\vfill\centerline{\Large\scshape \booksubtitle}\vspace*{1.5cm}
 \end{titlepage}
 \begin{center}
 \parbox{10cm}{
@@ -26,7 +40,7 @@ See also \url{http://stotrasamhita.github.io/about/}
 
 \vspace*{1cm}
 \begin{center}
-{\fontspec[Script=Devanagari]{Sanskrit 2003} स्तोत्रसङ्ग्रहः} is also available online (in PDF format) at: \\
+{\fontspec[Script=Devanagari]{Sanskrit 2003} \booktitle} is also available online (in PDF format) at: \\
 \url{http://stotrasamhita.github.io/}
 
 \vspace*{2cm}
@@ -52,10 +66,6 @@ See also \url{http://stotrasamhita.github.io/about/}
 \clearpage
 \thispagestyle{empty}
 \clearemptydoublepage
-\input{preface-1e}
-\clearemptydoublepage
-\input{preface-2e}
-\clearemptydoublepage
-\input{preface}
+\bookprefaces
 \newpage
 \clearemptydoublepage

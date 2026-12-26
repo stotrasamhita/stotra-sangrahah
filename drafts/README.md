@@ -1,12 +1,13 @@
 # drafts/
 
 Transcribed or newly sourced texts that have **not yet been proofread**. Nothing here is
-`\input` by the book (`stotras.tex`) or the compilations, and the website sync reads only
+`\input` by the books (`stotras.tex`, `stotras-sangrahah.tex`) or the compilations, and the website sync reads only
 `stotras/*/*.tex`, so files here are not published.
 
 **Promoting a file.** Proofread it against its source and resolve its `% ?` comments. Then
 move it to the right `stotras/<deity>/` folder, fix its `% !TeX root` line (`../../shloka.tex`)
-and add it to `stotras.tex` or a compilation.
+and add it to `stotras.tex` (the full list, for `स्तोत्रमहोदधिः`) or a compilation. The list for
+`स्तोत्रसङ्ग्रहः`, `stotras-sangrahah.tex`, is closed.
 
 Readings are as received or as printed, with no emending. Doubtful spots carry `% ?`
 comments, and variants are `%` comments under their verse.
