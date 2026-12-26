@@ -23,11 +23,11 @@ Most stotra texts were originally sourced from [sanskritdocuments.org](http://sa
 
 **New stotras are added to `stotras.tex` only.** Do not add them to `stotras-sangrahah.tex`: that book is meant to stay small. Text corrections are made in the files under `stotras/`, and so reach both books.
 
-Both books share `preamble.tex` and `frontmatter.tex`. The `stotramahodadhi*.tex` files define the title and preface (`\booktitle`, `\booksubtitle`, `\bookprefaces`) before they input `frontmatter.tex`; without those, it gives the `स्तोत्रसङ्ग्रहः` title and its four prefaces.
+Both books share `preamble.tex` and `frontmatter.tex`. The `stotramahodadhi*.tex` files (other than `-itihaasa`, which has its own title page and contents) define the title and preface (`\booktitle`, `\booksubtitle`, `\bookprefaces`) before they input `frontmatter.tex`; without those, it gives the `स्तोत्रसङ्ग्रहः` title and its four prefaces.
 
 ### Format variants
 
-Each book is built in several page-size variants, one `.tex`/`.pdf` pair each, since a layout that works on a phone screen doesn't work on a printed page. `स्तोत्रमहोदधिः` has the same variants under the same suffixes (`stotramahodadhi-print.tex`, `-kindle.tex`, `-kindle-scribe.tex`), except 6×9:
+Each book is built in several page-size variants, one `.tex`/`.pdf` pair each, since a layout that works on a phone screen doesn't work on a printed page. `स्तोत्रमहोदधिः` has print and Kindle variants under the same suffixes (`stotramahodadhi-print.tex`, `stotramahodadhi-kindle.tex`), but no 6×9. Its Kindle Scribe edition is `stotramahodadhi-itihaasa.tex`, in the ornate design of [itihaasa-styles](https://github.com/stotrasamhita/itihaasa-styles); keep that repository beside this one to build it. It takes its list from `stotras.tex`, like the other variants. The variants of `स्तोत्रसङ्ग्रहः`:
 
 | Source | Output | Trim size | Notes |
 |---|---|---|---|
@@ -62,6 +62,7 @@ To build a given edition, run XeLaTeX (ideally via `latexmk`) on the correspondi
 ```sh
 latexmk -xelatex shloka.tex          # default edition -> shloka.pdf
 latexmk -xelatex stotramahodadhi.tex # the full collection
+latexmk -xelatex stotramahodadhi-itihaasa.tex  # the same, ornate Kindle Scribe edition (needs ../itihaasa-styles)
 latexmk -xelatex shloka-6x9.tex      # 6x9in print edition
 latexmk -xelatex shloka-kindle.tex   # Kindle paperback edition
 ```
@@ -113,7 +114,7 @@ The compiled book is offered for personal use and study. Please see the colophon
 | Default digital | [📄 stotramahodadhi.pdf](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotramahodadhi.pdf) |
 | Print | [📄 stotramahodadhi-print.pdf](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotramahodadhi-print.pdf) |
 | Kindle | [📄 stotramahodadhi-kindle.pdf](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotramahodadhi-kindle.pdf) |
-| Kindle Scribe | [📄 stotramahodadhi-kindle-scribe.pdf](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotramahodadhi-kindle-scribe.pdf) |
+| Kindle Scribe (ornate) | [📄 stotramahodadhi-itihaasa.pdf](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/stotramahodadhi-itihaasa.pdf) |
 
 Thematic booklets, each with its own compiled PDFs: [compilations/](compilations/README.md#pdf-index) (9 booklets, 38 PDFs)
 

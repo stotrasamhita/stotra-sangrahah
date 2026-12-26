@@ -102,3 +102,6 @@ _build/
 ## Python:
 __pycache__/
 *.pyc
+
+## itihaasa-styles working copy of the file being read
+*-tagged.tmp

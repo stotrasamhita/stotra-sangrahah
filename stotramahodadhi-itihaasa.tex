@@ -1,0 +1,63 @@
+% !TeX program = XeLaTeX
+% Ornate Kindle Scribe edition. Design: ../itihaasa-styles/itihaasa.sty  Needs that repository beside this one. Build: latexmk -xelatex stotramahodadhi-itihaasa.tex
+% The list of stotras is read from stotras.tex (see \readlist below), so new stotras are added only there.
+\documentclass[oneside,12pt]{book}
+\usepackage{../itihaasa-styles/itihaasa}
+\usepackage{autocols}
+
+\ListSectionstrue    % contents by name; stotras follow on, and each group of stotras starts on a new page
+\setlength{\columnsep}{30pt}\setlength{\columnseprule}{1pt}    % as in preamble.tex
+\newcommand{\adjustShlokaSpaceSkip}{}    % used by VenkateshaPrapatti; needed only when it is set in columns
+
+\makeatletter
+% ---------- the preface sets its own fonts; keep this book's instead
+\newcommand{\preface}[2]{\clearpage\begingroup\thispagestyle{opening}\latinfont\fontsize{14.5}{19.5}\selectfont\color{black}\leftskip0pt\rightskip0pt\parfillskip0pt plus1fil\parskip6pt\emergencystretch3em
+  \let\\\@normalcr\renewcommand{\setmainfont}[2][]{}\renewcommand{\fontspec}[2][]{}\renewcommand{\scshape}{}%
+  \renewcommand{\chapter}[2][]{\phantomsection\pdfbookmark[0]{#2}{preface}{\centering\color{accent}\fontsize{29}{40}\selectfont ##2\par\vspace{4pt}\usebox{\kG}\par}\vspace{4mm}}\markright{\latinfont #2}\input{#1}\clearpage\endgroup}
+\newcommand{\colophonpage}{\clearpage\begingroup\thispagestyle{opening}\latinfont\fontsize{14.5}{19.5}\selectfont\newcommand{\booktitle}{{\headfont स्तोत्रमहोदधिः}}\renewcommand{\fontspec}[2][]{}\renewcommand{\scshape}{}\input{colophon}\clearpage\endgroup}
+% ---------- groups of stotras (by deity), named in the head, above each title and in the contents
+\newcommand{\stotragroup}[1]{\closeprev\clearpage\gdef\Part{#1}\phantomsection\pdfbookmark[0]{#1}{g:\thepage}\addtocontents{toc}{\protect\groupline{#1}}}
+\newcommand{\groupline}[1]{\par\addvspace{12pt}\Needspace{3\baselineskip}{\noindent\color{accent}\fs{17}{23}#1\par}\nopagebreak}
+\renewcommand{\storyline}[4]{\par\addvspace{3pt}\noindent\hyperlink{#4}{\parbox{\linewidth}{\raggedright\fs{13.5}{18}\hangindent1em #1\hskip.5em\null{\color{gold}\leaders\hbox to .5em{\hss.\hss}\hfill}\nobreak\enspace\textcolor{accent}{\dn{#3}}}}\par}
+\newcommand{\stotracontents}{\clearpage\thispagestyle{opening}\markright{अनुक्रमणिका}\phantomsection\hypertarget{idx:book}{}\pdfbookmark[0]{अनुक्रमणिका}{toc}%
+  {\centering\color{accent}\fs{29}{40}अनुक्रमणिका\par\vspace{4pt}\usebox{\kG}\par}\vspace{2mm}{\columnsep10mm\columnseprule0pt\begin{multicols}{2}\@starttoc{toc}\end{multicols}}\clearpage}
+% ---------- one stotra.  A \chapt in a stotra file is a stotra outside the groups.
+\newcommand{\stotrafile}[1]{\begingroup\let\chapt\sect\inputbook{#1}\endgroup}
+\newcommand{\nogroup}{\ifdefempty{\Part}{}{\closeprev\clearpage\gdef\Part{}}}
+\newcommand{\opengroup}{\let\itxPart\Part\gdef\Part{}\expandafter\mastersect\expandafter{\itxPart}\global\let\Part\itxPart}    % verses before the first title of a group
+\newcommand{\stotrapart}[1]{\storypart{स्तोत्रमहोदधौ}{#1}}
+\makeatother
+% ---------- \readlist{file}: the parts, groups and stotras of stotras.tex, in order; its spacing and page breaks are left out
+\ExplSyntaxOn
+\ior_new:N \g_sm_in  \tl_new:N \g_sm_tl  \tl_new:N \g_sm_verse_tl  \bool_new:N \g_sm_verse_bool  \seq_new:N \l_sm_seq
+\cs_new_protected:Npn \sm_put:nn #1#2 { \tl_gput_right:Ne \g_sm_tl { \exp_not:n {#1} { \exp_not:n {#2} } } }
+\cs_generate_variant:Nn \sm_put:nn { ne }
+\cs_new_protected:Npn \sm_try:nnT #1#2#3 { \regex_extract_once:nVNT {#1} \l_tmpa_str \l_sm_seq { \sm_put:ne {#2} { \seq_item:Nn \l_sm_seq {2} } #3 } }
+\cs_generate_variant:Nn \regex_extract_once:nnNT { nV }
+\cs_new_protected:Npn \sm_endverse:
+  { \bool_if:NT \g_sm_verse_bool { \tl_gput_right:Ne \g_sm_tl { \exp_not:N \scantokens { \exp_not:V \g_sm_verse_tl } } \bool_gset_false:N \g_sm_verse_bool \tl_gclear:N \g_sm_verse_tl } }
+\cs_new_protected:Npn \sm_line:n #1
+  { \tl_set:Nn \l_tmpa_tl {#1} \regex_replace_once:nnN { \%.*\Z } { } \l_tmpa_tl \regex_replace_once:nnN { \s+\Z } { } \l_tmpa_tl
+    \str_set:NV \l_tmpa_str \l_tmpa_tl
+    \str_if_empty:NTF \l_tmpa_str { \sm_endverse: }
+      { \bool_if:NTF \g_sm_verse_bool { \tl_gput_right:NV \g_sm_verse_tl \l_tmpa_str }
+          { \sm_try:nnT { \A\s*\\part\{(.*)\} } { \stotrapart } { }
+            \sm_try:nnT { \\addcontentsline\{toc\}\{chapter\}\{(.*)\} } { \stotragroup } { }
+            \regex_match:nVT { \{"?stotras/(other|purti)/ } \l_tmpa_str { \tl_gput_right:Nn \g_sm_tl { \nogroup } }
+            \str_if_in:NnT \l_tmpa_str { stotras/dhyanam/Dhyanam.tex } { \tl_gput_right:Nn \g_sm_tl { \opengroup } }
+            \sm_try:nnT { \A\s*\\input\{"?(stotras/.*?)(?:\.tex)?"?\} } { \stotrafile } { }
+            \sm_try:nnT { \A\s*\\sect\{(.*)\} } { \mastersect } { \bool_gset_true:N \g_sm_verse_bool } } } }
+\cs_generate_variant:Nn \regex_match:nnT { nV }
+% a closing line in itihaasa.sty may start with {; here "{इति श्री..." is a line of a verse (RamaStavarajaStotram), so that form is left out
+\regex_gset:Nn \c_itx_open_regex { \A\s*(\{?\s*(॥\s*(इति|इत्य|ॐ\s*तत्\s*सत्|ॐ\s*तत्\s*सदिति)|इत्यार्षे)|इति\s*श्री) }
+\NewDocumentCommand{\readlist}{m}
+  { \tl_gclear:N \g_sm_tl \ior_open:Nn \g_sm_in {#1} \ior_str_map_inline:Nn \g_sm_in { \sm_line:n {##1} } \ior_close:N \g_sm_in \sm_endverse: \g_sm_tl }
+\ExplSyntaxOff
+
+\begin{document}\bodysize
+\opener{॥ श्रीः ॥}{स्तोत्रमहोदधिः}{}
+\colophonpage
+\preface{preface-mahodadhi}{Preface}
+\stotracontents
+\readlist{stotras.tex}
+\end{document}
