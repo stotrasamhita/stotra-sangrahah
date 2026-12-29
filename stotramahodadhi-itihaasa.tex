@@ -11,10 +11,10 @@
 
 \makeatletter
 % ---------- the preface sets its own fonts; keep this book's instead
-\newcommand{\preface}[2]{\clearpage\begingroup\thispagestyle{opening}\latinfont\fontsize{14.5}{19.5}\selectfont\color{black}\leftskip0pt\rightskip0pt\parfillskip0pt plus1fil\parskip6pt\emergencystretch3em
+\newcommand{\preface}[2]{\clearpage\begingroup\thispagestyle{opening}\latinfont\fontsize{14.5}{19.5}\selectfont\color{black}\leftskip0pt\rightskip0pt\parfillskip0pt plus1fil\parskip6pt\emergencystretch3em\hyphenpenalty10000\exhyphenpenalty10000
   \let\\\@normalcr\renewcommand{\setmainfont}[2][]{}\renewcommand{\fontspec}[2][]{}\renewcommand{\scshape}{}%
   \renewcommand{\chapter}[2][]{\phantomsection\pdfbookmark[0]{#2}{preface}{\centering\color{accent}\fontsize{29}{40}\selectfont ##2\par\vspace{4pt}\usebox{\kG}\par}\vspace{4mm}}\markright{\latinfont #2}\input{#1}\clearpage\endgroup}
-\newcommand{\colophonpage}{\clearpage\begingroup\thispagestyle{opening}\latinfont\fontsize{14.5}{19.5}\selectfont\newcommand{\booktitle}{{\headfont स्तोत्रमहोदधिः}}\renewcommand{\fontspec}[2][]{}\renewcommand{\scshape}{}\input{colophon}\clearpage\endgroup}
+\newcommand{\colophonpage}{\clearpage\begingroup\hyphenpenalty10000\emergencystretch3em\thispagestyle{opening}\latinfont\fontsize{14.5}{19.5}\selectfont\newcommand{\booktitle}{{\headfont स्तोत्रमहोदधिः}}\renewcommand{\fontspec}[2][]{}\renewcommand{\scshape}{}\input{colophon}\clearpage\endgroup}
 % ---------- groups of stotras (by deity), named in the head, above each title and in the contents
 \newcommand{\stotragroup}[1]{\closeprev\clearpage\gdef\Part{#1}\phantomsection\pdfbookmark[0]{#1}{g:\thepage}\addtocontents{toc}{\protect\groupline{#1}}}
 \newcommand{\groupline}[1]{\par\addvspace{12pt}\Needspace{3\baselineskip}{\noindent\color{accent}\fs{17}{23}#1\par}\nopagebreak}
