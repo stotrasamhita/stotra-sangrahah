@@ -1,0 +1,141 @@
+% !TeX program = XeLaTeX
+% भागवतस्तोत्रसुधा: the stutis of the Śrīmad Bhāgavatam, in the order of the skandhas.
+% Not proofread yet, hence in drafts/. Build from the root of the repo:
+%   latexmk -xelatex drafts/bhagavatam/bhagavata-stotra-sudha.tex
+\documentclass[oneside,openany,12pt]{book}
+\usepackage{etoolbox}
+\newbool{kindle}
+\newbool{print}
+\usepackage[top=1.5cm, bottom=1.8cm, left=1.5cm, right=1.5cm,paperwidth=148mm,paperheight=210mm]{geometry}
+\input{preamble}
+\begin{document}
+\Large\setmainfont[Script=Devanagari,Mapping=tex-text]{Sanskrit 2003}
+% Where the longest compounds of the prose passages may be broken
+\hyphenation{सकलजननिकाय-वृजिननिरसन-शिवतम-प्रवरगुणगणैकदेश-कथनादृते
+परिजनानुराग-विरचित-शबलसंशब्द-सलिल-सितकिसलय-तुलसिका-दूर्वाङ्कुरैरपि
+माययाऽनवसित-पदव्यानावृत-मतिर्विषय-विषरयानावृत-प्रकृतिरनुपासित-महच्चरणः
+ईश्वरेऽनवगाह्य-माहात्म्येऽर्वाचीन-विकल्प-वितर्क-विचार-प्रमाणाभास-कुतर्क-शास्त्र-कलिलान्तःकरणाश्रय-दुरवग्रह-वादिनां
+स्वलिङ्ग-विवरणेनाऽऽत्मसात्कृतानामनुकम्पानुरञ्जित-विशद-रुचिर-शिशिर-स्मितावलोकेन
+भगवंस्तवास्माभिरखिल-जगदुत्पत्ति-स्थिति-लय-निमित्तायमान-दिव्यमाया-विनोदस्य
+सकलसात्वत-परिवृढनिकर-करकमल-कुड्मलोपलालित-चरणारविन्द-युगल
+सवितरदस्तपत्यनुसवनमहरहराम्नाय-विधिनोपतिष्ठमानानामखिल-दुरित-वृजिन-बीजावभर्जन}
+\begin{titlepage}
+\centering\vspace*{\fill}
+{\Huge भागवतस्तोत्रसुधा\par}
+\vspace*{\fill}
+\end{titlepage}
+\pagenumbering{arabic}
+\tableofcontents
+\begin{center}
+\part{प्रथमस्कन्धः}
+\input{"drafts/krishna/KuntiStuti.tex"} % 1.8.18-43
+\input{"stotras/krishna/BhishmaStuti.tex"} % 1.9.32-42
+\input{"drafts/bhagavatam/skandha-01/PuraStriStuti.tex"} % 1.10.21-30
+\part{द्वितीयस्कन्धः}
+\input{"drafts/bhagavatam/skandha-02/ShukakrtaMangalam.tex"} % 2.4.12-24
+\input{"drafts/vishnu/ChatuhshlokiBhagavatam.tex"} % 2.9.30-36
+\part{तृतीयस्कन्धः}
+\input{"drafts/bhagavatam/skandha-03/TattvaDevaStuti.tex"} % 3.5.38-50
+\input{"drafts/bhagavatam/skandha-03/BrahmaStuti.tex"} % 3.9.1-25
+\input{"drafts/bhagavatam/skandha-03/YajnaVarahaStuti.tex"} % 3.13.34-45
+\input{"drafts/bhagavatam/skandha-03/KumaraStuti.tex"} % 3.15.46-50
+\input{"drafts/bhagavatam/skandha-03/KardamaStuti.tex"} % 3.21.13-21
+\input{"drafts/bhagavatam/skandha-03/KardamakrtaKapilaStuti.tex"} % 3.24.27-34
+\input{"drafts/bhagavatam/skandha-03/GarbhasthaJivaStuti.tex"} % 3.31.12-21
+\input{"drafts/bhagavatam/skandha-03/DevahutiStuti.tex"} % 3.33.2-8
+\part{चतुर्थस्कन्धः}
+\input{"drafts/bhagavatam/skandha-04/DakshayajnaStuti.tex"} % 4.7.26-47
+\input{"stotras/krishna/DhruvakrtaBhagavatStavam.tex"} % 4.9.6-17
+\input{"drafts/bhagavatam/skandha-04/PrithiviStuti.tex"} % 4.17.29-36
+\input{"drafts/bhagavatam/skandha-04/PrithuStuti.tex"} % 4.20.23-31
+\input{"drafts/bhagavatam/skandha-04/RudraGitam.tex"} % 4.24.33-79
+\input{"drafts/bhagavatam/skandha-04/PrachetasStuti.tex"} % 4.30.22-42
+\part{पञ्चमस्कन्धः}
+\input{"drafts/bhagavatam/skandha-05/RtvikStuti.tex"} % 5.3.4-15
+\input{"drafts/bhagavatam/skandha-05/SankarshanaStuti.tex"} % 5.17.17-24
+\input{"drafts/bhagavatam/skandha-05/HayashirshaStuti.tex"} % 5.18.2-6
+\input{"drafts/bhagavatam/skandha-05/PrahladakrtaNrisimhaStuti-Harivarsha.tex"} % 5.18.8-14
+\input{"drafts/bhagavatam/skandha-05/LakshmikrtaKamadevaStuti.tex"} % 5.18.18-23
+\input{"drafts/bhagavatam/skandha-05/ManukrtaMatsyaStuti.tex"} % 5.18.25-28
+\input{"drafts/bhagavatam/skandha-05/AryamakrtaKurmaStuti.tex"} % 5.18.30-33
+\input{"drafts/bhagavatam/skandha-05/BhumikrtaVarahaStuti.tex"} % 5.18.35-39
+\input{"drafts/bhagavatam/skandha-05/HanumatkrtaRamaStuti.tex"} % 5.19.3-8
+\input{"drafts/bhagavatam/skandha-05/NaradakrtaNaranarayanaStuti.tex"} % 5.19.11-15
+\part{षष्ठस्कन्धः}
+\input{"drafts/bhagavatam/skandha-06/HamsaguhyaStotram.tex"} % 6.4.23-34
+\input{"drafts/bhagavatam/skandha-06/NarayanaKavacham.tex"} % 6.8.12-34
+\input{"drafts/bhagavatam/skandha-06/DevakrtaNarayanaStuti.tex"} % 6.9.21-45
+\input{"drafts/bhagavatam/skandha-06/VrtraStuti.tex"} % 6.11.24-27
+\input{"drafts/bhagavatam/skandha-06/SankarshanaVidya.tex"} % 6.16.18-25
+\input{"drafts/bhagavatam/skandha-06/ChitraketuStuti.tex"} % 6.16.34-48
+\part{सप्तमस्कन्धः}
+\input{"drafts/bhagavatam/skandha-07/HiranyakashipukrtaBrahmaStuti.tex"} % 7.3.26-38
+\input{"drafts/bhagavatam/skandha-07/DevakrtaNrisimhaStuti.tex"} % 7.8.40-56
+\input{"drafts/bhagavatam/skandha-07/PrahladaStuti.tex"} % 7.9.8-50
+\input{"drafts/bhagavatam/skandha-07/PrahladaPrarthana.tex"} % 7.10.2-10
+\part{अष्टमस्कन्धः}
+\input{"drafts/bhagavatam/skandha-08/SvayambhuvaManuStuti.tex"} % 8.1.9-16
+\input{"drafts/krishna/GajendraMoksha.tex"} % 8.3.2-29
+\input{"drafts/bhagavatam/skandha-08/BrahmakrtaAjitaStuti.tex"} % 8.5.26-50
+\input{"drafts/bhagavatam/skandha-08/BrahmakrtaBhagavatStuti.tex"} % 8.6.8-15
+\input{"drafts/bhagavatam/skandha-08/PrajapatikrtaShivaStuti.tex"} % 8.7.21-35
+\input{"drafts/bhagavatam/skandha-08/ShivakrtaBhagavatStuti.tex"} % 8.12.4-13
+\input{"drafts/bhagavatam/skandha-08/AditiStuti.tex"} % 8.17.8-10
+\input{"drafts/bhagavatam/skandha-08/BrahmakrtaVamanaStuti.tex"} % 8.17.25-28
+\input{"drafts/bhagavatam/skandha-08/BaliStuti.tex"} % 8.22.2-11
+\input{"drafts/bhagavatam/skandha-08/VindhyavaliStuti.tex"} % 8.22.20-20
+\input{"drafts/bhagavatam/skandha-08/BrahmaPrarthana-BaliMoksha.tex"} % 8.22.21-23
+\input{"drafts/bhagavatam/skandha-08/PrahladakrtaVamanaStuti.tex"} % 8.23.6-8
+\input{"drafts/bhagavatam/skandha-08/SatyavrataStuti.tex"} % 8.24.46-53
+\part{नवमस्कन्धः}
+\input{"drafts/bhagavatam/skandha-09/SudarshanaStuti.tex"} % 9.5.3-11
+\input{"drafts/bhagavatam/skandha-09/AmshumatkrtaKapilaStuti.tex"} % 9.8.22-27
+\input{"drafts/bhagavatam/skandha-09/BrahmanakrtaRamaStuti.tex"} % 9.11.6-7
+\part{दशमस्कन्धः}
+\input{"drafts/bhagavatam/skandha-10/GarbhaStuti.tex"} % 10.2.26-41
+\input{"drafts/bhagavatam/skandha-10/VasudevaStuti.tex"} % 10.3.13-22
+\input{"drafts/bhagavatam/skandha-10/DevakiStuti.tex"} % 10.3.24-31
+\input{"stotras/krishna/Balaraksha.tex"} % 10.6.22-29
+\input{"drafts/bhagavatam/skandha-10/NalakubaraManigrivaStuti.tex"} % 10.10.29-38
+\input{"drafts/bhagavatam/skandha-10/BrahmakrtaKrishnaStuti.tex"} % 10.14.1-40
+\input{"drafts/bhagavatam/skandha-10/NagapatniStuti.tex"} % 10.16.33-53
+\input{"drafts/bhagavatam/skandha-10/KaliyaStuti.tex"} % 10.16.56-59
+\input{"drafts/bhagavatam/skandha-10/VenuGitam.tex"} % 10.21.7-19
+\input{"drafts/bhagavatam/skandha-10/YajvaBrahmanaStuti.tex"} % 10.23.38-51
+\input{"drafts/bhagavatam/skandha-10/IndraStuti.tex"} % 10.27.4-13
+\input{"drafts/bhagavatam/skandha-10/SurabhiStuti.tex"} % 10.27.19-21
+\input{"drafts/bhagavatam/skandha-10/VarunaStuti.tex"} % 10.28.5-8
+\input{"drafts/bhagavatam/skandha-10/PranayaGitam.tex"} % 10.29.31-41
+\input{"drafts/bhagavatam/skandha-10/GopiGitam.tex"} % 10.31.1-19
+\input{"drafts/bhagavatam/skandha-10/YugalaGitam.tex"} % 10.35.2-25
+\input{"drafts/bhagavatam/skandha-10/NaradakrtaKrishnaStuti.tex"} % 10.37.11-24
+\input{"drafts/bhagavatam/skandha-10/GopiVilapah.tex"} % 10.39.19-30
+\input{"drafts/bhagavatam/skandha-10/AkruraStuti.tex"} % 10.40.1-30
+\input{"drafts/bhagavatam/skandha-10/BhramaraGitam.tex"} % 10.47.12-21
+\input{"drafts/bhagavatam/skandha-10/UddhavakrtaGopiStuti.tex"} % 10.47.58-63
+\input{"drafts/bhagavatam/skandha-10/AkrurakrtaRamaKrishnaStuti.tex"} % 10.48.17-27
+\input{"drafts/bhagavatam/skandha-10/MuchukundaStuti.tex"} % 10.51.46-58
+\input{"drafts/bhagavatam/skandha-10/RukminiSandesha.tex"} % 10.52.37-43
+\input{"drafts/bhagavatam/skandha-10/JambavatkrtaKrishnaStuti.tex"} % 10.56.26-28
+\input{"drafts/bhagavatam/skandha-10/BhumikrtaKrishnaStuti.tex"} % 10.59.25-31
+\input{"drafts/bhagavatam/skandha-10/RukminiStuti.tex"} % 10.60.34-46
+\input{"drafts/bhagavatam/skandha-10/JvaraStuti.tex"} % 10.63.25-28
+\input{"drafts/bhagavatam/skandha-10/RudrakrtaKrishnaStuti.tex"} % 10.63.34-45
+\input{"drafts/bhagavatam/skandha-10/NrigaStuti.tex"} % 10.64.26-29
+\input{"drafts/bhagavatam/skandha-10/KauravakrtaBalaramaStuti.tex"} % 10.68.44-48
+\input{"drafts/bhagavatam/skandha-10/BaddharajaSandesha.tex"} % 10.70.25-30
+\input{"drafts/bhagavatam/skandha-10/MuktarajaStuti.tex"} % 10.73.8-16
+\input{"drafts/bhagavatam/skandha-10/MunikrtaKrishnaStuti.tex"} % 10.84.16-26
+\input{"drafts/bhagavatam/skandha-10/VasudevakrtaRamaKrishnaStuti.tex"} % 10.85.3-20
+\input{"drafts/bhagavatam/skandha-10/BalikrtaRamaKrishnaStuti.tex"} % 10.85.39-46
+\input{"drafts/bhagavatam/skandha-10/ShrutadevaStuti.tex"} % 10.86.44-49
+\input{"drafts/bhagavatam/skandha-10/VedaStuti.tex"} % 10.87.14-41
+\input{"drafts/bhagavatam/skandha-10/MahishiGitam.tex"} % 10.90.15-24
+\part{एकादशस्कन्धः}
+\input{"drafts/bhagavatam/skandha-11/DhyeyamSada.tex"} % 11.5.33-34
+\input{"drafts/bhagavatam/skandha-11/DevakrtaKrishnaStuti.tex"} % 11.6.7-19
+\part{द्वादशस्कन्धः}
+\input{"drafts/bhagavatam/skandha-12/YajnavalkyakrtaSuryaStuti.tex"} % 12.6.67-72
+\input{"drafts/bhagavatam/skandha-12/MarkandeyaStuti.tex"} % 12.8.40-49
+\end{center}
+\end{document}
