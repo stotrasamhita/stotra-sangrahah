@@ -373,7 +373,7 @@ NEWCOMMAND_RE = re.compile(r"\\newcommand\{\\([A-Za-z]+)\}")
 # since a verse line's text is a raw captured argument (never re-scanned by
 # the main dispatch loop the way \footnotemark is handled there), it needs
 # the same drop here too.
-INLINE_STRIP_RE = re.compile(r"\\hspace\{[^{}]*\}|\\mbox\{\}|\\nobreak\b|\\footnotemark(\[[^\]]*\])?")
+INLINE_STRIP_RE = re.compile(r"\\hspace\{[^{}]*\}|\\mbox\{\}|\\nobreak\b|\\footnotemark(\[[^\]]*\])?(?:\{\})?")
 # Text-styling wrappers occasionally used inside a heading/title argument
 # (e.g. gita.tex's "\textsf{---}" chapter-name separator); read_braced_arg()
 # returns that argument's raw substring unexpanded, so these need unwrapping
