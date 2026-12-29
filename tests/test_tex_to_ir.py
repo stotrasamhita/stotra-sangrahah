@@ -58,6 +58,14 @@ class TestCleanLineText(unittest.TestCase):
         self.assertEqual(clean_line_text(r"\fontspec{Arial Unicode MS}{கவசம்}"), "கவசம்")
 
 
+class TestFootnotes(unittest.TestCase):
+    def test_variant_reading_leaves_no_trace_in_the_verse(self):
+        text = (r"\twolineshloka" + "\n" + r"{क\footnotemark{} ख\footnotemark{}}" + "\n" + r"{ग\footnotemark}" + "\n"
+                + r"\footnotetext[\numexpr\value{footnote}-1\relax]{घ इत्यपि पाठः}" + "\n" + r"\footnotetext{ङ इत्यपि पाठः}")
+        blocks = parse_blocks(text, "t", lambda m: None)
+        self.assertEqual([[l["text"] for l in b["lines"]] for b in blocks], [["क ख", "ग"]])
+
+
 class TestBraceBalancing(unittest.TestCase):
     def test_nested_braces_captured_verbatim(self):
         s = TexScanner(r"{रामं\hspace{1.3ex}जनकात्मजायुतं}", "t")
