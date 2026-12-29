@@ -22,7 +22,20 @@
 \newcommand{\stotracontents}{\clearpage\thispagestyle{opening}\markright{अनुक्रमणिका}\phantomsection\hypertarget{idx:book}{}\pdfbookmark[0]{अनुक्रमणिका}{toc}%
   {\centering\color{accent}\fs{29}{40}अनुक्रमणिका\par\vspace{4pt}\usebox{\kG}\par}\vspace{2mm}{\columnsep10mm\columnseprule0pt\begin{multicols}{2}\@starttoc{toc}\end{multicols}}\clearpage}
 % ---------- one stotra.  A \chapt in a stotra file is a stotra outside the groups.
-\newcommand{\stotrafile}[1]{\begingroup\let\chapt\sect\inputbook{#1}\endgroup}
+% The first title of a file is marked for the indices, and the metre, source and author are set under it (\stotrametafalse leaves them out).
+\newif\ifstotrameta \stotrametatrue
+\newcommand{\stotradata}[2]{\csgdef{sm@m@#1}{#2}}
+\let\sm@file\@empty  \let\sm@sect\sect
+\renewcommand{\sect}[1]{\ifx\sm@file\@empty\sm@sect{#1}\else
+  \ifstotrameta\ifcsdef{sm@m@\sm@file}{\clearmeta\letcs\sA{sm@m@\sm@file}\global\let\sA\sA\global\MetaWaitstrue}{}\fi
+  \sm@sect{#1}\label{f:\sm@file}\global\let\sm@file\@empty\fi}
+\newcommand{\stotrafile}[1]{\gdef\sm@file{#1}\begingroup\let\chapt\sect\inputbook{#1}\endgroup\global\let\sm@file\@empty}
+% ---------- indices (indices-data.tex, written by scripts/indices.py)
+\newcommand{\stotraindex}[2]{\closeprev\clearpage\gdef\Part{}\thispagestyle{opening}\markright{#1}\phantomsection\pdfbookmark[1]{#1}{x:\thepage}\addtocontents{toc}{\protect\storyline{#1}{}{\thepage}{x:#1}}\hypertarget{x:#1}{}%
+  {\centering\color{accent}\fs{29}{40}#1\par\vspace{4pt}\usebox{\kG}\par}\vspace{2mm}{\columnsep10mm\columnseprule0pt\begin{multicols}{2}#2\end{multicols}}}
+\newcommand{\indexgroup}[1]{\groupline{#1}}
+\newcommand{\indexletter}[1]{\par\addvspace{9pt}\Needspace{3\baselineskip}{\centering\color{accent}\fs{17}{23}#1\par}\nopagebreak}
+\newcommand{\indexentry}[2]{\ifcsdef{r@f:#2}{\par\addvspace{3pt}\noindent\hyperref[f:#2]{\parbox{\linewidth}{\raggedright\fs{13.5}{18}\hangindent1em #1\hskip.5em\null{\color{gold}\leaders\hbox to .5em{\hss.\hss}\hfill}\nobreak\enspace\textcolor{accent}{\dn{\getpagerefnumber{f:#2}}}}}\par}{\typeout{NOINDEX #2}}}
 \newcommand{\nogroup}{\ifdefempty{\Part}{}{\closeprev\clearpage\gdef\Part{}}}
 \newcommand{\opengroup}{\let\itxPart\Part\gdef\Part{}\expandafter\mastersect\expandafter{\itxPart}\global\let\Part\itxPart}    % verses before the first title of a group
 \newcommand{\stotrapart}[1]{\storypart{स्तोत्रमहोदधौ}{#1}}
@@ -54,10 +67,14 @@
   { \tl_gclear:N \g_sm_tl \ior_open:Nn \g_sm_in {#1} \ior_str_map_inline:Nn \g_sm_in { \sm_line:n {##1} } \ior_close:N \g_sm_in \sm_endverse: \g_sm_tl }
 \ExplSyntaxOff
 
+\usepackage{refcount}
 \begin{document}\bodysize
 \opener{॥ श्रीः ॥}{स्तोत्रमहोदधिः}{}
 \colophonpage
 \preface{preface-mahodadhi}{Preface}
 \stotracontents
+\input{stotra-data}
 \readlist{stotras.tex}
+\storypart{स्तोत्रमहोदधौ}{सूचयः}
+\input{indices-data}
 \end{document}

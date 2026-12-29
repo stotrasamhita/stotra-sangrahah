@@ -125,3 +125,8 @@ Every individual stotra as its own PDF, by deity: [stotras-pdf/](stotras-pdf/REA
 ---
 
 *The README.md files on this repo were generated and beautified with Claude.*
+
+## Indices of स्तोत्रमहोदधिः
+`python3 scripts/indices.py` writes `stotra-data.tex` (metre, source and author under each title) and `indices-data.tex` (the indices at the
+end of `stotramahodadhi-itihaasa.tex`) from `stotras.tex` and the stotra files. Run it after adding a stotra or changing a metadata block.
+`--report` lists what it worked out itself, and where the recorded metre and the scanned one differ. `scripts/chandas.py FILE` scans one stotra.
