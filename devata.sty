@@ -1,0 +1,36 @@
+% devata.sty: the line drawings of devata-images/ in the books.
+%   \devataplate{ganesha}    a page of its own with the drawing, before the stotras of a deity
+%   \devatatitle{krishna}    the drawing on the lower part of the title page (inside titlepage);
+%                            [.38] before the name makes it smaller, for a title of two lines
+% Charcoal on cream; plain white in the print and Kindle editions (the booleans "print" and "kindle"), or after \devatacreamfalse.
+% The drawings are the small files made by scripts/devata_images.py from the originals.
+\ProvidesPackage{devata}[2026/12/29 line drawings of the deities]
+\RequirePackage{graphicx,xcolor,eso-pic,etoolbox}
+\graphicspath{{devata-images/}{../devata-images/}{../../devata-images/}}
+\definecolor{devataink}{HTML}{36332E}\definecolor{devatapaper}{HTML}{FDEED3}
+\newif\ifdevatacream \devatacreamtrue
+\AtBeginDocument{\ifcsname ifprint\endcsname\ifbool{print}{\devatacreamfalse}{}\fi \ifcsname ifkindle\endcsname\ifbool{kindle}{\devatacreamfalse}{}\fi}
+\newcommand{\devata@file}{\ifdevatacream cream\else white\fi}
+\newcommand{\devata@name}[2]{\csdef{devata@n@#1}{#2}}
+\devata@name{ganesha}{श्री-गणेशाय}
+\devata@name{vishnu}{श्री-वेङ्कटेशाय}
+\devata@name{rama}{श्री-रामाय}
+\devata@name{hanuman}{श्री-हनुमते}
+\devata@name{krishna}{श्री-कृष्णाय}
+\devata@name{shiva}{श्री-शिवाय}
+\devata@name{shakti}{श्री-ललितायै}
+\devata@name{lakshmi}{श्री-महालक्ष्म्यै}
+\devata@name{sarasvati}{श्री-सरस्वत्यै}
+\devata@name{subrahmanya}{श्री-सुब्रह्मण्याय}
+\devata@name{ganga}{श्री-गङ्गायै}
+\newcommand{\devata@paper}{\ifdevatacream\AtPageLowerLeft{\color{devatapaper}\rule{\paperwidth}{\paperheight}}\fi}
+\newcommand{\devata@at}[2]{\AtPageLowerLeft{\raisebox{#1\paperheight}[0pt][0pt]{\makebox[\paperwidth][c]{#2}}}}
+% [caption]: another name in place of the usual one, e.g. \devataplate[श्री-महाविष्णवे]{vishnu}
+\newcommand{\devataplate}[2][]{\devata@before\clearpage\thispagestyle{empty}%
+  \AddToShipoutPictureBG*{\devata@paper
+    \devata@at{.19}{\includegraphics[width=.84\paperwidth,height=.68\paperheight,keepaspectratio]{\devata@file/#2}}%
+    \devata@at{.10}{\fontspec[Script=Devanagari,Mapping=tex-text]{Sanskrit 2003}\fontsize{22}{28}\selectfont\color{devataink}॥\ifblank{#1}{\csuse{devata@n@#2}}{#1} नमः॥}}%
+  \null\clearpage}
+\providecommand{\devata@before}{}
+\newcommand{\devatatitle}[2][.45]{\AddToShipoutPictureBG*{\devata@paper
+  \devata@at{.17}{\includegraphics[width=.76\paperwidth,height=#1\paperheight,keepaspectratio]{\devata@file/#2}}}}

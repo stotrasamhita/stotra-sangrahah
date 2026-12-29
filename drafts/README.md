@@ -30,6 +30,8 @@ comments, and variants are `%` comments under their verse.
 - `index_vs_1000_mismatches.txt`: index entries checked against the nāmāvali (in
   namavali-manjari `drafts/Agni_1000.tex`). The mismatches are proofreading leads.
 
+`house-rules.tex` sets two drafts (short and full) of the house rules for the colophons of the two books; Karthik is to choose.
+
 ## Stotras by deity
 
 The Stotraratnāvalī texts come from the proofread Gita Press text (lipi-drishti, branch `gitapress-text`),

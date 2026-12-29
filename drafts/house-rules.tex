@@ -1,0 +1,20 @@
+% !TeX program = XeLaTeX
+% House rules for स्तोत्रसङ्ग्रहः and स्तोत्रमहोदधिः: a draft at two levels of detail, for Karthik to choose from.
+% Not in the books yet. Build from the root:  latexmk -xelatex drafts/house-rules.tex
+\documentclass[oneside,openany,12pt]{book}
+\usepackage[top=1.5cm, bottom=1.8cm, left=1.5cm, right=1.5cm,paperwidth=148mm,paperheight=210mm]{geometry}
+\input{preamble}
+\usepackage{tabularx}
+\newcommand{\skt}[1]{{\fontspec[Script=Devanagari]{Sanskrit 2003}#1}}
+\newcommand{\HRtitle}[1]{\begin{center}{\LARGE\textbf{#1}}\end{center}\markboth{#1}{#1}}
+\newcommand{\HRhead}[1]{\par\bigskip\pagebreak[2]\noindent{\large\textbf{#1}}\par\nopagebreak\smallskip}
+\newenvironment{HRtable}{\par\noindent\renewcommand{\arraystretch}{1.25}\tabularx{\linewidth}{@{}Xll@{}}}{\endtabularx\par\smallskip}
+\newcommand{\level}[1]{\noindent\fbox{\parbox{.96\linewidth}{\centering\textbf{#1}}}\par}
+\begin{document}
+\fontspec{Candara}\normalsize\setlength{\parindent}{1.5em}\setlength{\emergencystretch}{3em}
+\level{Draft A: short, one page}
+\input{"drafts/house-rules-short.tex"}
+\clearpage
+\level{Draft B: full}
+\input{"drafts/house-rules-full.tex"}
+\end{document}

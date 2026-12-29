@@ -1,8 +1,9 @@
 % !TeX program = XeLaTeX
 % !TeX root = shloka.tex
 % Shared by स्तोत्रसङ्ग्रहः (shloka*.tex) and स्तोत्रमहोदधिः (stotramahodadhi*.tex).
-% The mahodadhi files define \booktitle, \booksubtitle and \bookprefaces before \input{frontmatter}.
+% The mahodadhi files define \booktitle, \titledeity, \booksubtitle and \bookprefaces before \input{frontmatter}.
 \providecommand{\booktitle}{स्तोत्रसङ्ग्रहः}
+\providecommand{\titledeity}{rama} % the drawing on the title page (devata-images/)
 \providecommand{\booksubtitle}{Revised Edition}
 \providecommand{\bookprefaces}{%
 \input{preface-1e}
@@ -21,8 +22,9 @@
 %\end{titlepage}
 %\thispagestyle{empty}\clearpage
 \begin{titlepage}
+\devatatitle{\titledeity}
 %\ThisCenterWallPaper{0.7}{ShriRama.jpg}
-\vspace*{6.5cm}\centerline{\font\x="Sanskrit 2003:script=deva,mapping=tex-text" at 64pt \x \booktitle}
+\vspace*{.09\paperheight}\centerline{\font\x="Sanskrit 2003:script=deva,mapping=tex-text" at 64pt \x \booktitle}
 
 \vfill\centerline{\Large\scshape \booksubtitle}\vspace*{1.5cm}
 \end{titlepage}

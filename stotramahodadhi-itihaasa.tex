@@ -4,6 +4,7 @@
 \documentclass[oneside,12pt]{book}
 \usepackage{../itihaasa-styles/itihaasa}
 \usepackage{autocols}
+\usepackage{devata}
 
 \ListSectionstrue    % contents by name; stotras follow on, and each group of stotras starts on a new page
 \setlength{\columnsep}{30pt}\setlength{\columnseprule}{1pt}    % as in preamble.tex
@@ -17,6 +18,7 @@
 \newcommand{\colophonpage}{\clearpage\begingroup\hyphenpenalty10000\emergencystretch3em\thispagestyle{opening}\latinfont\fontsize{14.5}{19.5}\selectfont\newcommand{\booktitle}{{\headfont स्तोत्रमहोदधिः}}\renewcommand{\fontspec}[2][]{}\renewcommand{\scshape}{}\input{colophon}\clearpage\endgroup}
 % ---------- groups of stotras (by deity), named in the head, above each title and in the contents
 \newcommand{\stotragroup}[1]{\closeprev\clearpage\gdef\Part{#1}\phantomsection\pdfbookmark[0]{#1}{g:\thepage}\addtocontents{toc}{\protect\groupline{#1}}}
+\renewcommand{\devata@before}{\closeprev}    % a drawing before a group (\devataplate in stotras.tex)
 \newcommand{\groupline}[1]{\par\addvspace{12pt}\Needspace{3\baselineskip}{\noindent\color{accent}\fs{17}{23}#1\par}\nopagebreak}
 \renewcommand{\storyline}[4]{\par\addvspace{3pt}\noindent\hyperlink{#4}{\parbox{\linewidth}{\raggedright\fs{13.5}{18}\hangindent1em #1\hskip.5em\null{\color{gold}\leaders\hbox to .5em{\hss.\hss}\hfill}\nobreak\enspace\textcolor{accent}{\dn{#3}}}}\par}
 \newcommand{\stotracontents}{\clearpage\thispagestyle{opening}\markright{अनुक्रमणिका}\phantomsection\hypertarget{idx:book}{}\pdfbookmark[0]{अनुक्रमणिका}{toc}%
@@ -55,6 +57,7 @@
     \str_if_empty:NTF \l_tmpa_str { \sm_endverse: }
       { \bool_if:NTF \g_sm_verse_bool { \tl_gput_right:NV \g_sm_verse_tl \l_tmpa_str }
           { \sm_try:nnT { \A\s*\\part\{(.*)\} } { \stotrapart } { }
+            \sm_try:nnT { \A\s*\\devataplate\{(.*)\} } { \devataplate } { }
             \sm_try:nnT { \\addcontentsline\{toc\}\{chapter\}\{(.*)\} } { \stotragroup } { }
             \regex_match:nVT { \{"?stotras/(other|purti)/ } \l_tmpa_str { \tl_gput_right:Nn \g_sm_tl { \nogroup } }
             \str_if_in:NnT \l_tmpa_str { stotras/dhyanam/Dhyanam.tex } { \tl_gput_right:Nn \g_sm_tl { \opengroup } }

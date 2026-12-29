@@ -46,6 +46,7 @@ Each variant sets a couple of `etoolbox` booleans (`kindle`, `print`) and a page
 ## Shared build assets
 
 - **`latex-styles/`** — the canonical copies of the shared style packages (`shloka.sty`, `shloka-multilang.sty`, `stotrasamhita.sty`, `NerurA5.sty`) and a Grantha/Tamil reference table. See [`latex-styles/README.md`](latex-styles/README.md). Note that the root document and the `compilations/` booklets each keep their own local copy of `shloka.sty`/`autocols.sty` for build convenience, rather than pointing here directly.
+- **`devata-images/`** — line drawings of eleven deities, one before the stotras of each in the books, and on title pages. `devata.sty` places them (`\devataplate{ganesha}`, `\devatatitle{krishna}`): charcoal on cream, or on white in the print and Kindle editions. The books use the small copies in `cream/` and `white/`; after adding or changing a drawing, run `python3 scripts/devata_images.py`.
 - **`fonts/`** — the non-Devanagari and Latin fonts needed for multi-script typesetting (Tamil, Telugu, Kannada, Malayalam, Grantha, IAST). See [`fonts/README.md`](fonts/README.md).
 - **`autocols.sty`** (root) — a small adaptive multi-column environment: single column by default, switching to multiple columns only when `\maxColumns` is raised.
 
