@@ -1,0 +1,58 @@
+% !TeX program = XeLaTeX
+% Proof copy of the drafts, for reading against their sources. Build from the root of the repo:
+%   latexmk -xelatex drafts/proof.tex
+\documentclass[oneside,openany,12pt]{book}
+\usepackage{etoolbox}
+\newbool{kindle}
+\newbool{print}
+\usepackage[top=1.5cm, bottom=1.8cm, left=1.5cm, right=1.5cm,paperwidth=148mm,paperheight=210mm]{geometry}
+\input{preamble}
+\begin{document}
+\Large\setmainfont[Script=Devanagari,Mapping=tex-text]{Sanskrit 2003}
+\pagenumbering{arabic}
+\tableofcontents
+\begin{center}
+\part{ध्यानम्}
+\input{"drafts/dhyanam/BhagavataPratahSmaranam.tex"}
+\part{गणेशः}
+\input{"drafts/ganesha/GaneshaPratahSmaranaStotram.tex"}
+\input{"drafts/ganesha/SankatanashanaGaneshaStotram.tex"}
+\part{विष्णुः}
+\input{"drafts/vishnu/VishnuPratahSmaranaStotram.tex"}
+\input{"drafts/vishnu/ChatuhshlokiBhagavatam.tex"}
+\input{"drafts/vishnu/Narayanashtakam.tex"}
+\input{"drafts/vishnu/NyasaDashakam.tex"}
+\input{"drafts/vishnu/Shatpadi.tex"}
+\input{"drafts/vishnu/VishnuAshtavimshatiNamaStotram.tex"}
+\part{कृष्णः}
+\input{"drafts/krishna/GajendraMoksha.tex"}
+\input{"drafts/krishna/GovindaDamodaraStotram.tex"}
+\input{"drafts/krishna/KuntiStuti.tex"}
+\input{"drafts/krishna/MangalaGitam.tex"}
+\input{"drafts/krishna/NandakumaraAshtakam.tex"}
+\part{रामः}
+\input{"drafts/rama/RamaPratahSmaranaStotram.tex"}
+\input{"drafts/rama/RamaMangalashasanam.tex"}
+\part{शिवः}
+\input{"drafts/shiva/DvadashaJyotirlingaStotram2.tex"}
+\input{"drafts/shiva/PashupatyAshtakam.tex"}
+\input{"drafts/shiva/Rudrashtakam.tex"}
+\input{"drafts/shiva/ShivaTandavaStotram.tex"}
+\input{"drafts/shiva/Shivashtakam.tex"}
+\input{"drafts/shiva/VedasaraShivaStava.tex"}
+\part{शक्तिः}
+\input{"drafts/shakti/DeviPratahSmaranaStotram.tex"}
+\input{"drafts/shakti/Anandalahari.tex"}
+\input{"drafts/shakti/BhagavatiStotram.tex"}
+\input{"drafts/shakti/Bhavanyashtakam.tex"}
+\input{"drafts/shakti/DevyaparadhaKshamapanaStotram.tex"}
+\part{नद्यः}
+\input{"drafts/nadi/GangashtakamValmiki.tex"}
+\input{"drafts/nadi/YamunashtakamTotakam.tex"}
+\part{वेदान्तः}
+\input{"drafts/other/Dhanyashtakam.tex"}
+\input{"drafts/other/KaupinaPanchakam.tex"}
+\input{"drafts/other/Parapuja.tex"}
+\input{"drafts/other/SadhanaPanchakam.tex"}
+\end{center}
+\end{document}

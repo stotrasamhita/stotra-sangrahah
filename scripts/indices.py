@@ -17,7 +17,7 @@ NOT_VERSE = {'NamaRamayanam', 'GitaGovindam', 'sita-vivaha-churnika', 'DhyanaShl
 CHANDAS = {'Anushtup': 'अनुष्टुप्', 'Vasantatilaka': 'वसन्ततिलका', 'Bhujanga Prayatam': 'भुजङ्गप्रयातम्', 'Shardulavikriditam': 'शार्दूलविक्रीडितम्',
     'Naracha': NARACHA, 'Panchachamara': NARACHA, 'Totakam': 'तोटकम्', 'Shikharini': 'शिखरिणी', 'Upajati': 'उपजातिः', 'Sragdhara': 'स्रग्धरा',
     'Trishtup': 'त्रिष्टुप्', 'Pramanika': 'प्रमाणिका', 'Pushpitagra': 'पुष्पिताग्रा', 'Sragvini': 'स्रग्विणी', 'Shravanabharanam': 'श्रवणाभरणम्', 'Arya': 'आर्या',
-    'Bala': 'उपजातिः', 'Charana Shringa Rahita': 'चरणशृङ्गरहितम्'}
+    'Bala': 'उपजातिः', 'Drutavilambitam': 'द्रुतविलम्बितम्', 'Charana Shringa Rahita': 'चरणशृङ्गरहितम्'}
 DEITY = {'Shiva': 'शिवः', 'Shakti': 'शक्तिः', 'Krishna': 'कृष्णः', 'Rama': 'रामः', 'Surya': 'सूर्यः', 'Venkatesha': 'वेङ्कटेशः', 'Ganesha': 'गणेशः', 'Saraswati': 'सरस्वती',
     'Vishnu': 'विष्णुः', 'Lakshmi': 'लक्ष्मीः', 'Hanuman': 'हनूमान्', 'Subrahmanya': 'सुब्रह्मण्यः', 'Shasta': 'शास्ता', 'Navagraha': 'नवग्रहाः', 'Dakshinamurti': 'दक्षिणामूर्तिः',
     'Chandra': 'नवग्रहाः', 'Angaraka': 'नवग्रहाः', 'Budha': 'नवग्रहाः', 'Brihaspati': 'नवग्रहाः', 'Shukra': 'नवग्रहाः', 'Shanaishchara': 'नवग्रहाः', 'Rahu': 'नवग्रहाः',
@@ -31,7 +31,7 @@ GROUP = {'ganesha': 'Ganesha', 'venkatesha': 'Venkatesha', 'rama': 'Rama', 'hanu
     'lakshmi': 'Lakshmi', 'saraswati': 'Saraswati', 'subrahmanya': 'Subrahmanya', 'shasta': 'Shasta', 'navagraha': 'Surya', 'nadi': 'Ganga', 'adhyatma-ramayana-stotras': 'Rama'}
 SOURCE = {'Ramayanam': 'वाल्मीकिरामायणम्', 'Adhyatma Ramayanam': 'अध्यात्मरामायणम्', 'Ananda Ramayanam': 'आनन्दरामायणम्', 'Mahabharatam': 'महाभारतम्', 'Bhagavatam': 'श्रीमद्भागवतम्',
     'Devi Bhagavatam': 'देवीभागवतम्', 'Skanda Puranam': 'स्कन्दपुराणम्', 'Padma Puranam': 'पद्मपुराणम्', 'Brahmanda Puranam': 'ब्रह्माण्डपुराणम्', 'Brahmavaivarta Puranam': 'ब्रह्मवैवर्तपुराणम्',
-    'Bhavishya Puranam': 'भविष्यपुराणम्', 'Bhavishyottara Puranam': 'भविष्योत्तरपुराणम्', 'Agni Puranam': 'अग्निपुराणम्', 'Brahma Puranam': 'ब्रह्मपुराणम्', 'Ganesha Puranam': 'गणेशपुराणम्',
+    'Bhavishya Puranam': 'भविष्यपुराणम्', 'Bhavishyottara Puranam': 'भविष्योत्तरपुराणम्', 'Agni Puranam': 'अग्निपुराणम्', 'Brahma Puranam': 'ब्रह्मपुराणम्', 'Ganesha Puranam': 'गणेशपुराणम्', 'Narada Puranam': 'नारदपुराणम्',
     'Varaha Puranam': 'वराहपुराणम्', 'Matsya Puranam': 'मत्स्यपुराणम्', 'Sudarshana Samhita': 'सुदर्शनसंहिता', 'Agastyasara Samhita': 'अगस्त्यसारसंहिता', 'Shankara Samhita': 'शङ्करसंहिता',
     'Halasya Mahatmyam': 'हालास्यमाहात्म्यम्', 'Kamakshi Vilasam': 'कामाक्षीविलासः', 'Shakta Pramodam': 'शाक्तप्रमोदः', 'Lalitagama': 'ललितागमः', 'Shiva Rahasyam': 'शिवरहस्यम्', 'Rudrayamala': 'रुद्रयामलम्'}
 COLOPHON = [('ध्यात्मरामायणे', 'अध्यात्मरामायणम्'), ('नन्दरामायणे', 'आनन्दरामायणम्'), ('मद्रामायणे', 'वाल्मीकिरामायणम्'), ('वाल्मीकीये', 'वाल्मीकिरामायणम्'), ('महाभारते', 'महाभारतम्'), ('देवीभागवते', 'देवीभागवतम्'), ('मद्भागवते', 'श्रीमद्भागवतम्'),
@@ -40,7 +40,8 @@ COLOPHON = [('ध्यात्मरामायणे', 'अध्यात�
     ('मत्स्यपुराणे', 'मत्स्यपुराणम्'), ('मात्स्ये', 'मत्स्यपुराणम्'), ('लिङ्गपुराणे', 'लिङ्गपुराणम्'), ('शिवपुराणे', 'शिवपुराणम्'), ('नारदपुराणे', 'नारदपुराणम्'), ('नारदीय', 'नारदपुराणम्'), ('गरुडपुराणे', 'गरुडपुराणम्'),
     ('मार्कण्डेयपुराणे', 'मार्कण्डेयपुराणम्'), ('साम्बपुराणे', 'साम्बपुराणम्'), ('रुद्रयामले', 'रुद्रयामलम्'), ('शिवरहस्ये', 'शिवरहस्यम्')]
 # the names a listener would look for; speakers inside a purana are in the title already
-AUTHOR = {'Adi Shankaracharya': 'आदिशङ्कराचार्यः', 'Vallabhacharya': 'वल्लभाचार्यः', 'Ramanuja': 'रामानुजाचार्यः', 'Appayya Dikshita': 'अप्पय्यदीक्षितः', 'Patanjali': 'पतञ्जलिः', 'Pushpadanta': 'पुष्पदन्तः',
+AUTHOR = {'Bilvamangala': 'बिल्वमङ्गलः', 'Jayadeva': 'जयदेवः', 'Vedanta Deshika': 'वेदान्तदेशिकः', 'Varavaramuni': 'वरवरमुनिः', 'Prithivipati Suri': 'पृथिवीपतिसूरिः',
+    'Adi Shankaracharya': 'आदिशङ्कराचार्यः', 'Vallabhacharya': 'वल्लभाचार्यः', 'Ramanuja': 'रामानुजाचार्यः', 'Appayya Dikshita': 'अप्पय्यदीक्षितः', 'Patanjali': 'पतञ्जलिः', 'Pushpadanta': 'पुष्पदन्तः',
     'Kalidasa': 'कालिदासः', 'Tulasidas': 'तुलसीदासः', 'Sadashiva Brahmendra': 'सदाशिवब्रह्मेन्द्रः', 'Totakaracharya': 'तोटकाचार्यः', 'Kuresha': 'कूरेशः', 'Budha Kaushika': 'बुधकौशिकः',
     'Nrsimha Bharati': 'नृसिंहभारती', 'Anantarama Dikshita': 'अनन्तरामदीक्षितः', 'Chandrashekharendra Saraswati': 'चन्द्रशेखरेन्द्रसरस्वती', 'Bankim Chandra Chattopadhyay': 'बङ्किमचन्द्रः'}
 KIND = [(r'सहस्र-?नाम', 'सहस्रनामस्तोत्राणि'), ('त्रिशती', 'त्रिशती'), (r'शत(दिव्यस्थानीय)?नाम', 'अष्टोत्तरशतनामस्तोत्राणि'), (r'(द्वादश|षोडश|विंशति|महामन्त्र|एकविंशति)-?नाम', 'लघु नामस्तोत्राणि'),

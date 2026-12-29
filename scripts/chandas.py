@@ -68,7 +68,7 @@ def verse(lines):
     if not ws: return None
     if len(set(map(len, ws))) == 1 and all(sama(w) == 'पञ्चचामरम्' for w in ws): return 'पञ्चचामरम्'    # 16 to a line, like a half-anushtubh
     if len(ws) == 2 and all(sama(w[:16]) == sama(w[16:]) == 'पञ्चचामरम्' for w in ws): return 'पञ्चचामरम्'
-    if all(len(w) in (16, 24) and anushtubh(w[-16:]) for w in ws) or sum(map(len, ws)) in (32, 48, 16) and anushtubh(''.join(ws)[-16:]) and max(map(len, ws)) <= 16:
+    if all(len(w) in (16, 24) and anushtubh(w[-16:]) for w in ws) or sum(map(len, ws)) in (32, 48, 16) and not all(map(sama, ws)) and anushtubh(''.join(ws)[-16:]) and max(map(len, ws)) <= 16:
         return 'अनुष्टुप्'
     padas = []
     for w in ws:                      # a printed half holds two padas of a longer metre
