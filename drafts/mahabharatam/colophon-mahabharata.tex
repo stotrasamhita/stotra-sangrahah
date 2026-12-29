@@ -1,0 +1,67 @@
+% !TeX program = XeLaTeX
+% !TeX root = mahabharata-stotra-sudha.tex
+% Colophon of महाभारतस्तोत्रसुधा: sources, how the text was made, house rules. Every example is from the book itself.
+\clearpage
+\phantomsection\addcontentsline{toc}{part}{Colophon}
+\markboth{Colophon}{Colophon}
+\begingroup
+\fontspec{Candara}\normalsize
+\setlength{\parindent}{1.5em}\setlength{\parskip}{3pt}\setlength{\emergencystretch}{3em}
+\providecommand{\skt}[1]{}\renewcommand{\skt}[1]{{\fontspec[Script=Devanagari]{Sanskrit 2003}#1}}
+\newcommand{\head}[1]{\par\pagebreak[2]\vskip 0pt plus 4\baselineskip\penalty-200\vskip 0pt plus -4\baselineskip\bigskip\noindent{\large\textbf{#1}}\par\nopagebreak\smallskip}
+\newcommand{\rl}[2]{\par\smallskip\noindent\hangindent1.5em\hangafter1 \textbf{#1.} #2\par}
+\begin{center}{\LARGE\textbf{Colophon}}\end{center}
+
+\begin{center}\large\skt{धर्मे चार्थे च कामे च मोक्षे च भरतर्षभ।\\ यदिहास्ति तदन्यत्र यन्नेहास्ति न कुत्रचित्॥}\\[2pt]
+\normalsize\skt{— महाभारतम्, आदिपर्व}\end{center}
+
+% Remove this paragraph once the book is proofread.
+\noindent\fbox{\parbox{0.96\linewidth}{\textbf{Proof copy.} The text comes from an electronic text that has itself not been proofread, except in \textit{Virāṭa-parva}. It has yet to be read against a printed book.}}
+
+\head{What is in the book}
+This book gathers the \textit{stutis} of the \textit{Mahābhārata}: 51 of them, from thirteen of the eighteen \textit{parvas}, in the order in which they occur. They begin with \textit{Upamanyu}'s prayer to the \textit{Aśvins} at the bottom of a well, and end with that of \textit{Yudhiṣṭhira} to \textit{Kṛṣṇa}. The famous ones, \textit{Viṣṇu-sahasranāma}, \textit{Śiva-sahasranāma}, \textit{Bhīṣma-stavarāja} and \textit{Arjuna}'s prayer on seeing the \textit{viśvarūpa}, stand among others that are seldom chanted.
+
+\head{The text}
+The text is that of the Kumbhakoṇam edition, which gives the southern recension. The electronic text is that of SARIT, by Shrinivasa Varakhedi and his collaborators. \textit{Adhyāya} and verse numbers follow it, and so differ from those of Gita Press; many readings differ too, and some of the prayers may not be found in every edition. The passages that the edition puts in brackets or quotation marks, as belonging to only some of the manuscripts, are printed here without those marks.
+
+\textit{Arjuna}'s \textit{viśvarūpa-stuti} is from the \textit{Bhagavad Gītā} of StotraSamhita. The seven prayers that StotraSamhita already had are used as they were.
+
+The titles are mostly descriptive, and the closing lines follow the usual form of a \textit{stotra} book; they are not the \textit{Mahābhārata}'s own. Where the verse before a prayer tells us who speaks, but no \skt{उवाच} is printed, one has been added at the beginning.
+
+\head{How it was made}
+\begin{enumerate}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}
+\item The verses of each \textit{stuti} were cut out by script, and laid out by their metre.
+\item They were compared, line by line, with the critical edition (Pune), in the electronic text of GRETIL. This was only to find misprints: the two are different recensions.
+\item More than 160 plain misprints of the electronic text were corrected, such as \skt{रश्यमः} for \skt{रश्मयः}. Each is noted under its verse in the source files.
+\item The house rules below were applied.
+\item Last comes the most important step, which no script can replace: reading every verse, aloud, against the printed book.
+\end{enumerate}
+
+\head{Readings}
+Where editions differ, the reading of the Kumbhakoṇam text stands. Places that raise a doubt are marked in the source files with a question mark, until they are settled from a printed source. The longer metres of the \textit{Mahābhārata} are often free, with a syllable more or less than the rule; that alone is not treated as a mistake.
+
+\head{House rules of spelling}
+These are the rules of all the StotraSamhita texts, and the \textit{Bhagavad Gītā} is the standard for them. They change how the words are \emph{written}, never how they are \emph{chanted}.
+
+\rl{Avagraha}{An \textit{a} lost after \textit{e} or \textit{o} is marked, as everywhere: \skt{नमस्तेऽस्तु, सोऽहं}. We also mark a vowel that has merged into a long \textit{ā}: one \textit{avagraha} for \textit{ā~+~a}, \skt{चैकधाऽपि} (\skt{एकधा + अपि}), and two where the second word begins with \textit{ā}, \skt{तवाऽऽवृतम्} (\skt{तव + आवृतम्}). A plain \textit{a~+~a} is left unmarked: \skt{चापि}. The \textit{avagraha} is silent; \skt{चैकधाऽपि} is chanted just as \skt{चैकधापि}.}
+\rl{Compounds}{There is no \textit{avagraha} inside a compound: \skt{भावितात्मनाम्}, \skt{परमात्मने}.}
+\rl{Words ending in a consonant}{These are written apart from the next word: \skt{महद् भयम्}, \skt{कृष्णवर्त्मन् हुताशन}. They are still to be chanted without a break.}
+\rl{Words that stay joined}{Where the final consonant has changed to match the next one, the words stay together: \skt{त्वत्प्रसादान्महाबाहो} (\skt{त्वत्प्रसादात् + महाबाहो}). So also where the \textit{n} is doubled before a vowel, \skt{राजन्नुग्राय}, and where \textit{t} or \textit{d} and \textit{h} have become \textit{ddh}, \skt{नश्येद्धुताशन} (\skt{नश्येत् + हुताशन}).}
+\rl{Nasals}{Inside a word, the nasal of the class is written, and not the \textit{anusvāra}: \skt{शङ्कर}, not \skt{शंकर}.}
+\rl{Ends of the \textit{pādas}}{When a verse is set in four lines, the \textit{sandhi} across the lines is kept. A hyphen at the end of a line says that the sound runs on: \skt{प्रसूतिस्-} / \skt{त्वमेवाग्ने}, \skt{दहेत्-} / \skt{प्रजास्तथा}. Do not pause there.}
+
+\head{A word on chanting}
+Most of these prayers are verses for anyone to chant. For the \textit{sahasranāmas} and the \textit{Śatarudrīya}, it is best to follow the practice of one's family or \textit{guru}.
+
+\head{Typesetting}
+The book was typeset with XeLaTeX. The Sanskrit is in the font Sanskrit 2003, and the verses use the macros of \textit{H.~L.~Prasād}. Each \textit{stuti} is a file of its own, shared with \skt{स्तोत्रमहोदधिः}, which is to have the most important of them; a correction made once then reaches both books. The line drawings were made with Google Gemini. Much of the work of cutting, comparing and typesetting was done with the help of Claude.
+
+\head{Corrections}
+If you find a mistake, please do write in, with the \textit{stuti}, the verse, and the edition that you compared it with. The source files are at \url{https://github.com/stotrasamhita/stotra-sangrahah}, and the \textit{stotras} of StotraSamhita can be read at \url{https://stotrasamhita.github.io/}.
+
+\begin{center}
+{\scshape For Personal Use Only. Not For Commercial Printing/Distribution}
+
+\textit{Text last corrected: \today}
+\end{center}
+\endgroup
