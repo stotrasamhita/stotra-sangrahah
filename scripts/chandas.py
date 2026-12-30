@@ -16,7 +16,8 @@ SAMA = {
     'LGLGLLLLGLGLG': 'रुचिरा', 'LLGLGLLLGLGLG': 'मञ्जुभाषिणी', 'GGLGLLLGLLGLGG': 'वसन्ततिलका', 'LLLLLLGGGLGGLGG': 'मालिनी',
     'LGLGLGLGLGLGLGLG': 'पञ्चचामरम्', 'LGLGLGLG': 'प्रमाणिका', 'LGGGGGLLLLLGGLLLG': 'शिखरिणी', 'LGLLLGLGLLLGLGGLG': 'पृथ्वी',
     'GGGGLLLLLGGLGGLGG': 'मन्दाक्रान्ता', 'LLLLLGGGGGLGLLGLG': 'हरिणी', 'GGGLLGLGLLLGGGLGGLG': 'शार्दूलविक्रीडितम्',
-    'GGGGLGGLLLLLLGGLGGLGG': 'स्रग्धरा', 'GLLGLGLLLGLLLGLLLG': 'नर्कुटकम्?', 'GGLLGGLLGG': 'मत्ता?', 'GLGLGLGLGLGLGLG': 'तूणकम्'}
+    'GGGGLGGLLLLLLGGLGGLGG': 'स्रग्धरा', 'GLLGLGLLLGLLLGLLLG': 'नर्कुटकम्?', 'GGLLGGLLGG': 'मत्ता?', 'GLLGLLGLLGG': 'दोधकम्',
+    'GGGGGLLGGLLGG': 'मत्तमयूरम्', 'GLLLGLLLGLLLGG': 'इन्दुवदना', 'GLGLLGLGLLGLGLLGLG': 'चर्चरी', 'GLGLGLGLGLGLGLG': 'तूणकम्'}
 ARDHA = {('LLLLLLGLGLGG', 'LLLLGLLGLGLGG'): 'पुष्पिताग्रा', ('LLGLLGLGLG', 'LLGGLLGLGLG'): 'वियोगिनी',
          ('LLGLLGLGLGG', 'LLGGLLGLGLGG'): 'औपच्छन्दसिकम्'}
 JATI = {'उपेन्द्रवज्रा', 'इन्द्रवज्रा'}, {'वंशस्थम्', 'इन्द्रवंशा'}
@@ -62,6 +63,12 @@ def loose(w):
     if len(w) in (11, 12) and w[3:4] == 'G' and w[-4:-1] in ('GLG', 'LGL'): return 'त्रिष्टुप्/जगती'
 
 
+def arya(ws):
+    """आर्या and its kin, counted in matras: 30 in the first half and 27 in the second, or the like. 32 and 32 is left alone: it is as often four padas of 16, as in भज गोविन्दम्"""
+    if len(ws) == 4: ws = [ws[0] + ws[1], ws[2] + ws[3]]
+    if len(ws) == 2: return {(30, 27): 'आर्या', (30, 30): 'गीतिः', (27, 27): 'उपगीतिः', (27, 30): 'उद्गीतिः'}.get(tuple(len(w) + 1 + w[:-1].count('G') for w in ws))
+
+
 def verse(lines):
     """metre of one verse, given its lines as printed (halves or padas); None if it does not scan"""
     ws = [w for w in map(weights, lines) if w]
@@ -84,7 +91,7 @@ def verse(lines):
         if any(set(names) <= j for j in JATI): return 'उपजातिः'
         if set(names) <= JATI[0] | JATI[1]: return 'उपजातिः'
     if len(padas) >= 3 and all(sama(p) in JATI[0] | JATI[1] or loose(p) for p in padas): return 'त्रिष्टुप्/जगती'
-    return None
+    return arya(ws)
 
 
 def verses(tex):

@@ -1,10 +1,10 @@
 # फलसूची: which stotra for what
 
-Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala.tsv`; correct the table, not this page.
+Made by `python3 scripts/phala.py phala --list > indices/phala.md` from `indices/phala.tsv`; correct the table, not this page.
 
-**Bold**: chiefly for this (an editorial judgement, not shown in the book). Plain: promises it among other things. Every quote is from the stotra as printed. No label: the phalaśruti says so. *prayer*: the stotra asks for it. *story*: told of the stotra. *custom*: in use, with no verse behind it.
+**Bold**: chiefly for this (an editorial judgement, not shown in the book). Every quote is from the stotra as printed. No label: a verse or the closing line says so. *prayer*: the stotra asks for it. *story*: told of the stotra. *custom*: in use, with no verse behind it.
 
-## सन्तानम् (children): 43
+## सन्तानम् (children): 44
 
 - **षष्ठीदेवी-स्तोत्रम्**: अपुत्रो लभते पुत्रं वरं सुचिरजीवनम् (heard for a year)
 - **दुर्गास्तोत्रम्**: श्रुत्वा स्तोत्रं वर्षमेकं सुपुत्रं लभते ध्रुवम् (heard for a year)
@@ -44,6 +44,7 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - श्रीरामपट्टाभिषेकः: पुत्रकामश्च पुत्रान् वै धनकामो धनानि च (heard)
 - गङ्गावतरणम्: धन्यं यशस्यमायुष्यं पुत्र्यं स्वर्ग्यमथापि च (recited to others)
 - स्कन्दोत्पत्तिः: आयुष्मान् पुत्रपौत्रैश्च स्कन्दसालोक्यतां व्रजेत् (for one devoted to Kārttikeya)
+- युधिष्ठिरकृत-सूर्यस्तोत्रम्: पुत्रार्थी लभते पुत्रं धनार्थी लभते धनम्
 - शिवपञ्चाक्षरस्तोत्रम् *custom* (in the satsantānaprāpti compilation)
 - वैद्यनाथाष्टकम् *custom* (in the satsantānaprāpti compilation)
 - बालमुकुन्दाष्टकम् *custom* (in the satsantānaprāpti compilation)
@@ -80,7 +81,7 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - अर्धनारीश्वर-अष्टकम्: प्राप्नोति सौभाग्यमनन्तकालं (saubhāgya, in the general sense)
 - देवकृतलक्ष्मीस्तोत्रम्: अभार्यो लभते भार्यां विनीतां सुसुतां सतीम् (read in the morning)
 
-## आरोग्यम् आयुश्च (health and long life): 44
+## आरोग्यम् आयुश्च (health and long life): 45
 
 - **वैद्यनाथाष्टकम्**: जपेन्नामत्रयं नित्यं महारोगनिवारणम् (daily)
 - **धन्वन्तर्यष्टोत्तरशतनामस्तोत्रम्**: यः पठेत् सततं भक्त्या नीरोगः सुखभाग् भवेत्
@@ -126,8 +127,9 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - एकादशमुखहनुमत्कवचम्: द्विवारं वा त्रिवारं वा पठन्नायुष्यमाप्नुयात् (long life; two or three times a day)
 - इन्द्राक्षीस्तोत्रम्: आयुरारोग्यमैश्वर्यं वित्तं ज्ञानं यशो बलम्
 - श्रीरामपट्टाभिषेकः: आयुष्यमारोग्यकरं यशस्यं (heard with a rule)
+- युधिष्ठिरकृत-सूर्यस्तोत्रम्: सर्वरोगैर्विरहिताः सर्वपापविवर्जिताः
 
-## विद्या वाक् च (learning and speech): 27
+## विद्या वाक् च (learning and speech): 28
 
 - **प्रज्ञाविवर्धन-कार्त्तिकेय-स्तोत्रम्**: प्रत्यूषं श्रद्धया युक्तो मूको वाचस्पतिर्भवेत् (at dawn; from Puṣya to Puṣya, ten times a day under an aśvattha)
 - **वाणीस्तवनम्**: स पण्डितश्च मेधावी सुकविश्च भवेद् ध्रुवम् (for a year; Yājñavalkya regained his learning)
@@ -156,8 +158,9 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - सूर्याष्टोत्तरशतनामस्तोत्रम्: धृतिं च मेधां च स विन्दते पुमान् (at sunrise)
 - मातृभूतशतकम्: रोग्यायुरच्छशिवभक्ति धनर्द्धि विद्याः
 - तुलस्यष्टोत्तरशतनामस्तोत्रम्: लक्ष्मीपतिप्रसादेन सर्वविद्याप्रदं नृणाम्
+- युधिष्ठिरकृत-सूर्यस्तोत्रम्: विद्यार्थी लभते विद्यां पुरुषोऽप्यथ वा स्त्रियः (men and women alike)
 
-## धनम् ऐश्वर्यं च (wealth; freedom from debt): 52
+## धनम् ऐश्वर्यं च (wealth; freedom from debt): 54
 
 - **लक्ष्म्यष्टोत्तरशतनामस्तोत्रम्**: दारिद्र्यध्वंसनं कृत्वा सर्वमाप्नोत्ययत्नतः (three times a day for six months; or on Fridays for a year)
 - **कनकधारास्तवः**: गुणाधिका गुरुतरभाग्यभागिनो (daily; and the story of the golden āmalakas)
@@ -211,6 +214,8 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - कावेरी प्रार्थना *prayer*: आयुष्यं देहि चाऽऽरोग्यं ऋणान्मुक्तं कुरुष्व माम् (debt)
 - विष्णुसहस्रनामस्तोत्रम्: अचलां श्रियमाप्नोति श्रेयः प्राप्नोत्यनुत्तमम्
 - श्रीरामपट्टाभिषेकः: पुत्रकामश्च पुत्रान् वै धनकामो धनानि च (heard)
+- सूर्यस्तोत्रम्: धनं धान्यं मनोवाञ्छां श्रियः प्राप्नोति नित्यशः (every day)
+- युधिष्ठिरकृत-सूर्यस्तोत्रम्: पुत्रार्थी लभते पुत्रं धनार्थी लभते धनम्
 
 ## जयः (victory): 19
 
@@ -234,7 +239,7 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - विष्णुसहस्रनामस्तोत्रम्: भजन्ति ये पुष्कराक्षं न ते यान्ति पराभवम्
 - श्रीरामपट्टाभिषेकः: महीं विजयते राजा रिपूंश्चाप्यधितिष्ठति
 
-## भयनिवृत्तिः (protection: danger, travel, captivity, bad dreams): 29
+## भयनिवृत्तिः (protection: danger, travel, captivity, bad dreams): 30
 
 - **आपदुद्धारक-द्वादशमुख-हनुमान्-स्तोत्रम्**: पठेत् स्तोत्रं प्रमुच्येत भयेभ्यः सर्वतो नरः (beasts, thieves, floods, famine)
 - **मार्गबन्धुस्तोत्रम्**: तस्यार्थसिद्धिं विधत्ते मार्गमध्येऽभयं चाऽऽशुतोषो महेशः (on setting out on a journey)
@@ -265,8 +270,9 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - कार्तवीर्यार्जुन-द्वादशनामस्तोत्रम्: चोरादि-दुष्टभय-नाशम् इष्टदं तं (thieves)
 - वक्रतुण्डमहागणपतिसहस्रनामस्तोत्रम्: शाकिनीडाकिनीरक्षोयक्षग्रहभयापहम्
 - विष्णुसहस्रनामस्तोत्रम्: दुर्गाण्यतितरत्याशु पुरुषः पुरुषोत्तमम्
+- युधिष्ठिरकृत-सूर्यस्तोत्रम्: आपदं प्राप्य मुच्येत बद्धो मुच्येत बन्धनात् (danger and bondage; at both sandhyās)
 
-## ग्रहपीडानिवृत्तिः (planets and eclipses): 15
+## ग्रहपीडानिवृत्तिः (planets and eclipses): 16
 
 - **नवग्रहस्तोत्रम्**: ग्रहनक्षत्रजाः पीडास्तस्कराग्निसमुद्भवाः
 - **नवग्रहपीडाहरस्तोत्रम्** *prayer*: आरोग्यं प्रददातु नो दिनकरश्चन्द्रो यशो निर्मलं
@@ -281,6 +287,7 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - **केतुपञ्चविंशतिनामस्तोत्रम्**: तस्य नश्यति बाधा च सर्वा केतुप्रसादतः (Ketu)
 - **सूर्यग्रहण-पीडापरिहारश्लोकः** *prayer*: मज्जन्म-ऋक्षे मम राशि-संस्थे अर्कोऽपरागं शमयन्तु सर्वे (solar eclipse in one's own nakṣatra or rāśi)
 - **चन्द्रग्रहण-पीडापरिहारश्लोकः** *prayer*: मज्जन्म-ऋक्षे मम राशि-संस्थे सोमोऽपरागं शमयन्तु सर्वे (lunar eclipse in one's own nakṣatra or rāśi)
+- **सूर्यस्तोत्रम्**: सूर्यस्तोत्रं जपेन्नित्यं ग्रहपीडाविनाशनम् (every day)
 - रामाष्टोत्तरशतनामस्तोत्रम्: अनुग्रहं ग्रहा यान्ति शान्तिमायान्त्युपद्रवाः
 - कलिदोषनिवारणस्तोत्रम्: ऋतुपर्णस्य राजर्षेः कीर्तनं कलिनाशनम् (the ill of Kali, not of a planet)
 

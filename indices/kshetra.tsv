@@ -1,0 +1,54 @@
+# क्षेत्रसूची: the stotras of each kṣetra. Printed by scripts/indices.py as क्षेत्रसूची. Check: python3 scripts/phala.py kshetra
+# stotra | kṣetra | main (*) | evidence | quote (exactly as in the stotra file) | note
+# evidence: verse = the stotra or its closing line names the place or its deity; story = told of the stotra; custom = the stotra belongs to the place by tradition, no verse behind it
+VenkateshaSuprabhatam|tirumala|*|verse|इत्थं वृषाचलपतेरिह सुप्रभातं|
+VenkateshaStotram|tirumala|*|verse|प्रयच्छ प्रयच्छ प्रभो वेङ्कटेश|
+VenkateshaPrapatti|tirumala|*|verse|श्रीवेङ्कटेश चरणौ शरणं प्रपद्ये|
+VenkateshaMangalashasanam|tirumala|*|verse|रमया रममाणाय वेङ्कटेशाय मङ्गलम्|
+VenkateshaKaravalambaStotram|tirumala|*|verse|श्रीवेङ्कटेश-पदपङ्कज-षट्पदेन|
+VenkateshaAshtakam|tirumala|*|verse|जनार्दनः पद्मनाभो वेङ्कटाचलवासनः|
+VenkateshaDwadashaNamaStotram|tirumala|*|verse|विश्वात्मा विश्वलोकेशो विजयो वेङ्कटेश्वरः|
+ShrinivasaGadyam|tirumala|*|custom||
+VenkateshaAshtottaraShatanamaStotram|tirumala|*|verse|इति श्रीवेङ्कटेशस्य नाम्नामष्टोत्तरं  शतम्|
+VenkateshaVarahapuranaAshtottaraShatanamaStotram|tirumala|*|verse|तस्य श्रीवेङ्कटेशस्तु प्रसन्नो भवति ध्रुवम्|
+KamakshiSuprabhatam|kanchi|*|custom||
+KamakshiMahatmyam|kanchi|*|verse|पराजन्मदिने काञ्च्यां महाभ्यन्तरमार्गतः|
+KamakshiStotram|kanchi|*|verse|कल्याणानि करोतु मे भगवती काञ्ची-पुरी-देवता|
+MukaSarah|kanchi|*|verse|श्रीकाञ्चीपुरनायिके समतया संस्तूयते सज्जनैः|
+KanchiSwastiVachanam|kanchi||verse|काञ्ची-कामकोटि-पीठाधिपति|the Kāmakoṭi Pīṭha
+JagadguruRatnaMala|kanchi||custom||the ācāryas of the Kāmakoṭi Pīṭha
+KanchiKamakotiGuruParamparaStava|kanchi||custom||the ācāryas of the Kāmakoṭi Pīṭha
+VishvanathashtakamVyasa|kashi|*|verse|वाराणसीपुरपतिं भज विश्वनाथम्|
+KashiPanchakam|kashi|*|verse|काश्यां हि काश्यते काशी काशी सर्वप्रकाशिका|Kāśī within
+AnnapurnaStotram|kashi|*|verse|प्रालेयाचलवंशपावनकरी काशीपुराधीश्वरी|
+AnnapurnaAshtottaraShatanamaStotram|kashi||custom||
+Ranganathashtakam|srirangam|*|verse|कावेरीमध्यदेशे फणिपतिशयने शेषपर्यङ्कभागे|
+RanganathaGadyam|srirangam|*|verse|श्रीरङ्गनाथ! मम नाथ! नमोऽस्तु ते|
+GuruvatapurishaPancharatnam|guruvayur|*|verse|गुरुवातपुरीशपञ्चकाख्यं स्तुतिरत्नं पठतां सुमङ्गलं स्यात्|
+VatapuranathaAshtakam|guruvayur|*|verse|वातपुरनाथमिममातनु हृदब्जे|
+NarayanaKeshadipadantaVarnanam|guruvayur|*|verse|नित्यं चित्तस्थितं मे पवनपुरपते कृष्ण कारुण्यसिन्धो|
+MinakshiPancharatnam|madurai|*|verse|मीनाक्षीं प्रणतोऽस्मि सन्ततमहं कारुण्यवारान्निधिम्|
+Sadashivashtakam|madurai|*|verse|हालास्यनाथाय महेश्वराय|
+CharanashringarahitaNatarajaStotram|chidambaram|*|verse|पर-चिदम्बर-नटं हृदि भज|
+MatribhutaShatakam|trichy|*|verse|श्रीमातृभूत शिव पालय मां नमस्ते|Mātṛbhūta is Tāyumāṉavar of the Rock
+Vaidyanathashtakam|vaidyanatha|*|verse|बालाम्बिकेश वैद्येश भवरोगहरेति च|Puḷḷirukkuvēḷūr
+MargabandhuStotram|virinchipuram|*|custom||Mārgabandhu is the Lord of Viriñcipuram, near Appayya Dīkṣita's home
+SubrahmanyaBhujangam|tiruchendur|*|verse|इति व्यञ्जयन् सिन्धुतीरे य आस्ते|the shore, and गन्धशैल
+Hariharatmajashtakam|shabarimala|*|custom||sung as the shrine closes for the night
+SharadaBhujangaprayataAshtakam|shringeri|*|verse|पुरस्त्रीं विनिद्रां पुरस्तुङ्गभद्रां|
+SharadaPrarthana|kashmira|*|verse|नमस्ते शारदे देवि काश्मीरपुरवासिनि|
+GodaAshtottaraShatanamaStotram|villiputtur|*|verse|तुलसीकाननोद्भूता  श्रीधन्विपुरवासिनी|
+MunikrtaRamaStotram|setu|*|verse|सेतुमाहात्म्ये रामनाथलिङ्गप्रतिष्ठाविधिवर्णनं|sung as Rāma installs the liṅga
+Gangakarshanashtakam|visalur|*|story||the Gaṅgā in Śrīdhara Ayyāvāḷ's well
+TriveniStotram|prayaga|*|verse|मत्तालिगुञ्जन्मकरन्दवेणी श्रीमत्प्रयागे जयति त्रिवेणी|
+Gangashtakam|nadi||verse|गङ्गाष्टकमिदं पुण्यं यः पठेत् प्रयतो नरः|Gaṅgā
+GangaStotram|nadi||verse|गङ्गास्तोत्रमिदं भवसारं वाञ्छितफलदं विमलं सारम्|Gaṅgā
+GangaStuti|nadi||verse|तस्यां दशम्यामेतच्च स्तोत्रं गङ्गाजले स्थितः|Gaṅgā
+GangaAshtottaraShatanamaStotram|nadi||verse|कार्त्तिक्यां पौर्णमास्यां तु स्नात्वा सगरसङ्गमे|where the Gaṅgā meets the sea
+Yamunashtakam|nadi||custom||Yamunā
+Narmadashtakam|nadi||verse|इदं तु नर्मदाष्टकं त्रिकालमेव ये सदा|Narmadā
+KaveriPrarthana|nadi||verse|कावेरि लोकविख्याता जनतापनिवारिणि|Kāverī
+DvadashaJyotirlingaStotram|bahu|*|verse|एतानि ज्योतिर्लिङ्गानि सायं प्रातः पठेन्नरः|the twelve jyotirliṅgas
+VishnuAshtottaraShatadivyasthaniyaNamaStotram|bahu|*|verse|प्रयागे माधवं चैव गयायां तु गदाधरम्|108 places of Viṣṇu
+ShivaAshtottaraShatadivyasthaniyaNamaStotram|bahu|*|verse|प्रयागे नीलकण्ठेशो गयायां रुद्रनामकः|108 places of Śiva
+ShaktiAshtottaraShatadivyasthaniyaNamaStotram|bahu|*|verse|गयायां मङ्गला नाम विमला पुरुषोत्तमे|108 places of the Devī

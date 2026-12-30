@@ -1,0 +1,148 @@
+# कालसूची: when each stotra is recited. Printed by scripts/indices.py as कालसूची. Check: python3 scripts/phala.py kala
+# stotra | occasion | main (*) | evidence | quote (exactly as in the stotra file) | note
+# evidence: verse = the stotra or its phalaśruti names the time; prayer = the stotra is a prayer for that moment; story = told of the stotra; custom = in use, or the deity's own day, no verse behind it
+# Only days that come back every week, month or year; dates are for the panchanga. "posted" (always last) = shared on that day on the Stotra Samhita Vani channel, Oct-Nov 2026.
+VenkateshaSuprabhatam|pratah|*|custom||the suprabhātam of Tirumala
+KamakshiSuprabhatam|pratah|*|verse|ये वा प्रभाते पुरतस्तवाऽऽर्ये|before Kāmākṣī
+SuryaPratahSmaranaStotram|pratah|*|verse|श्लोकत्रयमिदं भानोः प्रातःकाले पठेत् तु यः|
+ShivaPratahSmaranaStotram|pratah|*|custom||a morning remembrance by its name and first words
+ParabrahmaPratahSmaranam|pratah|*|verse|प्रातःकाले पठेद् यस्तु स गच्छेत् परमं पदम्|
+LalitaPancharatnam|pratah|*|verse|सौभाग्यदं सुललितं पठति प्रभाते|
+GaneshaBhujangam|pratah||verse|इमं सुस्तवं प्रातरुत्थाय भक्त्या|
+SitaRamaStotram|pratah||verse|यः पठेत् प्रातरुत्थाय सर्वान् कामानवाप्नुयात्|
+Krishnashtakam3|pratah||verse|कृष्णाष्टकमिदं पुण्यं प्रातरुत्थाय यः पठेत्|
+KrishnaNamaMahatmyam|pratah||verse|श्रीकृष्णनाममाहात्म्यं प्रातरुत्थाय यः पठेत्|
+Ranganathashtakam|pratah||verse|प्रातरुत्थाय यः पठेत्|
+KamakshiMahatmyam|pratah||verse|य इदं प्रातरुत्थाय स्नानकाले पठेन्नरः|
+GauriDashakam|pratah||verse|प्रातःकाले भावविशुद्धः प्रणिधानाद्|
+YudhishthiraKrtaDurgaStotram|pratah||verse|प्रणमन्ति च ये त्वां हि प्रभाते तु नरा भुवि|
+ArjunaKrtaDurgaStuti|pratah||verse|य इदं पठते स्तोत्रं कल्य उत्थाय मानवः|
+DevakrtaLakshmiStotram|pratah||verse|यः पठेत् प्रातरुत्थाय स वै सर्वं लभेद् ध्रुवम्|
+SubrahmanyaAshtakam|pratah||verse|सुब्रह्मण्याष्टकमिदं प्रातरुत्थाय यः पठेत्|
+AdityaHrdayam(Bhavishyottara)|pratah||verse|द्वादशादित्यनामानि प्रातःकाले पठेन्नरः|the twelve names
+ShanaishcharaAshtakam(Dasharatha)|pratah||verse|एतानि दश नामानि प्रातरुत्थाय यः पठेत्|the ten names
+TriveniStotram|pratah||verse|त्रिवेणीदशकं स्तोत्रं प्रातर्नित्यं पठेन्नरः|
+Yamashtakam|pratah||verse|इदं यमाष्टकं नित्यं प्रातरुत्थाय यः पठेत्|
+LakshmiNarayanaAshtottaraShatanamaStotram|pratah||verse|यः पठेत् प्रातरुत्थाय सर्वदा विजयी भवेत्|
+LakshmiAshtottaraShatanamaStotram|pratah||verse|प्रातःकाले पठेन्नित्यं सर्वदुःखोपशान्तये|
+GangaAshtottaraShatanamaStotram|pratah||verse|य इदं पठते भक्त्या प्रातरुत्थाय नारद|
+GakaradiGanapatiSahasranamaStotram|pratah||verse|य इदं प्रयतः प्रातस्त्रिसन्ध्यं वा पठेन्नरः|or at the three sandhyās
+KaveriPrarthana|snana|*|prayer|स्त्रियं देहि सुतं देहि श्रियं देहि ततः स्वगा|
+GayatriStotram|snana||verse|तपस्विभिः कृतं स्तोत्रं स्नानकाले तु यः पठेत्|
+KamakshiMahatmyam|snana||verse|य इदं प्रातरुत्थाय स्नानकाले पठेन्नरः|
+AdityaHrdayam(Bhavishyottara)|snana||verse|प्रातःस्नाने कृते पार्थ एकाग्रकृतमानसः|after the morning bath
+MargabandhuStotram|yatra|*|verse|अप्पय्ययज्वेन्द्रगीतं स्तोत्रराजं पठेद् यस्तु भक्त्या प्रयाणे|
+MunikrtaRamaStotram|yatra||verse|प्रयाणकाले पठतो न भीतिरुपजायते|
+ParashuramaKrtaDurgaStotram|yatra||verse|यात्राकाले च प्रातर्वा वाञ्छितार्थं लभेद् ध्रुवम्|
+VigneshwaraPrarthana|yatra||verse|विद्यारम्भे विवाहे च प्रवेशे निर्गमे तथा|
+KausalyakrtaSvastyayanam|yatra||story||Kausalyā's blessing as Rāma sets out for the forest
+VivahaMangalashtakam|vivaha|*|verse|माङ्गल्यादि-शुभ-क्रियासु सततं सन्ध्यासु वा यः पठेद्|
+sita-vivaha-churnika|vivaha|*|custom||
+SitaKanyadanam|vivaha|*|custom||Janaka's words as he gives Sītā
+VigneshwaraPrarthana|vivaha||verse|विद्यारम्भे विवाहे च प्रवेशे निर्गमे तथा|
+AdityaHrdayam(Bhavishyottara)|ravi|*|verse|यस्त्विदं पठते भक्त्या भानोर्वारे महात्मनः|
+AdityaAshtottaraShatanamaStotram|ravi|*|verse|रविवारे पठेद् यस्तु नामान्येतानि भास्वतः|
+AdityaHrdayam|ravi||custom||posted
+DwadasharyaSuryaStuti|ravi||custom||posted
+SuryaAshtakam|ravi||custom||posted
+SuryaAshtottaraShatanamaStotram|ravi||custom||posted
+SuryaSahasranamaStotram|ravi||custom||posted
+ChandraAshtavimshatiNamaStotram|soma|*|verse|तद्दिने च पठेद् यस्तु लभेत् सर्वं समीहितम्|
+ShivaManasapuja|soma||custom||posted
+AngarakaStotram|mangala|*|verse|योऽर्चयेदह्नि भौमस्य मङ्गलं बहुपुष्पकैः|worship on the day
+GakaradiGanapatiSahasranamaStotram|mangala||verse|चतुर्थ्यां भौमवारे च चन्द्रसूर्योपरागके|
+DurgaStotram|mangala||custom||posted
+ParashuramaKrtaDurgaStotram|mangala||custom||posted
+YudhishthiraKrtaDurgaStotram|mangala||custom||posted
+ArjunaKrtaDurgaStuti|mangala||custom||posted
+BudhaPanchavimshatiNamaStotram|budha|*|verse|तद्दिने वा पठेद् यस्तु लभते स मनोगतम्|
+BrihaspatiStotram|guru|*|verse|यः पूजयेद् गुरुदिने पीतगन्धाक्षताम्बरैः|worship on the day
+Dakshinamurtyashtakam|guru||custom||posted
+Totakashtakam|guru||custom||posted
+KanchiKamakotiGuruParamparaStava|guru||custom||posted
+LakshmiAshtottaraShatanamaStotram|shukra|*|verse|भृगुवारे शतं धीमान् पठेद् वत्सरमात्रकम्|
+ShukraChaturvimshatiNamaStotram|shukra||custom||Śukra's own day
+ShanaishcharaAshtakam(Dasharatha)|shani|*|verse|प्रीणाति मन्त्रैर्निजवासरे च तस्मै नमः श्रीरविनन्दनाय|
+VenkateshaAshtottaraShatanamaStotram|shani||custom||on the Saturdays of Kanyā (Puraṭṭāsi); posted
+GakaradiGanapatiSahasranamaStotram|chaturthi|*|verse|चतुर्थ्यां भौमवारे च चन्द्रसूर्योपरागके|
+VakratundaMahaganapatiSahasranamaStotram|chaturthi||custom||Saṅkaṣṭahara-caturthī; posted
+GangaAshtottaraShatanamaStotram|panchami||verse|तत्फलं समवाप्नोति पञ्चम्यां प्रपठन्नरः|
+SuryaryaStotram|saptami|*|verse|आर्याः सप्त सदा यस्तु सप्तम्यां सप्तधा जपेत्|seven times
+YudhishthiraKrtaSuryaStuti|saptami||verse|सप्तम्यामथ वा षष्ठ्यां भक्त्या पूजां करोति यः|worship, on saptamī or ṣaṣṭhī
+SuryaSahasranamaStotram|saptami||custom||when it falls on a Sunday; posted
+ShaktiAshtottaraShatadivyasthaniyaNamaStotram|ashtami||verse|तृतीयायामथाष्टम्यां बहुपुत्रो भवेन्नरः|on tṛtīyā also; before Śiva
+Krishnashtakam3|ekadashi||custom||posted
+NarayanaKeshadipadantaVarnanam|ekadashi||custom||Guruvāyūr Ekādaśī also; posted
+GuruvatapurishaPancharatnam|ekadashi||custom||Guruvāyūr Ekādaśī; posted
+VatapuranathaAshtakam|ekadashi||custom||Guruvāyūr Ekādaśī; posted
+RamaDwadashaNamaStotram|dvadashi|*|verse|अर्धरात्रे तु द्वादश्यां कुष्ठदारिद्र्यनाशनम्|at midnight
+SaraswatiStotram(Brahma)|trayodashi|*|verse|पक्षद्वये त्रयोदश्याम् एकविंशतिसङ्ख्यया|both fortnights, twenty-one times
+MrityunjayaManasaPuja|pradosha|*|verse|भानोरस्तमये प्रदोषसमये पञ्चाक्षराराधनं|worship at sunset, every day
+ShivaSahasranamaStotram-VishnuKrtam|pradosha||custom||posted
+ShivaAshtottaraShatanamaStotram|pradosha||custom||posted
+ShivaAshtottaraShatadivyasthaniyaNamaStotram|pradosha||custom||posted
+PrajnavivardhanaKarttikeyaStotram|pushya|*|verse|पुष्यनक्षत्रम् आरभ्य दशवारं पठेन्नरः|from one Puṣya to the next, ten times a day under an aśvattha
+RamarakshaStotram|ramanavami|*|custom||
+NamaRamayanam|ramanavami||custom||
+RamaAshtottaraShatanamaStotram|ramanavami||custom||
+LakshmiNrisimhaKarunarasaStotram|nrisimha||custom||
+LakshmiNrisimhaPancharatnam|nrisimha||custom||
+NrisimhaAshtottaraShatanamaStotram|nrisimha|*|custom||
+ShankaracharyaAshtottaraShatanamaStotram|shankara|*|custom||
+Totakashtakam|shankara||custom||
+GangaStuti|dashahara|*|verse|तस्यां दशम्यामेतच्च स्तोत्रं गङ्गाजले स्थितः|standing in the Gaṅgā, ten times
+VyasaAshtottaraShatanamaStotram|vyasa|*|custom||
+Gurvashtakam|vyasa||custom||
+JagadguruRatnaMala|vyasa||custom||
+KanchiKamakotiGuruParamparaStava|vyasa||custom||
+HayagrivaAshtottaraShatanamaStotram|hayagriva|*|custom||
+KrishnaJananam|janmashtami|*|custom||the birth itself, निशीथे तम उद्भूते
+KrishnaAshtottaraShatanamaStotram|janmashtami||custom||
+VakratundaMahaganapatiSahasranamaStotram|vinayaka|*|verse|नभस्ये मासि शुक्लायां चतुर्थ्यां मम जन्मनि|with dūrvā
+GaneshaAshtottaraShatanamaStotram|vinayaka||custom||
+SvadhaStotram|shraddha|*|verse|श्राद्धकाले स्वधास्तोत्रं यः शृणोति समाहितः|heard at the śrāddha; posted
+Gangavataranam|shraddha|*|verse|प्रीयन्ते पितरस्तस्य प्रीयन्ते दैवतानि च|
+ShaktiAshtottaraShatadivyasthaniyaNamaStotram|shraddha||verse|गोदाने श्राद्धकाले वा अहन्यहनि वा पुनः|
+RamaPattabhisheka|shraddha||verse|रामायणस्य श्रवणे तृप्यन्ति पितरः सदा|said of the whole Rāmāyaṇa
+Gangakarshanashtakam|shraddha||story|यद्यद्य ते श्राद्धविनष्टिरिष्टा कोऽहं ततोऽन्यच्चरितुं समर्थः|sung by Śrīdhara Ayyāvāḷ on a śrāddha day, when the Gaṅgā rose in the well; not a stotra for the rite
+DurgaAshtottaraShatanamaStotram|navaratri|*|custom||posted
+LakshmiAshtottaraShatanamaStotram|navaratri||custom||posted
+MahishasuramardiniStotram|navaratri||custom||
+LalitaTrishati|navaratri||custom||
+SaundaryaLahari|navaratri||custom||
+SaraswatiAshtottaraShatanamaStotram|sarasvati|*|custom||posted
+SaraswatiStotram(Brahma)|sarasvati||custom||posted
+SaraswatiStotram(Brihaspati)|sarasvati||custom||posted
+SharadaPrarthana|sarasvati||custom||posted
+SaraswatiSahasranamaStotram|sarasvati||custom||posted
+KaveriPrarthana|tula|*|custom||the bath in the Kāverī in the month of Tulā; posted
+ShivaSahasranamaStotram|annabhisheka||custom||posted
+ShivaManasapuja|annabhisheka||custom||posted
+KamakshiMahatmyam|kamakshi|*|verse|पराजन्मदिने काञ्च्यां महाभ्यन्तरमार्गतः|worship at Kāñcī; posted
+KamakshiStotram|kamakshi||custom||posted
+MukaSarah|kamakshi||custom||posted
+KamakshiSuprabhatam|kamakshi||custom||posted
+MahalakshmiStuti|dipavali|*|custom||posted
+LakshmiStotram|dipavali||custom||posted
+Gangashtakam|dipavali||custom||for the bath before sunrise; posted
+DhanvantariStotram|dhanvantari|*|custom||
+DhanvantariAshtottaraShatanamaStotram|dhanvantari||custom||
+Damodarashtakam|karttika|*|custom||
+SankashtaNashanaStotram|karttika||custom||from the Kārttika-māsa-māhātmya
+GangaAshtottaraShatanamaStotram|karttika||verse|कार्त्तिक्यां पौर्णमास्यां तु स्नात्वा सगरसङ्गमे|on the full moon
+Gangakarshanashtakam|karttika||story||the Gaṅgā rose in Śrīdhara Ayyāvāḷ's well on Kārttika-amāvāsyā
+SubrahmanyaBhujangam|skanda|*|custom||posted
+SubrahmanyaBhujangam-ParamashivendraKrtam|skanda||custom||posted
+Skandotpatti|skanda||custom||posted
+TulasiAshtottaraShatanamaStotram|tulasi|*|custom||posted
+KrishnaNamaMahatmyam|margashirsha|*|custom||from the Mārgaśīrṣa-māsa-māhātmya
+GodaAshtottaraShatanamaStotram|margashirsha||custom||Āṇḍāl's Dhanurmāsa vow is one of the names
+SuryaMandalaStotram|ratha|*|custom||
+AdityaHrdayam|ratha||custom||
+ShivaMahimnaStotram|shivaratri|*|custom||
+Bilvashtakam|shivaratri||custom||
+ShivaparadhaKshamapanaStotram|shivaratri||custom||
+SuryaGrahanaPidapariharaShlokam|grahana|*|prayer|मज्जन्म-ऋक्षे मम राशि-संस्थे|
+ChandraGrahanaPidapariharaShlokam|grahana|*|custom||
+RamaDwadashaNamaStotram|grahana||verse|ग्रहणे च जले स्थित्वा नदीतीरे विशेषतः|standing in water
+GakaradiGanapatiSahasranamaStotram|grahana||verse|चतुर्थ्यां भौमवारे च चन्द्रसूर्योपरागके|

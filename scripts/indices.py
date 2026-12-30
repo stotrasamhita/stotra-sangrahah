@@ -17,7 +17,8 @@ NOT_VERSE = {'NamaRamayanam', 'GitaGovindam', 'sita-vivaha-churnika', 'DhyanaShl
 CHANDAS = {'Anushtup': 'अनुष्टुप्', 'Vasantatilaka': 'वसन्ततिलका', 'Bhujanga Prayatam': 'भुजङ्गप्रयातम्', 'Shardulavikriditam': 'शार्दूलविक्रीडितम्',
     'Naracha': NARACHA, 'Panchachamara': NARACHA, 'Totakam': 'तोटकम्', 'Shikharini': 'शिखरिणी', 'Upajati': 'उपजातिः', 'Sragdhara': 'स्रग्धरा',
     'Trishtup': 'त्रिष्टुप्', 'Pramanika': 'प्रमाणिका', 'Pushpitagra': 'पुष्पिताग्रा', 'Sragvini': 'स्रग्विणी', 'Shravanabharanam': 'श्रवणाभरणम्', 'Arya': 'आर्या',
-    'Bala': 'उपजातिः', 'Drutavilambitam': 'द्रुतविलम्बितम्', 'Charana Shringa Rahita': 'चरणशृङ्गरहितम्'}
+    'Bala': 'उपजातिः', 'Drutavilambitam': 'द्रुतविलम्बितम्', 'Charana Shringa Rahita': 'चरणशृङ्गरहितम्',
+    'Indravajra': 'इन्द्रवज्रा', 'Aupacchandasikam': 'औपच्छन्दसिकम्', 'Dodhakam': 'दोधकम्', 'Mattamayuram': 'मत्तमयूरम्', 'Induvadana': 'इन्दुवदना', 'Charchari': 'चर्चरी', 'Giti': 'गीतिः'}
 DEITY = {'Shiva': 'शिवः', 'Shakti': 'शक्तिः', 'Krishna': 'कृष्णः', 'Rama': 'रामः', 'Surya': 'सूर्यः', 'Venkatesha': 'वेङ्कटेशः', 'Ganesha': 'गणेशः', 'Saraswati': 'सरस्वती',
     'Vishnu': 'विष्णुः', 'Lakshmi': 'लक्ष्मीः', 'Hanuman': 'हनूमान्', 'Subrahmanya': 'सुब्रह्मण्यः', 'Shasta': 'शास्ता', 'Navagraha': 'नवग्रहाः', 'Dakshinamurti': 'दक्षिणामूर्तिः',
     'Chandra': 'नवग्रहाः', 'Angaraka': 'नवग्रहाः', 'Budha': 'नवग्रहाः', 'Brihaspati': 'नवग्रहाः', 'Shukra': 'नवग्रहाः', 'Shanaishchara': 'नवग्रहाः', 'Rahu': 'नवग्रहाः',
@@ -138,14 +139,17 @@ def main():
             out.append('\\indexgroup{%s}' % k); out.extend('\\indexentry{%s}{%s}' % (e['title'], e['file']) for e in sorted(g[k], key=lambda e: key(e['title'])))
         out.append('}')
     index('स्तोत्रप्रकारसूची', 'kind', KIND_ORDER); index('देवतासूची', 'deity'); index('छन्दःसूची', 'chandas'); index('मूलग्रन्थसूची', 'source'); index('कर्तृसूची', 'author')
-    import phala    # indices/phala.tsv: what each stotra is recited for
-    rows, errors = phala.load()
-    if errors: sys.exit('\n'.join(errors))
-    out.append('\\stotraindex{फलसूची}{%\n\\indexnote{† फलश्रुतौ नोक्तम्, आचारात् कथातो वा}')
-    for k, sa, _ in phala.HEADINGS:
-        out.append('\\indexgroup{%s}' % sa)
-        out.extend('\\indexentry{%s%s}{%s}' % (x['title'], '\\,†' if x['evidence'] in ('custom', 'story') else '', x['ref']) for x in sorted((x for x in rows if x['heading'] == k), key=lambda x: key(x['title'])))
-    out.append('}')
+    import phala    # indices/phala.tsv, kala.tsv, kshetra.tsv: what each stotra is recited for, when, and where
+    for table, note in (('phala', 'फलश्रुतौ नोक्तम्, आचारात् कथातो वा'), ('kala', 'स्तोत्रे नोक्तम्, आचारात् कथातो वा'), ('kshetra', 'स्तोत्रे नोक्तम्, आचारात् कथातो वा')):
+        rows, errors = phala.load(table)
+        if errors: sys.exit('\n'.join(errors))
+        out.append('\\stotraindex{%s}{%%\n\\indexnote{† %s}' % (phala.TITLES[table][0], note))
+        for k, sa, _ in phala.TABLES[table]:
+            r = [x for x in rows if x['heading'] == k]
+            if not r: sys.exit(f'{table}: nothing under {k}')
+            out.append('\\indexgroup{%s}' % sa)
+            out.extend('\\indexentry{%s%s}{%s}' % (x['title'], '\\,†' if x['evidence'] in ('custom', 'story') else '', x['ref']) for x in sorted(r, key=lambda x: key(x['title'])))
+        out.append('}')
     out.append('\\stotraindex{आद्यपादसूची}{%'); last = ''
     for e in sorted((e for e in es if e['first']), key=lambda e: key(e['first'])):
         w = e['first'].split(); s = ' '.join(w[:4]) if len(' '.join(w[:4])) < 34 else ' '.join(w[:3]); s = s.rstrip('-'); a = re.sub(r'^(ॐ|श्री-?)\s*', '', s)[:1]

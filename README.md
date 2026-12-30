@@ -138,6 +138,6 @@ Every individual stotra as its own PDF, by deity: [stotras-pdf/](stotras-pdf/REA
 ## Indices of स्तोत्रमहोदधिः
 `python3 scripts/indices.py` writes `stotra-data.tex` (metre, source and author under each title) and `indices-data.tex` (the indices at the
 end of `stotramahodadhi-itihaasa.tex`) from `stotras.tex` and the stotra files. Run it after adding a stotra or changing a metadata block.
-The index by use (फलसूची) comes from the table `indices/phala.tsv`, one row per stotra and heading with the line that promises it; `python3 scripts/phala.py` checks the quotes, `--list` writes `indices/phala.md`.
+The indices by use come from three tables, one row per stotra and heading with the line that says so: `indices/phala.tsv` (फलसूची, what for), `indices/kala.tsv` (कालसूची, when, with the stotras for śrāddha) and `indices/kshetra.tsv` (क्षेत्रसूची, where). `python3 scripts/phala.py` checks the quotes; `python3 scripts/phala.py kala --list > indices/kala.md` writes the readable list, and the same for the other two.
 The daily verses in `NityaShloka.tex` are indexed one by one, under नित्यस्मरणानि.
 `--report` lists what it worked out itself, and where the recorded metre and the scanned one differ. `scripts/chandas.py FILE` scans one stotra.
