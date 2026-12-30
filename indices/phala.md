@@ -4,7 +4,7 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 
 **Bold**: chiefly for this (an editorial judgement, not shown in the book). Plain: promises it among other things. Every quote is from the stotra as printed. No label: the phalaśruti says so. *prayer*: the stotra asks for it. *story*: told of the stotra. *custom*: in use, with no verse behind it.
 
-## सन्तानम् (children): 38
+## सन्तानम् (children): 43
 
 - **षष्ठीदेवी-स्तोत्रम्**: अपुत्रो लभते पुत्रं वरं सुचिरजीवनम् (heard for a year)
 - **दुर्गास्तोत्रम्**: श्रुत्वा स्तोत्रं वर्षमेकं सुपुत्रं लभते ध्रुवम् (heard for a year)
@@ -40,10 +40,15 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - कुबेराष्टोत्तरशतनामस्तोत्रम्: नित्यं पठति यो भक्त्या पुत्रपौत्रसुखी भवेत् (daily)
 - महालक्ष्मीस्तुतिः (अगस्त्यकृता): सर्वत्र विजयश्चाऽस्तु विच्छदो माऽस्तु सन्ततेः (that the line may not break)
 - कावेरी प्रार्थना *prayer*: स्त्रियं देहि सुतं देहि श्रियं देहि ततः स्वगा (while bathing)
+- देवकृतलक्ष्मीस्तोत्रम्: अपुत्रो लभते पुत्रं वैष्णवं चिरजीविनम् (read in the morning)
+- श्रीरामपट्टाभिषेकः: पुत्रकामश्च पुत्रान् वै धनकामो धनानि च (heard)
+- गङ्गावतरणम्: धन्यं यशस्यमायुष्यं पुत्र्यं स्वर्ग्यमथापि च (recited to others)
+- स्कन्दोत्पत्तिः: आयुष्मान् पुत्रपौत्रैश्च स्कन्दसालोक्यतां व्रजेत् (for one devoted to Kārttikeya)
 - शिवपञ्चाक्षरस्तोत्रम् *custom* (in the satsantānaprāpti compilation)
 - वैद्यनाथाष्टकम् *custom* (in the satsantānaprāpti compilation)
 - बालमुकुन्दाष्टकम् *custom* (in the satsantānaprāpti compilation)
 - सौन्दर्यलहरी *custom* (in the satsantānaprāpti compilation)
+- रामगुणवर्णनम् *custom* (for a child of good nature: the Umāsaṃhitā, of Ayodhyākāṇḍa 1–2)
 
 ## बालरक्षा (children's health and protection): 5
 
@@ -53,7 +58,7 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - कृष्णाष्टोत्तरशतनामस्तोत्रम्: बालरोगग्रहादीनां शमनं शान्तिकारकम्
 - सूर्यसहस्रनामस्तोत्रम्: बालानां चैव सर्वेषां ग्रहरक्षोनिवारणम्
 
-## विवाहः सौभाग्यं च (marriage and married life): 18
+## विवाहः सौभाग्यं च (marriage and married life): 19
 
 - **अवैधव्यप्रार्थनास्तोत्रम्** *prayer*: अवैधव्यं च सौभाग्यं देहि त्वं मम सुव्रते (for a long married life)
 - **विवाह-मङ्गलाष्टकम्**: माङ्गल्यादि-शुभ-क्रियासु सततं सन्ध्यासु वा यः पठेद् (recited at the wedding itself)
@@ -73,8 +78,9 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - तुलस्यष्टोत्तरशतनामस्तोत्रम्: सौमङ्गल्यप्रदं प्रातः पठेद् भक्त्या सुभाग्यदम् (saumaṅgalya; in the morning)
 - उमामहेश्वरस्तोत्रम्: स सर्वसौभाग्य-फलानि भुङ्क्ते (saubhāgya, in the general sense; at the three sandhyās)
 - अर्धनारीश्वर-अष्टकम्: प्राप्नोति सौभाग्यमनन्तकालं (saubhāgya, in the general sense)
+- देवकृतलक्ष्मीस्तोत्रम्: अभार्यो लभते भार्यां विनीतां सुसुतां सतीम् (read in the morning)
 
-## आरोग्यम् आयुश्च (health and long life): 42
+## आरोग्यम् आयुश्च (health and long life): 44
 
 - **वैद्यनाथाष्टकम्**: जपेन्नामत्रयं नित्यं महारोगनिवारणम् (daily)
 - **धन्वन्तर्यष्टोत्तरशतनामस्तोत्रम्**: यः पठेत् सततं भक्त्या नीरोगः सुखभाग् भवेत्
@@ -118,8 +124,10 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - अर्धनारीश्वर-अष्टकम्: भक्त्या स मान्यो भुवि दीर्घजीवी (long life)
 - उमामहेश्वरस्तोत्रम्: शतायुरन्ते शिवलोकमेति (long life)
 - एकादशमुखहनुमत्कवचम्: द्विवारं वा त्रिवारं वा पठन्नायुष्यमाप्नुयात् (long life; two or three times a day)
+- इन्द्राक्षीस्तोत्रम्: आयुरारोग्यमैश्वर्यं वित्तं ज्ञानं यशो बलम्
+- श्रीरामपट्टाभिषेकः: आयुष्यमारोग्यकरं यशस्यं (heard with a rule)
 
-## विद्या वाक् च (learning and speech): 26
+## विद्या वाक् च (learning and speech): 27
 
 - **प्रज्ञाविवर्धन-कार्त्तिकेय-स्तोत्रम्**: प्रत्यूषं श्रद्धया युक्तो मूको वाचस्पतिर्भवेत् (at dawn; from Puṣya to Puṣya, ten times a day under an aśvattha)
 - **वाणीस्तवनम्**: स पण्डितश्च मेधावी सुकविश्च भवेद् ध्रुवम् (for a year; Yājñavalkya regained his learning)
@@ -127,6 +135,7 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - **सिद्धसरस्वतीस्तोत्रं श्रीमद्-ब्रह्मविरचितम्**: सारस्वतो जनः पाठात् सकृदिष्टार्थलाभवान् (on trayodaśī, twenty-one times)
 - **सरस्वतीस्तोत्रं बृहस्पतिविरचितम्**: तस्य कण्ठे सदा वासं करिष्यामि न संशयः (at the three sandhyās)
 - **सरस्वती-सहस्रनाम-स्तोत्रम्**: सर्वविद्यानिधिः साक्षात् स एव भवति ध्रुवम् (at the three times of day)
+- **सरस्वतीस्तोत्रम्**: ये स्तुवन्ति त्रिकालेषु सर्वविद्यां लभन्ति ते (three times a day)
 - **हयग्रीवाष्टोत्तरशतनामस्तोत्रम्** *custom* (Hayagrīva is आधारं सर्वविद्यानाम् in the dhyāna verse)
 - **श्यामलादण्डकम्** *story* (Kālidāsa's first words after Kālī's grace)
 - विघ्नेश्वर प्रार्थना: विद्यारम्भे विवाहे च प्रवेशे निर्गमे तथा (at the beginning of study)
@@ -148,7 +157,7 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - मातृभूतशतकम्: रोग्यायुरच्छशिवभक्ति धनर्द्धि विद्याः
 - तुलस्यष्टोत्तरशतनामस्तोत्रम्: लक्ष्मीपतिप्रसादेन सर्वविद्याप्रदं नृणाम्
 
-## धनम् ऐश्वर्यं च (wealth; freedom from debt): 50
+## धनम् ऐश्वर्यं च (wealth; freedom from debt): 52
 
 - **लक्ष्म्यष्टोत्तरशतनामस्तोत्रम्**: दारिद्र्यध्वंसनं कृत्वा सर्वमाप्नोत्ययत्नतः (three times a day for six months; or on Fridays for a year)
 - **कनकधारास्तवः**: गुणाधिका गुरुतरभाग्यभागिनो (daily; and the story of the golden āmalakas)
@@ -158,6 +167,7 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - **श्रीस्तोत्रम् (अग्निपुराणान्तर्गतम्)**: सुस्थिरत्वं च राज्यस्य सङ्ग्रामविजयादिकम् (Indra's boon; for the reciter भुक्तिमुक्तिदम्)
 - **महालक्ष्मीकवचम्**: नामत्रयमिदं जप्त्वा स याति परमां श्रियम्
 - **अङ्गारकस्तोत्रम्**: ऋणं तस्य च दौर्भाग्यं दारिद्र्यं च विनश्यति (debt)
+- **देवकृतलक्ष्मीस्तोत्रम्**: हतबन्धुर्लभेद् बन्धुं धनभ्रष्टो धनं लभेत् (also a lost kingdom, kin and good name)
 - **कुबेराष्टोत्तरशतनामस्तोत्रम्** *custom* (the verse itself promises sons and grandsons: पुत्रपौत्रसुखी भवेत्)
 - कार्तवीर्यार्जुन-द्वादशनामस्तोत्रम्: तस्य स्मरणमात्रेण गतं नष्टं च लभ्यते (what is lost is found)
 - सूर्यार्यास्तोत्रम्: तस्य गेहं च देहं च पद्मा सत्यं न मुञ्चति (on saptamī, seven times)
@@ -200,8 +210,9 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - नवग्रहस्तोत्रम्: ऐश्वर्यमतुलं तेषामारोग्यं पुष्टिवर्धनम्
 - कावेरी प्रार्थना *prayer*: आयुष्यं देहि चाऽऽरोग्यं ऋणान्मुक्तं कुरुष्व माम् (debt)
 - विष्णुसहस्रनामस्तोत्रम्: अचलां श्रियमाप्नोति श्रेयः प्राप्नोत्यनुत्तमम्
+- श्रीरामपट्टाभिषेकः: पुत्रकामश्च पुत्रान् वै धनकामो धनानि च (heard)
 
-## जयः (victory): 18
+## जयः (victory): 19
 
 - **आदित्यहृदयम्**: एतत् त्रिगुणितं जप्त्वा युद्धेषु विजयिष्यसि (three times)
 - **दुर्गा-स्तुतिः (अर्जुन-कृता)**: विवादे जयमाप्नोति बद्धो मुच्यति बन्धनात् (disputes and battle)
@@ -221,8 +232,9 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - सूर्यसहस्रनामस्तोत्रम्: स जित्वा समरे शत्रूनभ्येति गृहमक्षतः (heard before going to battle)
 - आदित्यहृदयम् (भविष्योत्तरपुराणोक्तम्): सर्वसिद्धिमवाप्नोति सर्वत्र विजयी भवेत्
 - विष्णुसहस्रनामस्तोत्रम्: भजन्ति ये पुष्कराक्षं न ते यान्ति पराभवम्
+- श्रीरामपट्टाभिषेकः: महीं विजयते राजा रिपूंश्चाप्यधितिष्ठति
 
-## भयनिवृत्तिः (protection: danger, travel, captivity, bad dreams): 27
+## भयनिवृत्तिः (protection: danger, travel, captivity, bad dreams): 29
 
 - **आपदुद्धारक-द्वादशमुख-हनुमान्-स्तोत्रम्**: पठेत् स्तोत्रं प्रमुच्येत भयेभ्यः सर्वतो नरः (beasts, thieves, floods, famine)
 - **मार्गबन्धुस्तोत्रम्**: तस्यार्थसिद्धिं विधत्ते मार्गमध्येऽभयं चाऽऽशुतोषो महेशः (on setting out on a journey)
@@ -234,6 +246,8 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - **दुर्गास्तोत्रम्**: श्रुत्वा स्तोत्रं मासमेकं बन्धनान्मुच्यते ध्रुवम् (captivity: heard for a month; also fire, robbers, beasts)
 - **दुर्गास्तोत्रम् (युधिष्ठिरकृतम्)**: प्रवासे नगरे वाऽपि सङ्ग्रामे शत्रुसङ्कटे (travel, forests, sea, mountains)
 - **हनुमान् चालीसा**: भूत पिशाच निकट नहिं आवै (captivity: a hundred recitations)
+- **इन्द्राक्षीस्तोत्रम्**: चोरव्याधिभयस्थाने मनसा ह्यनुचिन्तयन् (thieves and disease; recalled in the mind)
+- **शरणागतिः**: अभयं सर्वभूतेभ्यो ददाम्येतद् व्रतं मम (Rāma's vow to whoever takes refuge once)
 - **आपदुद्धारण-स्तोत्रम्** *custom* (the name; for distress of every kind)
 - **अर्जुन-नामानि (विराटपर्वान्तर्गतम्)** *custom* (in thunder and lightning)
 - दुर्गा-स्तुतिः (अर्जुन-कृता): यक्षरक्षःपिशाचेभ्यो न भयं विद्यते सदा
@@ -270,7 +284,7 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - रामाष्टोत्तरशतनामस्तोत्रम्: अनुग्रहं ग्रहा यान्ति शान्तिमायान्त्युपद्रवाः
 - कलिदोषनिवारणस्तोत्रम्: ऋतुपर्णस्य राजर्षेः कीर्तनं कलिनाशनम् (the ill of Kali, not of a planet)
 
-## विघ्ननिवृत्तिः कार्यसिद्धिश्च (no obstacles; success in a task): 11
+## विघ्ननिवृत्तिः कार्यसिद्धिश्च (no obstacles; success in a task): 12
 
 - **विघ्नेश्वर प्रार्थना**: सङ्ग्रामे सर्वकार्येषु विघ्नस्तस्य न जायते (study, wedding, entering, setting out)
 - **गणाष्टकम्**: सिद्‌ध्यन्ति सर्वकार्याणि विद्यावान् धनवान् भवेत्
@@ -283,11 +297,13 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - दुर्गास्तोत्रम् (युधिष्ठिरकृतम्): तस्य सर्वाणि कार्याणि सिद्धिं यास्यन्ति पाण्डवाः
 - कार्त्तिकेयाष्टोत्तरशतनामस्तोत्रम्: विघ्नकारीणि तद्गेहे यत्रैवं संस्तुवन्ति माम्
 - सूर्यार्यास्तोत्रम्: सिद्धिः सकलकार्याणां गाथेयं संसृता रवेः
+- श्रीरामपट्टाभिषेकः: विनायकाश्च शाम्यन्ति गृहे तिष्ठन्ति यस्य वै
 
-## पितरः (the ancestors): 3
+## पितरः (the ancestors): 4
 
 - **स्वधास्तोत्रम्**: श्राद्धकाले स्वधास्तोत्रं यः शृणोति समाहितः (heard at the śrāddha)
 - **गङ्गादशहरास्तोत्रम्**: त्रयस्त्रिंशच्छतं पूर्वान् पितॄनथ पितामहान् (by worship of Gaṅgā with the mantra that follows)
+- **गङ्गावतरणम्**: प्रीयन्ते पितरस्तस्य प्रीयन्ते दैवतानि च (recited to others; the Umāsaṃhitā also names it for pitṛ-tarpaṇa)
 - शक्त्यष्टोत्तरशतदिव्यस्थानीयनामस्तोत्रम्: गोदाने श्राद्धकाले वा अहन्यहनि वा पुनः (recited at a śrāddha)
 
 ## अन्तकालः (the hour of death): 11
@@ -304,7 +320,7 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - तुलसी-वन्दनम्: यमस्तं नेक्षितुं शक्तः किमु दूता भयङ्कराः (for wearing the earth of the tulasī root)
 - भीष्मस्तुतिः *story* (Bhīṣma's last words)
 
-## पापक्षयः (sins removed; forgiveness): 32
+## पापक्षयः (sins removed; forgiveness): 36
 
 - **रामस्तवराजस्तोत्रम्**: सर्वैः प्रमुच्यते पापैः कल्पायुतशतोद्भवैः
 - **कृष्णाष्टकम् ३**: कोटिजन्मकृतं पापं स्मरणेन विनश्यति (on rising)
@@ -314,6 +330,7 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - **क्षमा प्रार्थना** *prayer*: विहितमविहितं वा सर्वमेतत् क्षमस्व (forgiveness, at the end of worship)
 - **गङ्गादशहरास्तोत्रम्**: दशपापहरा यस्मात् तस्माद् दशहरा स्मृता (the ten sins; Daśaharā)
 - **गङ्गाष्टकम्**: सर्वपापविनिर्मुक्तो विष्णुलोकं स गच्छति
+- **गायत्रीकवचम्**: मुच्यते सर्वपापेभ्यः परं ब्रह्माधिगच्छति (read after the japa)
 - वेङ्कटेश-अष्टकम्: त्रिकाले यः पठेन्नित्यं पापं तस्य न विद्यते
 - वेङ्कटेशद्वादशनामस्तोत्रम्: सर्वपापविनिर्मुक्तो विष्णोः सायुज्यमाप्नुयात्
 - अहल्याकृत-रामस्तोत्रम्: स मुच्यतेऽखिलैः पापैः परं ब्रह्माधिगच्छति
@@ -338,8 +355,11 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - शक्त्यष्टोत्तरशतदिव्यस्थानीयनामस्तोत्रम्: यः पठेच्छृणुयाद् वाऽपि सर्वपापैः प्रमुच्यते
 - सुग्रीवकृत-रामस्तोत्रम्: स ब्रह्महा सुरापो वा मुच्यते सर्वपातकैः (by the name of Rāma)
 - रामगीता: स मुच्यते पातकराशिभिः क्षणात्
+- दत्तात्रेयस्तोत्रम्: सर्वपापं शमं याति
+- श्रीरामपट्टाभिषेकः: सर्वपापैः प्रमुच्येत दीर्घमायुरवाप्नुयात्
+- गङ्गावतरणम्: सर्वे पापाः प्रणश्यन्ति आयुः कीर्तिश्च वर्धते (heard)
 
-## भक्तिर्मोक्षश्च (devotion and liberation): 45
+## भक्तिर्मोक्षश्च (devotion and liberation): 46
 
 - **परब्रह्म-प्रातः स्मरण-स्तोत्रम्**: प्रातःकाले पठेद् यस्तु स गच्छेत् परमं पदम् (in the morning)
 - **विष्णुभुजङ्गप्रयातस्तोत्रम्**: समाश्रित्य योगं व्रजत्यच्युतं त्वाम्
@@ -386,3 +406,4 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - गङ्गाष्टोत्तरशतनामस्तोत्रम्: सोऽन्ते गङ्गामनुप्राप्य प्रयाति परमं पदम्
 - श्रीतुलसीषोडशकनामस्तोत्रम्: लभते सुतरां भक्तिम् अन्ते विष्णुपदं लभेत्
 - सीताष्टोत्तरशतनामस्तोत्रम्: स्तोत्राणामुत्तमं चेदं भुक्तिमुक्तिप्रदं नृणाम्
+- स्कन्दोत्पत्तिः: आयुष्मान् पुत्रपौत्रैश्च स्कन्दसालोक्यतां व्रजेत् (Skanda's world, for one devoted to Kārttikeya)
