@@ -28,13 +28,17 @@
 \newif\ifstotrameta \stotrametatrue
 \newcommand{\stotradata}[2]{\csgdef{sm@m@#1}{#2}}
 \let\sm@file\@empty  \let\sm@sect\sect
-\renewcommand{\sect}[1]{\ifx\sm@file\@empty\sm@sect{#1}\else
+\let\sm@cur\@empty  \newcount\sm@n    % the titles after the first in a file are \label{f:file:2}, ...
+\renewcommand{\sect}[1]{\ifx\sm@file\@empty\sm@sect{#1}\ifx\sm@cur\@empty\else\global\advance\sm@n1 \label{f:\sm@cur:\the\sm@n}\fi\else
   \ifstotrameta\ifcsdef{sm@m@\sm@file}{\clearmeta\letcs\sA{sm@m@\sm@file}\global\let\sA\sA\global\MetaWaitstrue}{}\fi
   \sm@sect{#1}\label{f:\sm@file}\global\let\sm@file\@empty\fi}
-\newcommand{\stotrafile}[1]{\gdef\sm@file{#1}\begingroup\let\chapt\sect\inputbook{#1}\endgroup\global\let\sm@file\@empty}
+\let\sm@dnsub\dnsub    % the two verses for eclipses have only a small title
+\renewcommand{\dnsub}[1]{\sm@dnsub{#1}\ifx\sm@file\@empty\else\phantomsection\label{f:\sm@file}\global\let\sm@file\@empty\fi}
+\newcommand{\stotrafile}[1]{\gdef\sm@file{#1}\gdef\sm@cur{#1}\global\sm@n1 \begingroup\let\chapt\sect\inputbook{#1}\endgroup\global\let\sm@file\@empty\global\let\sm@cur\@empty}
 % ---------- indices (indices-data.tex, written by scripts/indices.py)
 \newcommand{\stotraindex}[2]{\closeprev\clearpage\gdef\Part{}\thispagestyle{opening}\markright{#1}\phantomsection\pdfbookmark[1]{#1}{x:\thepage}\addtocontents{toc}{\protect\storyline{#1}{}{\thepage}{x:#1}}\hypertarget{x:#1}{}%
   {\centering\color{accent}\fs{29}{40}#1\par\vspace{4pt}\usebox{\kG}\par}\vspace{2mm}{\columnsep10mm\columnseprule0pt\begin{multicols}{2}#2\end{multicols}}}
+\newcommand{\indexnote}[1]{{\centering\fs{12}{17}#1\par}}
 \newcommand{\indexgroup}[1]{\groupline{#1}}
 \newcommand{\indexletter}[1]{\par\addvspace{9pt}\Needspace{3\baselineskip}{\centering\color{accent}\fs{17}{23}#1\par}\nopagebreak}
 \newcommand{\indexentry}[2]{\ifcsdef{r@f:#2}{\par\addvspace{3pt}\noindent\hyperref[f:#2]{\parbox{\linewidth}{\raggedright\fs{13.5}{18}\hangindent1em #1\hskip.5em\null{\color{gold}\leaders\hbox to .5em{\hss.\hss}\hfill}\nobreak\enspace\textcolor{accent}{\dn{\getpagerefnumber{f:#2}}}}}\par}{\typeout{NOINDEX #2}}}

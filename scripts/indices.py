@@ -48,7 +48,10 @@ KIND = [(r'सहस्र-?नाम', 'सहस्रनामस्तोत
     ('पञ्चरत्न', 'पञ्चरत्नानि'), ('भुजङ्ग', 'भुजङ्गस्तोत्राणि'), ('ष्टकम्', 'अष्टकानि'), ('प्रातः', 'प्रातःस्मरणस्तोत्राणि'), ('दशकम्|पञ्चकम्|शतकम्', 'दशकादीनि'),
     ('कवच|रक्षा', 'कवचानि'), ('सुप्रभात', 'सुप्रभातानि'), ('गद्य|चूर्णिका|दण्डक', 'गद्यानि दण्डकानि च'), ('मङ्गला', 'मङ्गलानि'), ('स्तवः|स्तवराज|स्तवनम्|स्तवम्', 'स्तवाः'), ('स्तुतिः', 'स्तुतयः'),
     ('गीता|उपदेश|ोपदेश|हृदयम्|सम्भाषण|संवाद', 'गीतोपदेशाः')]
-KIND_ORDER = [k for _, k in KIND] + ['स्तोत्राणि']
+# collections: every titled part is indexed under its own name and links to its own place (\label{f:file:2} is the second title)
+PARTS = {'NityaShloka': 'नित्यस्मरणानि', 'RogaNivaranaShloka': None}
+PART_DEITY = [('हरि', 'विष्णुः'), ('यमधर्म', 'यमः')]
+KIND_ORDER = ['नित्यस्मरणानि'] + [k for _, k in KIND] + ['स्तोत्राणि']
 AKSHARA = 'अआइईउऊऋॠऌएऐओऔकखगघङचछजझञटठडढणतथदधनपफबभमयरलवशषसह'
 
 
@@ -61,12 +64,24 @@ def files():
         if m: yield m[1]
 
 
-def entry(f):
-    raw = open(f + '.tex', encoding='utf-8').read(); t = re.sub(r'(?<!\\)%.*', '', raw)
+def parts(f):
+    """[(reference, text)]: the whole file, or one for each title of a collection"""
+    raw = open(f + '.tex', encoding='utf-8').read()
+    if os.path.basename(f) not in PARTS: return [(f, raw)]
+    ps = re.split(r'(?m)^(?=\\sect\{)', raw)[1:]
+    return [(f if n == 1 else f'{f}:{n}', p) for n, p in enumerate(ps, 1)]
+
+
+def title(raw):
+    t = re.sub(r'(?<!\\)%.*', '', raw)
+    m = next((m for c in ('sect|chapt', 'dnsub') for m in [re.search(r'\\(?:%s)\{((?:[^{}]|\{[^{}]*\})*)\}' % c, t)] if m), None); return strip(m[1]) if m else None
+
+
+def entry(f, raw):
+    ref, f = f, f.split(':')[0]; name = os.path.basename(f); t = re.sub(r'(?<!\\)%.*', '', raw)
     meta = {k: v.strip() for k, v in re.findall(r'(?m)^% (\w+):\s*(.+)$', raw)}
-    m = re.search(r'\\(?:sect|chapt)\{((?:[^{}]|\{[^{}]*\})*)\}', t)
-    if not m: return None
-    e = {'file': f, 'title': strip(m[1]), 'guess': []}
+    if not title(raw): return None
+    e = {'file': ref, 'title': title(raw), 'guess': []}
     close = ' '.join(x for x in t.split('\n')[-12:])
     def pick(key, table, other):
         known = [table[v.strip()] for v in meta.get(key, '').split(',') if v.strip() in table]
@@ -76,7 +91,7 @@ def entry(f):
         return x
     e['source'] = pick('source', SOURCE, lambda: ['अध्यात्मरामायणम्'] if 'adhyatma-ramayana' in f else next(([n] for w, n in COLOPHON if w in close), []))
     e['author'] = pick('composer', AUTHOR, lambda: ['आदिशङ्कराचार्यः'] if re.search(r'ङ्कराचार्य(विरचित|कृत)|ङ्कराचार्येण|ङ्करभगवत', close) and 'composer' not in meta else [])
-    e['deity'] = pick('deity', DEITY, lambda: next(([n] for w, n in TITLE_DEITY if w in e['title']), None) or [DEITY.get(GROUP.get(f.split('/')[1]), 'अन्ये')])
+    e['deity'] = pick('deity', DEITY, lambda: next(([n] for w, n in (PART_DEITY if name in PARTS else []) + TITLE_DEITY if w in e['title']), None) or [DEITY.get(GROUP.get(f.split('/')[1]), 'अन्ये')])
     vs = [v for v in chandas.verses(raw) if v]; c = collections.Counter(chandas.verse(v) for v in vs); c.pop('त्रिष्टुप्/जगती', None)
     trio = [k for k in ('इन्द्रवज्रा', 'उपेन्द्रवज्रा', 'उपजातिः') if c[k]]
     if len(trio) > 1: n = sum(c.pop(k) for k in trio); c['उपजातिः'] = n
@@ -87,6 +102,7 @@ def entry(f):
     e['seen'] = {k for k in c if k}; e['chandas'] = pick('chandas', CHANDAS, lambda: [e['scan']] if e['scan'] else [])
     e['kind'] = [k for w, k in KIND if re.search(w, e['title'])][:2] or ['स्तोत्राणि']
     if 'शतकम्' in e['title']: e['kind'] = ['दशकादीनि']
+    if PARTS.get(name): e['kind'] = [PARTS[name]]
     if any('नाम' in k for k in e['kind']): e['kind'] = e['kind'][:1]
     first = next((v for v in vs if not re.search(r'शुक्लाम्बरधरं|उवाच|ऊचुः', v[0])), None)
     e['first'] = strip(first[0]) if first else None
@@ -98,7 +114,7 @@ def key(s):
 
 
 def main():
-    es = [e for e in map(entry, files()) if e]
+    es = [e for f in files() for e in [entry(*p) for p in parts(f)] if e]
     if '--report' in sys.argv:
         for k in ('chandas', 'source', 'author'):
             print(f'== {k}: worked out for'); [print('  ', e['file'][8:], '→', *e[k]) for e in es if {'author': 'composer'}.get(k, k) in e['guess']]
@@ -109,7 +125,7 @@ def main():
     out = ['% Written by scripts/indices.py: do not edit. Run it again after changing stotras.tex or a metadata block.']
     for e in es:
         m = [', '.join(e['chandas'][:2]), *e['source'][:1], *e['author'][:1]]; m = [x for x in m if x]
-        if m: out.append('\\stotradata{%s}{%s}' % (e['file'], '\\mdot '.join(m)))
+        if m and ':' not in e['file']: out.append('\\stotradata{%s}{%s}' % (e['file'], '\\mdot '.join(m)))
     open('stotra-data.tex', 'w', encoding='utf-8').write('\n'.join(out) + '\n'); out = out[:1]
     def index(title, field, order=None, least=1):
         g = collections.defaultdict(list)
@@ -122,12 +138,20 @@ def main():
             out.append('\\indexgroup{%s}' % k); out.extend('\\indexentry{%s}{%s}' % (e['title'], e['file']) for e in sorted(g[k], key=lambda e: key(e['title'])))
         out.append('}')
     index('स्तोत्रप्रकारसूची', 'kind', KIND_ORDER); index('देवतासूची', 'deity'); index('छन्दःसूची', 'chandas'); index('मूलग्रन्थसूची', 'source'); index('कर्तृसूची', 'author')
+    import phala    # indices/phala.tsv: what each stotra is recited for
+    rows, errors = phala.load()
+    if errors: sys.exit('\n'.join(errors))
+    out.append('\\stotraindex{फलसूची}{%\n\\indexnote{† फलश्रुतौ नोक्तम्, आचारात् कथातो वा}')
+    for k, sa, _ in phala.HEADINGS:
+        out.append('\\indexgroup{%s}' % sa)
+        out.extend('\\indexentry{%s%s}{%s}' % (x['title'], '\\,†' if x['evidence'] in ('custom', 'story') else '', x['ref']) for x in sorted((x for x in rows if x['heading'] == k), key=lambda x: key(x['title'])))
+    out.append('}')
     out.append('\\stotraindex{आद्यपादसूची}{%'); last = ''
     for e in sorted((e for e in es if e['first']), key=lambda e: key(e['first'])):
         w = e['first'].split(); s = ' '.join(w[:4]) if len(' '.join(w[:4])) < 34 else ' '.join(w[:3]); s = s.rstrip('-'); a = re.sub(r'^(ॐ|श्री-?)\s*', '', s)[:1]
         if a != last: out.append('\\indexletter{%s}' % a); last = a
         out.append('\\indexentry{%s}{%s}' % (s, e['file']))
-    out.append('}'); open('indices-data.tex', 'w', encoding='utf-8').write('\n'.join(out) + '\n'); print(len(es), 'stotras')
+    out.append('}'); open('indices-data.tex', 'w', encoding='utf-8').write('\n'.join(out) + '\n'); print(len(list(files())), 'files,', len(es), 'titles')
 
 
 if __name__ == '__main__': main()

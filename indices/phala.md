@@ -1,8 +1,8 @@
-# फलसूची: which stotra for what (draft)
+# फलसूची: which stotra for what
 
 Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala.tsv`; correct the table, not this page.
 
-**Bold**: chiefly for this (an editorial judgement). Plain: promises it among other things. Every quote is from the stotra as printed. No label: the phalaśruti says so. *prayer*: the stotra asks for it. *story*: told of the stotra. *custom*: in use, with no verse behind it.
+**Bold**: chiefly for this (an editorial judgement, not shown in the book). Plain: promises it among other things. Every quote is from the stotra as printed. No label: the phalaśruti says so. *prayer*: the stotra asks for it. *story*: told of the stotra. *custom*: in use, with no verse behind it.
 
 ## सन्तानम् (children): 38
 
@@ -74,7 +74,7 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - उमामहेश्वरस्तोत्रम्: स सर्वसौभाग्य-फलानि भुङ्क्ते (saubhāgya, in the general sense; at the three sandhyās)
 - अर्धनारीश्वर-अष्टकम्: प्राप्नोति सौभाग्यमनन्तकालं (saubhāgya, in the general sense)
 
-## आरोग्यम् आयुश्च (health and long life): 38
+## आरोग्यम् आयुश्च (health and long life): 42
 
 - **वैद्यनाथाष्टकम्**: जपेन्नामत्रयं नित्यं महारोगनिवारणम् (daily)
 - **धन्वन्तर्यष्टोत्तरशतनामस्तोत्रम्**: यः पठेत् सततं भक्त्या नीरोगः सुखभाग् भवेत्
@@ -88,6 +88,9 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - **नारायण केशादिपादवर्णनम्** *prayer*: स्फीतं लीलावतारैरिदमिह कुरुतामायुरारोग्यसौख्यम् (the poet himself was healed, by tradition)
 - **सुब्रह्मण्यभुजङ्गम्**: अपस्मारकुष्ठक्षयार्शःप्रमेह (told of the vibhūti in the leaf at Tiruchendur, not of the recitation)
 - **चन्द्रशेखराष्टकम्**: यत्र कुत्र च यः पठेन्न हि तस्य मृत्युभयं भवेत् (no fear of death; full life and health)
+- **चक्षुरारोग्य-श्लोकः**: भुक्तमात्रे स्मरेद् यस्तु चक्षुस्तस्य न हीयते (the eyes; just after a meal)
+- **रोगनिवारणश्लोकाः**: नश्यन्ति सकला रोगाः सत्यं सत्यं वदाम्यहम्
+- **क्रिमि-नाशन-मन्त्राः** *prayer*: अत्रि॑णा त्वा क्रिमे हन्मि। (Vedic mantras against infection)
 - **धन्वन्तरि-स्तोत्रम् (मत्स्य पुराणान्तर्गतम्)** *custom* (Dhanvantari, the physician of the gods; asked only in general terms in the stotra)
 - सूर्यार्यास्तोत्रम्: निधिरेश दरिद्राणां रोगिणां परमौषधम्
 - आदित्याष्टोत्तरशतनामस्तोत्रम्: सर्वपापविनिर्मुक्तः सर्वरोगविवर्जितः
@@ -110,7 +113,8 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - राहुपञ्चविंशतिनामस्तोत्रम्: आरोग्यं पुत्रमतुलां श्रियं धान्यं पशूंस्तथा (and a hundred years)
 - गङ्गाष्टोत्तरशतनामस्तोत्रम्: आरोग्यमतुलं सौख्यं लभते नात्र संशयः (on rising)
 - कावेरी प्रार्थना *prayer*: आयुष्यं देहि चाऽऽरोग्यं ऋणान्मुक्तं कुरुष्व माम् (while bathing)
-- नित्यश्लोकाः: जीवेद् वर्षशतं प्राज्ञ अपमृत्युविवर्जितः (the cirañjīvi verses: long life, no untimely death)
+- चिरञ्जीविस्तोत्रम्: जीवेद् वर्षशतं प्राज्ञ अपमृत्युविवर्जितः (long life, no untimely death; daily)
+- तुलसी-वन्दनम्: रोगाणामभिवन्दिता निरसनी सिक्तान्तक-त्रासिनी (on sprinkling the tulasī with water)
 - अर्धनारीश्वर-अष्टकम्: भक्त्या स मान्यो भुवि दीर्घजीवी (long life)
 - उमामहेश्वरस्तोत्रम्: शतायुरन्ते शिवलोकमेति (long life)
 - एकादशमुखहनुमत्कवचम्: द्विवारं वा त्रिवारं वा पठन्नायुष्यमाप्नुयात् (long life; two or three times a day)
@@ -218,7 +222,7 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - आदित्यहृदयम् (भविष्योत्तरपुराणोक्तम्): सर्वसिद्धिमवाप्नोति सर्वत्र विजयी भवेत्
 - विष्णुसहस्रनामस्तोत्रम्: भजन्ति ये पुष्कराक्षं न ते यान्ति पराभवम्
 
-## भयनिवृत्तिः (protection: danger, travel, captivity, bad dreams): 26
+## भयनिवृत्तिः (protection: danger, travel, captivity, bad dreams): 27
 
 - **आपदुद्धारक-द्वादशमुख-हनुमान्-स्तोत्रम्**: पठेत् स्तोत्रं प्रमुच्येत भयेभ्यः सर्वतो नरः (beasts, thieves, floods, famine)
 - **मार्गबन्धुस्तोत्रम्**: तस्यार्थसिद्धिं विधत्ते मार्गमध्येऽभयं चाऽऽशुतोषो महेशः (on setting out on a journey)
@@ -231,6 +235,7 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - **दुर्गास्तोत्रम् (युधिष्ठिरकृतम्)**: प्रवासे नगरे वाऽपि सङ्ग्रामे शत्रुसङ्कटे (travel, forests, sea, mountains)
 - **हनुमान् चालीसा**: भूत पिशाच निकट नहिं आवै (captivity: a hundred recitations)
 - **आपदुद्धारण-स्तोत्रम्** *custom* (the name; for distress of every kind)
+- **अर्जुन-नामानि (विराटपर्वान्तर्गतम्)** *custom* (in thunder and lightning)
 - दुर्गा-स्तुतिः (अर्जुन-कृता): यक्षरक्षःपिशाचेभ्यो न भयं विद्यते सदा
 - परशुरामकृत-दुर्गास्तोत्रम्: राजद्वारे श्मशाने च कारागारे च बन्धने
 - आदित्यहृदयम्: कीर्तयन् पुरुषः कश्चिन्नावसीदति राघव (in danger, hardship, wilderness)
@@ -285,7 +290,7 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - **गङ्गादशहरास्तोत्रम्**: त्रयस्त्रिंशच्छतं पूर्वान् पितॄनथ पितामहान् (by worship of Gaṅgā with the mantra that follows)
 - शक्त्यष्टोत्तरशतदिव्यस्थानीयनामस्तोत्रम्: गोदाने श्राद्धकाले वा अहन्यहनि वा पुनः (recited at a śrāddha)
 
-## अन्तकालः (the hour of death): 10
+## अन्तकालः (the hour of death): 11
 
 - **यमाष्टकम्**: यमात् तस्य भयं नास्ति सर्वपापात् प्रमुच्यते (no fear of Yama; on rising)
 - **यमभयनिवारणस्तोत्रम्** *prayer*: कृतताडन परिपीडन मरणागमसमये
@@ -296,9 +301,10 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - कृष्णाष्टोत्तरशतनामस्तोत्रम्: अन्ते कृष्णस्मरणदं भवतापत्रयापहम् (remembrance of Kṛṣṇa at death)
 - श्री-स्कान्दपुराणान्तर्गत-मार्गशीर्ष-माहात्म्ये कृष्ण-नाम-माहात्म्यम्: प्रेतत्वं सोऽपि नाऽऽप्नोति अन्ते श्रीकृष्णकीर्तनात्
 - हरिहराष्टोत्तरशतनामस्तोत्रम्: कुर्यादिमांस्रजमहो स यमं न पश्येत्
+- तुलसी-वन्दनम्: यमस्तं नेक्षितुं शक्तः किमु दूता भयङ्कराः (for wearing the earth of the tulasī root)
 - भीष्मस्तुतिः *story* (Bhīṣma's last words)
 
-## पापक्षयः (sins removed; forgiveness): 30
+## पापक्षयः (sins removed; forgiveness): 32
 
 - **रामस्तवराजस्तोत्रम्**: सर्वैः प्रमुच्यते पापैः कल्पायुतशतोद्भवैः
 - **कृष्णाष्टकम् ३**: कोटिजन्मकृतं पापं स्मरणेन विनश्यति (on rising)
@@ -326,7 +332,9 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - कावेरी प्रार्थना *prayer*: सर्वपापक्षयकरे मम पापं विनाशय (while bathing)
 - यमाष्टकम्: यमात् तस्य भयं नास्ति सर्वपापात् प्रमुच्यते
 - स्वधास्तोत्रम्: मुच्यते सर्वपापेभ्यो वाजपेयफलं लभेत्
-- नित्यश्लोकाः: पञ्चकं ना स्मरेन्नित्यं महापातकनाशनम् (the five kanyās)
+- पञ्चकन्यास्मरणम्: पञ्चकं ना स्मरेन्नित्यं महापातकनाशनम् (daily)
+- साम्बशिव-स्मरणम्: दुरितान्यपयान्ति दूरदूरे
+- तुलसी-वन्दनम्: नश्यन्ति तानि तुलसीवनदर्शनेन (on going to the tulasī grove)
 - शक्त्यष्टोत्तरशतदिव्यस्थानीयनामस्तोत्रम्: यः पठेच्छृणुयाद् वाऽपि सर्वपापैः प्रमुच्यते
 - सुग्रीवकृत-रामस्तोत्रम्: स ब्रह्महा सुरापो वा मुच्यते सर्वपातकैः (by the name of Rāma)
 - रामगीता: स मुच्यते पातकराशिभिः क्षणात्
@@ -376,5 +384,5 @@ Made by `python3 scripts/phala.py --list > indices/phala.md` from `indices/phala
 - त्रिवेणीस्तोत्रम्: तस्य वेणी प्रसन्ना स्याद् विष्णुलोकं स गच्छति (in the morning)
 - गङ्गास्तोत्रम्: येषां हृदये गङ्गाभक्तिस्तेषां भवति सदा सुखमुक्तिः
 - गङ्गाष्टोत्तरशतनामस्तोत्रम्: सोऽन्ते गङ्गामनुप्राप्य प्रयाति परमं पदम्
-- नित्यश्लोकाः: लभते सुतरां भक्तिम् अन्ते विष्णुपदं लभेत् (the sixteen names of Tulasī)
+- श्रीतुलसीषोडशकनामस्तोत्रम्: लभते सुतरां भक्तिम् अन्ते विष्णुपदं लभेत्
 - सीताष्टोत्तरशतनामस्तोत्रम्: स्तोत्राणामुत्तमं चेदं भुक्तिमुक्तिप्रदं नृणाम्

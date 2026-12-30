@@ -52,11 +52,11 @@
 
 
 
-\fontspec[Script=Devanagari]{Siddhanta}
 \sect{क्रिमि-नाशन-मन्त्राः}
 \vspace{-1ex}
 \centerline{\normalsize (तैत्तिरीयारण्यकम्/प्रपाठकः – ४/अनुवाकाः ३६--४०)}
-\setmainfont[Script=Devanagari]{Siddhanta}
+\begingroup    % the font of the svaras is for these mantras only
+\IfFontExistsTF{Siddhanta}{\fontspec[Script=Devanagari]{Siddhanta}}{\IfFontExistsTF{Noto Serif Devanagari}{\fontspec[Script=Devanagari,Scale=1.3]{Noto Serif Devanagari}}{}}
 \setlength{\emergencystretch}{3em}
 
 %७.३६.१
@@ -113,3 +113,4 @@
 ए अ॒स्मे अ॒स्मे।
 सुव॒र्न ज्योतीः᳚॥८१॥
 
+\endgroup

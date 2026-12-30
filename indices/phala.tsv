@@ -1,5 +1,6 @@
-# फलसूची: which stotra promises what. DRAFT, not used by any book yet. Checked by: python3 scripts/phala.py
+# फलसूची: which stotra promises what. Printed by scripts/indices.py as फलसूची. Check: python3 scripts/phala.py
 # stotra | heading | main (*) | evidence | quote (exactly as in the stotra file) | note (time, term, condition)
+# In a collection (नित्यश्लोकाः) the quote finds the part; where there is no quote, write File:title of the part
 # evidence: verse = the phalaśruti says so; prayer = the stotra asks for it; story = told of the stotra; custom = in use, no verse behind it
 # main (*) is an editorial judgement: the stotra is chiefly for this, and does not merely list it among other things
 ShashthiDeviStotram|santana|*|verse|अपुत्रो लभते पुत्रं वरं सुचिरजीवनम्|heard for a year
@@ -97,7 +98,11 @@ RahuPanchavimshatiNamaStotram|arogya||verse|आरोग्यं पुत्�
 GangaAshtottaraShatanamaStotram|arogya||verse|आरोग्यमतुलं सौख्यं लभते नात्र संशयः|on rising
 KaveriPrarthana|arogya||prayer|आयुष्यं देहि चाऽऽरोग्यं ऋणान्मुक्तं कुरुष्व माम्|while bathing
 ChandrashekharashtakamMarkandeya|arogya|*|verse|यत्र कुत्र च यः पठेन्न हि तस्य मृत्युभयं भवेत्|no fear of death; full life and health
-NityaShloka|arogya||verse|जीवेद् वर्षशतं प्राज्ञ अपमृत्युविवर्जितः|the cirañjīvi verses: long life, no untimely death
+NityaShloka|arogya||verse|जीवेद् वर्षशतं प्राज्ञ अपमृत्युविवर्जितः|long life, no untimely death; daily
+NityaShloka|arogya|*|verse|भुक्तमात्रे स्मरेद् यस्तु चक्षुस्तस्य न हीयते|the eyes; just after a meal
+NityaShloka|arogya||verse|रोगाणामभिवन्दिता निरसनी सिक्तान्तक-त्रासिनी|on sprinkling the tulasī with water
+RogaNivaranaShloka|arogya|*|verse|नश्यन्ति सकला रोगाः सत्यं सत्यं वदाम्यहम्|
+RogaNivaranaShloka|arogya|*|prayer|अत्रि॑णा त्वा क्रिमे हन्मि।|Vedic mantras against infection
 ArdhanarishwaraStotram|arogya||verse|भक्त्या स मान्यो भुवि दीर्घजीवी|long life
 UmamaheshwaraStotram|arogya||verse|शतायुरन्ते शिवलोकमेति|long life
 EkadashamukhaHanumatKavacham|arogya||verse|द्विवारं वा त्रिवारं वा पठन्नायुष्यमाप्नुयात्|long life; two or three times a day
@@ -221,6 +226,7 @@ NavagrahaStotram|bhaya||verse|नरनारीनृपाणां च भव
 KartaviryarjunaStotram|bhaya||verse|चोरादि-दुष्टभय-नाशम् इष्टदं तं|thieves
 VakratundaMahaganapatiSahasranamaStotram|bhaya||verse|शाकिनीडाकिनीरक्षोयक्षग्रहभयापहम्|
 VishnuSahasranamaStotram|bhaya||verse|दुर्गाण्यतितरत्याशु पुरुषः पुरुषोत्तमम्|
+NityaShloka:अर्जुन-नामानि|bhaya|*|custom||in thunder and lightning
 NavagrahaStotram|graha|*|verse|ग्रहनक्षत्रजाः पीडास्तस्कराग्निसमुद्भवाः|
 NavagrahaPidaharaStotram|graha|*|prayer|आरोग्यं प्रददातु नो दिनकरश्चन्द्रो यशो निर्मलं|
 AdityaAshtottaraShatanamaStotram|graha|*|verse|पीडाशान्तिर्भवेत् तस्य ग्रहाणां च विशेषतः|Sun; on Sundays
@@ -259,6 +265,7 @@ ParashuramakrtaRamaStotram|anta||verse|त्वद्भक्तिस्त�
 KrishnaAshtottaraShatanamaStotram|anta||verse|अन्ते कृष्णस्मरणदं भवतापत्रयापहम्|remembrance of Kṛṣṇa at death
 KrishnaNamaMahatmyam|anta||verse|प्रेतत्वं सोऽपि नाऽऽप्नोति अन्ते श्रीकृष्णकीर्तनात्|
 HariharaAshtottaraShatanamaStotram|anta||verse|कुर्यादिमांस्रजमहो स यमं न पश्येत्|
+NityaShloka|anta||verse|यमस्तं नेक्षितुं शक्तः किमु दूता भयङ्कराः|for wearing the earth of the tulasī root
 BhishmaStuti|anta||story||Bhīṣma's last words
 VenkateshaAshtakam|papa||verse|त्रिकाले यः पठेन्नित्यं पापं तस्य न विद्यते|
 VenkateshaDwadashaNamaStotram|papa||verse|सर्वपापविनिर्मुक्तो विष्णोः सायुज्यमाप्नुयात्|
@@ -286,7 +293,9 @@ GangaAshtottaraShatanamaStotram|papa||verse|तस्य पापानि न�
 KaveriPrarthana|papa||prayer|सर्वपापक्षयकरे मम पापं विनाशय|while bathing
 Yamashtakam|papa||verse|यमात् तस्य भयं नास्ति सर्वपापात् प्रमुच्यते|
 SvadhaStotram|papa||verse|मुच्यते सर्वपापेभ्यो वाजपेयफलं लभेत्|
-NityaShloka|papa||verse|पञ्चकं ना स्मरेन्नित्यं महापातकनाशनम्|the five kanyās
+NityaShloka|papa||verse|पञ्चकं ना स्मरेन्नित्यं महापातकनाशनम्|daily
+NityaShloka|papa||verse|दुरितान्यपयान्ति दूरदूरे|
+NityaShloka|papa||verse|नश्यन्ति तानि तुलसीवनदर्शनेन|on going to the tulasī grove
 ShaktiAshtottaraShatadivyasthaniyaNamaStotram|papa||verse|यः पठेच्छृणुयाद् वाऽपि सर्वपापैः प्रमुच्यते|
 SugrivakrtaRamaStotram|papa||verse|स ब्रह्महा सुरापो वा मुच्यते सर्वपातकैः|by the name of Rāma
 RamaGita|papa||verse|स मुच्यते पातकराशिभिः क्षणात्|
@@ -333,5 +342,5 @@ Narmadashtakam|moksha||verse|पुनर्भवा नरा न वै व�
 TriveniStotram|moksha||verse|तस्य वेणी प्रसन्ना स्याद् विष्णुलोकं स गच्छति|in the morning
 GangaStotram|moksha||verse|येषां हृदये गङ्गाभक्तिस्तेषां भवति सदा सुखमुक्तिः|
 GangaAshtottaraShatanamaStotram|moksha||verse|सोऽन्ते गङ्गामनुप्राप्य प्रयाति परमं पदम्|
-NityaShloka|moksha||verse|लभते सुतरां भक्तिम् अन्ते विष्णुपदं लभेत्|the sixteen names of Tulasī
+NityaShloka|moksha||verse|लभते सुतरां भक्तिम् अन्ते विष्णुपदं लभेत्|
 SitaAshtottaraShatanamaStotram|moksha||verse|स्तोत्राणामुत्तमं चेदं भुक्तिमुक्तिप्रदं नृणाम्|
