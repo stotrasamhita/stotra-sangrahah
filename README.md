@@ -8,7 +8,7 @@ This repository is the LaTeX source behind [stotrasamhita.github.io](https://sto
 
 The texts are organised at three levels:
 
-- **Two books** — `स्तोत्रसङ्ग्रहः` (`shloka.tex`), the original handy collection, and `स्तोत्रमहोदधिः` (`stotramahodadhi.tex`), which pulls together essentially every stotra in the repository.
+- **Two books** — `स्तोत्रसङ्ग्रहः` (`shloka.tex`), the original handy collection, and `स्तोत्रमहोदधिः` (`stotramahodadhi.tex`), the large collection, by deity.
 - **Themed compilations** — `compilations/`, smaller standalone booklets built around a festival, a practice, or a purpose (Navarātri, daily recitation, a children's primer, and so on).
 - **Individual stotras** — `stotras/`, the underlying `.tex` source for each hymn, one file per stotra, organised by deity. These are the building blocks that both books and the compilations `\input{}`. Pre-built single-stotra PDFs (handy for sharing or printing just one hymn) live alongside in `stotras-pdf/`, `stotras-kindle-pdf/`, and `stotras-kindle-scribe-pdf/`, mirroring the same deity-wise folder structure.
 
@@ -19,11 +19,19 @@ Most stotra texts were originally sourced from [sanskritdocuments.org](http://sa
 | Book | Master file | List of stotras | What goes in |
 |---|---|---|---|
 | `स्तोत्रसङ्ग्रहः` (revised edition) | `shloka.tex` | `stotras-sangrahah.tex` | A **closed list**, based on the third edition (December 27, 2013) with a few later favourites; about 490 pages |
-| `स्तोत्रमहोदधिः` | `stotramahodadhi.tex` | `stotras.tex` | Everything; about 720 pages, and growing |
+| `स्तोत्रमहोदधिः` | `stotramahodadhi.tex` | `stotras.tex` | The large collection, with a selection from the source books below |
 
 **New stotras are added to `stotras.tex` only.** Do not add them to `stotras-sangrahah.tex`: that book is meant to stay small. Text corrections are made in the files under `stotras/`, and so reach both books.
 
 Both books share `preamble.tex` and `frontmatter.tex`. The `stotramahodadhi*.tex` files (other than `-itihaasa`, which has its own title page and contents) define the title and preface (`\booktitle`, `\booksubtitle`, `\bookprefaces`) before they input `frontmatter.tex`; without those, it gives the `स्तोत्रसङ्ग्रहः` title and its four prefaces.
+
+### The source books
+
+The complete stutis of each source have repositories of their own; the mahodadhi takes a selection from them. See [`drafts/README.md`](drafts/README.md) for how shared stotras are kept in step.
+
+- [भागवतस्तोत्रसुधा](https://github.com/stotrasamhita/bhagavata-stotra-sudha)
+- [महाभारतस्तोत्रसुधा](https://github.com/stotrasamhita/mahabharata-stotra-sudha)
+- [अध्यात्मरामायणस्तोत्रसुधा](https://github.com/stotrasamhita/adhyatma-ramayana-stotra-sudha)
 
 ### Format variants
 
