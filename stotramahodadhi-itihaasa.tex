@@ -14,7 +14,7 @@
 % ---------- the preface sets its own fonts; keep this book's instead
 \newcommand{\preface}[2]{\clearpage\begingroup\thispagestyle{opening}\latinfont\fontsize{14.5}{20.5}\selectfont\color{black}\leftskip0pt\rightskip0pt\parfillskip0pt plus1fil\parindent1.8em\parskip4pt\emergencystretch3em\hyphenpenalty10000\exhyphenpenalty10000
   \let\\\@normalcr\renewcommand{\setmainfont}[2][]{}\renewcommand{\fontspec}[2][]{}\renewcommand{\scshape}{}%
-  \renewcommand{\chapter}[2][]{\phantomsection\pdfbookmark[0]{#2}{preface}{\centering\color{accent}\fontsize{29}{40}\selectfont ##2\par\vspace{4pt}\usebox{\kG}\par}\vspace{4mm}}\markright{\latinfont #2}\input{#1}\clearpage\endgroup}
+  \renewcommand{\chapter}[2][]{\phantomsection\pdfbookmark[0]{#2}{preface}{\centering\color{accent}\fb{29}{40} ##2\par\vspace{4pt}\usebox{\kG}\par}\vspace{4mm}}\markright{\latinfont #2}\input{#1}\clearpage\endgroup}
 \newcommand{\colophonpage}{\clearpage\begingroup\hyphenpenalty10000\emergencystretch3em\thispagestyle{opening}\latinfont\fontsize{14.5}{19.5}\selectfont\newcommand{\booktitle}{{\headfont स्तोत्रमहोदधिः}}\renewcommand{\fontspec}[2][]{}\renewcommand{\scshape}{}\input{colophon}\clearpage\endgroup}
 % ---------- groups of stotras (by deity), named in the head, above each title and in the contents
 \newcommand{\stotragroup}[1]{\closeprev\clearpage\gdef\Part{#1}\phantomsection\pdfbookmark[0]{#1}{g:\thepage}\addtocontents{toc}{\protect\groupline{#1}}}
@@ -22,7 +22,7 @@
 \newcommand{\groupline}[1]{\par\addvspace{12pt}\Needspace{3\baselineskip}{\noindent\color{accent}\fs{17}{23}#1\par}\nopagebreak}
 \renewcommand{\storyline}[4]{\par\addvspace{3pt}\noindent\hyperlink{#4}{\parbox{\linewidth}{\raggedright\fs{13.5}{18}\hangindent1em #1\hskip.5em\null{\color{gold}\leaders\hbox to .5em{\hss.\hss}\hfill}\nobreak\enspace\textcolor{accent}{\dn{#3}}}}\par}
 \newcommand{\stotracontents}{\clearpage\thispagestyle{opening}\markright{अनुक्रमणिका}\phantomsection\hypertarget{idx:book}{}\pdfbookmark[0]{अनुक्रमणिका}{toc}%
-  {\centering\color{accent}\fs{29}{40}अनुक्रमणिका\par\vspace{4pt}\usebox{\kG}\par}\vspace{2mm}{\columnsep10mm\columnseprule0pt\begin{multicols}{2}\@starttoc{toc}\end{multicols}}\clearpage}
+  {\centering\color{accent}\fb{29}{40}अनुक्रमणिका\par\vspace{4pt}\usebox{\kG}\par}\vspace{2mm}{\columnsep10mm\columnseprule0pt\begin{multicols}{2}\@starttoc{toc}\end{multicols}}\clearpage}
 % ---------- one stotra.  A \chapt in a stotra file is a stotra outside the groups.
 % The first title of a file is marked for the indices, and the metre, source and author are set under it (\stotrametafalse leaves them out).
 \newif\ifstotrameta \stotrametatrue
@@ -37,7 +37,7 @@
 \newcommand{\stotrafile}[1]{\gdef\sm@file{#1}\gdef\sm@cur{#1}\global\sm@n1 \begingroup\let\chapt\sect\inputbook{#1}\endgroup\global\let\sm@file\@empty\global\let\sm@cur\@empty}
 % ---------- indices (indices-data.tex, written by scripts/indices.py)
 \newcommand{\stotraindex}[2]{\closeprev\clearpage\gdef\Part{}\thispagestyle{opening}\markright{#1}\phantomsection\pdfbookmark[1]{#1}{x:\thepage}\addtocontents{toc}{\protect\storyline{#1}{}{\thepage}{x:#1}}\hypertarget{x:#1}{}%
-  {\centering\color{accent}\fs{29}{40}#1\par\vspace{4pt}\usebox{\kG}\par}\vspace{2mm}{\columnsep10mm\columnseprule0pt\begin{multicols}{2}#2\end{multicols}}}
+  {\centering\color{accent}\fb{29}{40}#1\par\vspace{4pt}\usebox{\kG}\par}\vspace{2mm}{\columnsep10mm\columnseprule0pt\begin{multicols}{2}#2\end{multicols}}}
 \newcommand{\indexnote}[1]{{\centering\fs{12}{17}#1\par}}
 \newcommand{\indexgroup}[1]{\groupline{#1}}
 \newcommand{\indexletter}[1]{\par\addvspace{9pt}\Needspace{3\baselineskip}{\centering\color{accent}\fs{17}{23}#1\par}\nopagebreak}
