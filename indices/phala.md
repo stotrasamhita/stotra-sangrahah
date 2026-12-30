@@ -239,7 +239,7 @@ Made by `python3 scripts/phala.py phala --list > indices/phala.md` from `indices
 - विष्णुसहस्रनामस्तोत्रम्: भजन्ति ये पुष्कराक्षं न ते यान्ति पराभवम्
 - श्रीरामपट्टाभिषेकः: महीं विजयते राजा रिपूंश्चाप्यधितिष्ठति
 
-## भयनिवृत्तिः (protection: danger, travel, captivity, bad dreams): 30
+## भयनिवृत्तिः (protection in danger, travel, captivity, bad dreams): 30
 
 - **आपदुद्धारक-द्वादशमुख-हनुमान्-स्तोत्रम्**: पठेत् स्तोत्रं प्रमुच्येत भयेभ्यः सर्वतो नरः (beasts, thieves, floods, famine)
 - **मार्गबन्धुस्तोत्रम्**: तस्यार्थसिद्धिं विधत्ते मार्गमध्येऽभयं चाऽऽशुतोषो महेशः (on setting out on a journey)

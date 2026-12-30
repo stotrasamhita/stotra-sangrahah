@@ -54,7 +54,7 @@ Made by `python3 scripts/phala.py kala --list > indices/kala.md` from `indices/k
 - **सीताकन्यादानम्** *custom* (Janaka's words as he gives Sītā)
 - विघ्नेश्वर प्रार्थना: विद्यारम्भे विवाहे च प्रवेशे निर्गमे तथा
 
-## श्राद्धम् (śrāddha, Mahālaya, the days of the ancestors): 5
+## श्राद्धम् (śrāddha: Mahālaya and the days of the ancestors): 5
 
 - **स्वधास्तोत्रम्**: श्राद्धकाले स्वधास्तोत्रं यः शृणोति समाहितः (heard at the śrāddha; posted)
 - **गङ्गावतरणम्**: प्रीयन्ते पितरस्तस्य प्रीयन्ते दैवतानि च
@@ -159,49 +159,49 @@ Made by `python3 scripts/phala.py kala --list > indices/kala.md` from `indices/k
 - रामद्वादशनामस्तोत्रम्: ग्रहणे च जले स्थित्वा नदीतीरे विशेषतः (standing in water)
 - गकारादि श्री-गणपति सहस्रनाम-स्तोत्रम्: चतुर्थ्यां भौमवारे च चन्द्रसूर्योपरागके
 
-## श्रीरामनवमी (Caitra, śukla 9): 3
+## श्रीरामनवमी (Rāmanavamī: Caitra, śukla 9): 3
 
 - **रामरक्षास्तोत्रम्** *custom*
 - नामरामायणम् *custom*
 - रामाष्टोत्तरशतनामस्तोत्रम् *custom*
 
-## श्रीशङ्करजयन्ती (Vaiśākha, śukla 5): 2
+## श्रीशङ्करजयन्ती (Śaṅkara-jayantī: Vaiśākha, śukla 5): 2
 
 - **शङ्कराचार्याष्टोत्तरशतनामस्तोत्रम्** *custom*
 - तोटकाष्टकम् *custom*
 
-## श्रीनृसिंहजयन्ती (Vaiśākha, śukla 14): 3
+## श्रीनृसिंहजयन्ती (Nṛsiṃha-jayantī: Vaiśākha, śukla 14): 3
 
 - **नृसिंहाष्टोत्तरशतनामस्तोत्रम्** *custom*
 - लक्ष्मी-नृसिंह-करुणारस-स्तोत्रम् *custom*
 - श्री-लक्ष्मी-नृसिंह-पञ्चरत्न-स्तोत्रम् *custom*
 
-## गङ्गादशहरा (Jyeṣṭha, śukla 10): 1
+## गङ्गादशहरा (Gaṅgā-daśaharā: Jyeṣṭha, śukla 10): 1
 
 - **गङ्गादशहरास्तोत्रम्**: तस्यां दशम्यामेतच्च स्तोत्रं गङ्गाजले स्थितः (standing in the Gaṅgā, ten times)
 
-## व्यासपूर्णिमा (Āṣāḍha, full moon): 4
+## व्यासपूर्णिमा (Vyāsa-pūrṇimā: Āṣāḍha, full moon): 4
 
 - **व्यासाष्टोत्तरशतनामस्तोत्रम्** *custom*
 - गुर्वष्टकम् *custom*
 - जगद्गुरुरत्नमाला *custom*
 - श्रीकाञ्चीकामकोटिपीठजगद्गुरुपरम्परास्तवः *custom*
 
-## श्रीहयग्रीवजयन्ती (Śrāvaṇa, full moon): 1
+## श्रीहयग्रीवजयन्ती (Hayagrīva-jayantī: Śrāvaṇa, full moon): 1
 
 - **हयग्रीवाष्टोत्तरशतनामस्तोत्रम्** *custom*
 
-## श्रीकृष्णजन्माष्टमी (Śrāvaṇa, kṛṣṇa 8): 2
+## श्रीकृष्णजन्माष्टमी (Kṛṣṇa-janmāṣṭamī: Śrāvaṇa, kṛṣṇa 8): 2
 
 - **श्री-कृष्ण-जननम्** *custom* (the birth itself, निशीथे तम उद्भूते)
 - कृष्णाष्टोत्तरशतनामस्तोत्रम् *custom*
 
-## श्रीविनायकचतुर्थी (Bhādrapada, śukla 4): 2
+## श्रीविनायकचतुर्थी (Vināyaka-caturthī: Bhādrapada, śukla 4): 2
 
 - **वक्रतुण्डमहागणपतिसहस्रनामस्तोत्रम्**: नभस्ये मासि शुक्लायां चतुर्थ्यां मम जन्मनि (with dūrvā)
 - गणेशाष्टोत्तरशतनामस्तोत्रम् *custom*
 
-## शरन्नवरात्रम् (Āśvina, śukla 1–9): 5
+## शरन्नवरात्रम् (Śarannavarātra: Āśvina, śukla 1–9): 5
 
 - **दुर्गाष्टोत्तरशतनामस्तोत्रम्** *custom* (posted)
 - लक्ष्म्यष्टोत्तरशतनामस्तोत्रम् *custom* (posted)
@@ -209,7 +209,7 @@ Made by `python3 scripts/phala.py kala --list > indices/kala.md` from `indices/k
 - ललितात्रिशतीस्तोत्रम् *custom*
 - सौन्दर्यलहरी *custom*
 
-## सरस्वतीपूजा (in Śarannavarātra): 5
+## सरस्वतीपूजा (Sarasvatī-pūjā: in Śarannavarātra): 5
 
 - **सरस्वत्यष्टोत्तरशतनामस्तोत्रम्** *custom* (posted)
 - सिद्धसरस्वतीस्तोत्रं श्रीमद्-ब्रह्मविरचितम् *custom* (posted)
@@ -217,61 +217,61 @@ Made by `python3 scripts/phala.py kala --list > indices/kala.md` from `indices/k
 - शारदा प्रार्थना *custom* (posted)
 - सरस्वती-सहस्रनाम-स्तोत्रम् *custom* (posted)
 
-## अन्नाभिषेकः (Āśvina, full moon): 2
+## अन्नाभिषेकः (Annābhiṣeka: Āśvina, full moon): 2
 
 - शिवसहस्रनामस्तोत्रम् *custom* (posted)
 - शिवमानसपूजा *custom* (posted)
 
-## तुलास्नानम् (the solar month of Tulā): 1
+## तुलास्नानम् (Tulā-snāna: the solar month of Tulā): 1
 
 - **कावेरी प्रार्थना** *custom* (the bath in the Kāverī in the month of Tulā; posted)
 
-## श्रीकामाक्ष्याविर्भावः (Tulā, Pūrvaphalgunī): 4
+## श्रीकामाक्ष्याविर्भावः (Kāmākṣī’s day: Tulā, Pūrvaphalgunī): 4
 
 - **कामाक्षी-माहात्म्यम्**: पराजन्मदिने काञ्च्यां महाभ्यन्तरमार्गतः (worship at Kāñcī; posted)
 - कामाक्षी-स्तोत्रम् *custom* (posted)
 - मूकसारः *custom* (posted)
 - कामाक्षीसुप्रभातम् *custom* (posted)
 
-## श्रीधन्वन्तरिजयन्ती (Āśvina, kṛṣṇa 13): 2
+## श्रीधन्वन्तरिजयन्ती (Dhanvantari-jayantī: Āśvina, kṛṣṇa 13): 2
 
 - **धन्वन्तरि-स्तोत्रम् (मत्स्य पुराणान्तर्गतम्)** *custom*
 - धन्वन्तर्यष्टोत्तरशतनामस्तोत्रम् *custom*
 
-## दीपावली (Āśvina, kṛṣṇa 14 and 30): 3
+## दीपावली (Dīpāvalī: Āśvina, kṛṣṇa 14 and 30): 3
 
 - **महालक्ष्मीस्तुतिः (अगस्त्यकृता)** *custom* (posted)
 - लक्ष्मीस्तोत्रं विष्णुपुराणान्तर्गतम् *custom* (posted)
 - गङ्गाष्टकम् *custom* (for the bath before sunrise; posted)
 
-## कार्त्तिकमासः (the month of Kārttika): 4
+## कार्त्तिकमासः (Kārttika: the month): 4
 
 - **दामोदराष्टकम्** *custom*
 - गङ्गाष्टोत्तरशतनामस्तोत्रम्: कार्त्तिक्यां पौर्णमास्यां तु स्नात्वा सगरसङ्गमे (on the full moon)
 - सङ्कष्टनाशन-स्तोत्रं *custom* (from the Kārttika-māsa-māhātmya)
 - गङ्गाकर्षणाष्टकम् *story* (the Gaṅgā rose in Śrīdhara Ayyāvāḷ's well on Kārttika-amāvāsyā)
 
-## स्कन्दषष्ठी (Kārttika, śukla 6): 3
+## स्कन्दषष्ठी (Skanda-ṣaṣṭhī: Kārttika, śukla 6): 3
 
 - **सुब्रह्मण्यभुजङ्गम्** *custom* (posted)
 - श्री-परमशिवेन्द्र-कृतं सुब्रह्मण्य-भुजङ्गम् *custom* (posted)
 - स्कन्दोत्पत्तिः *custom* (posted)
 
-## तुलसीविवाहः (Kārttika, śukla 12): 1
+## तुलसीविवाहः (Tulasī-vivāha: Kārttika, śukla 12): 1
 
 - **तुलस्यष्टोत्तरशतनामस्तोत्रम्** *custom* (posted)
 
-## मार्गशीर्षमासः (Mārgaśīrṣa and Dhanurmāsa): 2
+## मार्गशीर्षमासः (Mārgaśīrṣa: the month, and Dhanurmāsa): 2
 
 - **श्री-स्कान्दपुराणान्तर्गत-मार्गशीर्ष-माहात्म्ये कृष्ण-नाम-माहात्म्यम्** *custom* (from the Mārgaśīrṣa-māsa-māhātmya)
 - गोदाष्टोत्तरशतनामस्तोत्रम् *custom* (Āṇḍāl's Dhanurmāsa vow is one of the names)
 
-## रथसप्तमी (Māgha, śukla 7): 2
+## रथसप्तमी (Ratha-saptamī: Māgha, śukla 7): 2
 
 - **सूर्यमण्डल-स्तोत्रम्** *custom*
 - आदित्यहृदयम् *custom*
 
-## महाशिवरात्रिः (Māgha, kṛṣṇa 14): 3
+## महाशिवरात्रिः (Mahāśivarātri: Māgha, kṛṣṇa 14): 3
 
 - **शिवमहिम्नः-स्तोत्रम्** *custom*
 - बिल्वाष्टकम् *custom*
