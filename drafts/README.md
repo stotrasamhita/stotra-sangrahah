@@ -81,6 +81,6 @@ Since 30 December 2026 the complete collections are kept apart, and `स्त�
 
 - भागवतस्तोत्रसुधा: [bhagavata-stotra-sudha](https://github.com/stotrasamhita/bhagavata-stotra-sudha)
 - महाभारतस्तोत्रसुधा: [mahabharata-stotra-sudha](https://github.com/stotrasamhita/mahabharata-stotra-sudha)
-- अध्यात्मरामायणस्तोत्रसुधा: [adhyatma-ramayana-stotra-sudha](https://github.com/stotrasamhita/adhyatma-ramayana-stotra-sudha) (a copy for now; `stotras/adhyatma-ramayana-stotras/` stays here until the website reads the new repository)
+- अध्यात्मरामायणस्तोत्रसुधा: [adhyatma-ramayana-stotra-sudha](https://github.com/stotrasamhita/adhyatma-ramayana-stotra-sudha); the 17 of the mahodadhi are still in `stotras/adhyatma-ramayana-stotras/`, and the single PDFs of all of them in `stotras-pdf/` and its siblings
 
 Those chosen for the mahodadhi are copied into `stotras/<deity>/` once proofread. The `shared.tsv` of each repository lists what is in both places, and its `check_shared.py` compares the two; correct a shared stotra in both.
