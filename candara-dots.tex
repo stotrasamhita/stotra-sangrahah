@@ -1,0 +1,10 @@
+% Candara has no ṭ ḍ ṇ ṣ ṛ ḷ ḥ ṃ ṅ. XeTeX builds them from a letter and a dot, but the dot lands under the next letter.
+% \input this inside a group, before the text: each dot is then centred on its own letter. Copying from the PDF still gives the right letter.
+\newbox\dotbox
+\def\dotletter#1#2#3{\leavevmode\setbox\dotbox\hbox{#2}\dimen0=\wd\dotbox
+  \special{pdf:literal direct /Span <</ActualText <FEFF#1>>> BDC}%
+  \hbox{#2\llap{\hbox to\dimen0{\hss\char"#3\hss}}}\special{pdf:literal direct EMC}\nobreak\hskip0pt\relax}
+\def\dotchar#1#2#3#4{\catcode`#1=13 \begingroup\lccode`\~=`#1\lowercase{\endgroup\def~}{\iffontchar\font"#2 \char"#2 \else\dotletter{#2}{#3}{#4}\fi}}
+\dotchar{ṭ}{1E6D}{t}{0323}\dotchar{ḍ}{1E0D}{d}{0323}\dotchar{ṇ}{1E47}{n}{0323}\dotchar{ṣ}{1E63}{s}{0323}\dotchar{ṛ}{1E5B}{r}{0323}%
+\dotchar{ḷ}{1E37}{l}{0323}\dotchar{ḥ}{1E25}{h}{0323}\dotchar{ṃ}{1E43}{m}{0323}\dotchar{ṅ}{1E45}{n}{0307}%
+\dotchar{Ṭ}{1E6C}{T}{0323}\dotchar{Ḍ}{1E0C}{D}{0323}\dotchar{Ṇ}{1E46}{N}{0323}\dotchar{Ṣ}{1E62}{S}{0323}\dotchar{Ṛ}{1E5A}{R}{0323}%

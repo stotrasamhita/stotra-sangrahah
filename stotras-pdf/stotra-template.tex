@@ -62,11 +62,21 @@ filecolor=magenta,			% colour of file links
 urlcolor=blue				% colour of external links
 ]{hyperref}
 
+\IfFileExists{../../itihaasa-styles/compact-headings.sty}{\usepackage{../../itihaasa-styles/compact-headings}}{}   % one-line ornate headings, if that folder is beside this repository
 %%% MISCELLANEOUS %%%
 \hbadness=10000
 \vbadness=10000
 \hfuzz=6pt
 %\listfiles
+% Helper macro to set shlokaspaceskip independently
+\newcommand{\adjustShlokaSpaceSkip}{%
+  \ifnum\maxColumns=2\relax
+    \shlokaspaceskip=12pt
+  \else
+    \shlokaspaceskip=24pt
+  \fi
+}
+
 \begin{document}
 \Large\setmainfont[Script=Devanagari,Mapping=tex-text]{Sanskrit 2003}
 \begin{center}
