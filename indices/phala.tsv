@@ -1,0 +1,337 @@
+# फलसूची: which stotra promises what. DRAFT, not used by any book yet. Checked by: python3 scripts/phala.py
+# stotra | heading | main (*) | evidence | quote (exactly as in the stotra file) | note (time, term, condition)
+# evidence: verse = the phalaśruti says so; prayer = the stotra asks for it; story = told of the stotra; custom = in use, no verse behind it
+# main (*) is an editorial judgement: the stotra is chiefly for this, and does not merely list it among other things
+ShashthiDeviStotram|santana|*|verse|अपुत्रो लभते पुत्रं वरं सुचिरजीवनम्|heard for a year
+DurgaStotram|santana|*|verse|श्रुत्वा स्तोत्रं वर्षमेकं सुपुत्रं लभते ध्रुवम्|heard for a year
+ParashuramaKrtaDurgaStotram|santana|*|verse|भक्त्या दुर्गां च सम्पूज्य महावन्ध्या प्रसूयते|heard for a year, on haviṣya; also nine-month and five-month terms
+AhalyakrtaRamaStotram|santana|*|verse|संवत्सरेण लभते वन्ध्या अपि सुपुत्रकम्|for a year, with Rāma in the heart
+SantanagopalaStotram|santana|*|verse|यः पठेत् पुत्रशतकं सोऽपि सत्पुत्रवान् भवेत्|
+MatribhutaShatakam|santana|*|verse|दद्याः सुतानपि यशश्च विमुक्तिमन्ते|the verse lists sons among other gifts; in use for safe delivery
+VakratundaMahaganapatiSahasranamaStotram|santana||verse|सर्ववन्ध्यत्वदोषघ्नं गर्भरक्षैककारणम्|also protects the womb
+SuryaSahasranamaStotram|santana||verse|वन्ध्यानां पुत्रजननं भीतानां भयनाशनम्|
+SubrahmanyaBhujangam|santana||verse|स पुत्रान् कलत्रं धनं दीर्घमायुर्-|
+SubrahmanyaBhujangam-ParamashivendraKrtam|santana||verse|सुपुत्राष्ट-भोगानिह त्वेव भुक्त्वा|at the three times of day
+SubrahmanyaShodashaNamaStotram|santana||verse|पुत्रार्थी पुत्रलाभं च धनार्थी लभते धनम्|
+VenkateshaAshtakam|santana||verse|अपुत्रो लभते पुत्रान् निर्धनो धनवान् भवेत्|at the three times of day
+RamaStava|santana||verse|अपुत्रो लभते पुत्रं पतिं विन्दति कन्यका|
+MunikrtaRamaStotram|santana||verse|पुत्रकामो लभेत् पुत्रं कन्या विन्दति सत्पतिम्|at the three sandhyās
+RamarakshaStotram|santana||verse|स चिरायुः सुखी पुत्री विजयी विनयी भवेत्|
+KrishnaAshtottaraShatanamaStotram|santana||verse|पुत्त्रप्रदमपुत्त्राणामगतीनां गतिप्रदम्|
+DurgaAshtottaraShatanamaStotram|santana||verse|ऋणी ऋणाद् विमुच्येत ह्यपुत्रो लभते सुतम्|
+ShaktiAshtottaraShatadivyasthaniyaNamaStotram|santana||verse|तृतीयायामथाष्टम्यां बहुपुत्रो भवेन्नरः|recited before Śiva on tṛtīyā or aṣṭamī
+YudhishthiraKrtaDurgaStotram|santana||verse|तेषां तुष्टा प्रदास्यामि राज्यमायुर्वपुः सुतम्|
+GayatriStotram|santana||verse|अपुत्रः प्राप्नुयात् पुत्रं धनार्थी धनमाप्नुयात्|at sandhyā
+VishnuSahasranamaStotram|santana||verse|कामानवाप्नुयात् कामी प्रजार्थी चाऽऽप्नुयात् प्रजाम्|
+GakaradiGanapatiSahasranamaStotram|santana||verse|पुत्रार्थी लभते पुत्रान् धनार्थी लभते धनम्|in the morning or at the three sandhyās
+EkadashamukhaHanumatKavacham|santana||verse|पुत्रदं धनदं चोग्रशत्रुसङ्घविमर्दनम्|
+AdityaHrdayam(Bhavishyottara)|santana||verse|अपुत्रो लभते पुत्रान् निर्धनो धनमाप्नुयात्|
+AngarakaStotram|santana||verse|वंशोद्द्योतकरं पुत्रं लभते नात्र संशयः|
+MahaGaneshaPancharatnam|santana||verse|अरोगतामदोषतां सुसाहितीं सुपुत्रतां|every morning
+ShivaMahimnaStotram|santana||verse|प्रचुरतर-धनायुः पुत्रवान् कीर्तिमांश्च|daily
+BrihaspatiStotram|santana||verse|अरोगी बलवान् श्रीमान् पुत्रवान् स भवेन्नरः|
+RahuPanchavimshatiNamaStotram|santana||verse|आरोग्यं पुत्रमतुलां श्रियं धान्यं पशूंस्तथा|
+AdityaAshtottaraShatanamaStotram|santana||verse|पुत्रवान् धनवाञ्छ्रीमान् जायते स न संशयः|on Sundays
+SuryaAshtottaraShatanamaStotram|santana||verse|स पुत्रदारान् धनरत्नसञ्चयान्|at sunrise
+KuberaAshtottaraShatanamaStotram|santana||verse|नित्यं पठति यो भक्त्या पुत्रपौत्रसुखी भवेत्|daily
+MahalakshmiStuti|santana||verse|सर्वत्र विजयश्चाऽस्तु विच्छदो माऽस्तु सन्ततेः|that the line may not break
+KaveriPrarthana|santana||prayer|स्त्रियं देहि सुतं देहि श्रियं देहि ततः स्वगा|while bathing
+ShivaPanchaksharaStotram|santana||custom||in the satsantānaprāpti compilation
+Vaidyanathashtakam|santana||custom||in the satsantānaprāpti compilation
+Balamukundashtakam|santana||custom||in the satsantānaprāpti compilation
+SaundaryaLahari|santana||custom||in the satsantānaprāpti compilation
+ShashthiDeviStotram|bala|*|verse|मासं च मुच्यते बालः षष्ठीदेवीप्रसादतः|a sick child: father and mother hear it for a month
+Shitalashtakam|bala|*|verse|तस्य गेहे शिशूनां च शीतलारुङ् न जायते|
+Balaraksha|bala|*|prayer|स्वप्नदृष्टा महोत्पाता वृद्धबालग्रहाश्च ये|the gopīs' protection of the child Kṛṣṇa
+KrishnaAshtottaraShatanamaStotram|bala||verse|बालरोगग्रहादीनां शमनं शान्तिकारकम्|
+SuryaSahasranamaStotram|bala||verse|बालानां चैव सर्वेषां ग्रहरक्षोनिवारणम्|
+AvaidhavyaPrarthanaStotram|vivaha|*|prayer|अवैधव्यं च सौभाग्यं देहि त्वं मम सुव्रते|for a long married life
+VivahaMangalashtakam|vivaha|*|verse|माङ्गल्यादि-शुभ-क्रियासु सततं सन्ध्यासु वा यः पठेद्|recited at the wedding itself
+sita-vivaha-churnika|vivaha|*|custom||recited at the wedding itself
+RamaStava|vivaha||verse|अपुत्रो लभते पुत्रं पतिं विन्दति कन्यका|a husband
+MunikrtaRamaStotram|vivaha||verse|पुत्रकामो लभेत् पुत्रं कन्या विन्दति सत्पतिम्|a good husband
+DurgaAshtottaraShatanamaStotram|vivaha||verse|कन्यार्थी लभते कन्यां कन्या च लभते वरम्|a bride, or a husband
+ParashuramaKrtaDurgaStotram|vivaha||verse|असौभाग्या च सौभाग्यं षण्मासश्रवणाल्लभेत्|heard for six months; a bride also
+SubrahmanyaShodashaNamaStotram|vivaha||verse|कन्यार्थी लभते कन्यां जयार्थी लभते जयम्|a bride
+AdityaHrdayam(Bhavishyottara)|vivaha||verse|सिद्धिकामो लभेत् सिद्धिं कन्याकामस्तु कन्यकाम्|a bride
+SvadhaStotram|vivaha||verse|प्रियां विनीतां स लभेत् साध्वीं पुत्रगुणान्विताम्|a good wife; at the three sandhyās
+SubrahmanyaBhujangam|vivaha||verse|स पुत्रान् कलत्रं धनं दीर्घमायुर्-|a wife
+AngarakaStotram|vivaha||verse|धनं प्राप्नोति विपुलं स्त्रियं चैव मनोरमाम्|a wife
+VakratundaMahaganapatiSahasranamaStotram|vivaha||verse|पुत्राः सन्तः कलत्रं गुणवदभिमतं यद् यदन्यच्च तत् तत्|a wife
+SuryaAshtottaraShatanamaStotram|vivaha||verse|स पुत्रदारान् धनरत्नसञ्चयान्|a wife
+KaveriPrarthana|vivaha||prayer|स्त्रियं देहि सुतं देहि श्रियं देहि ततः स्वगा|a wife
+TulasiAshtottaraShatanamaStotram|vivaha||verse|सौमङ्गल्यप्रदं प्रातः पठेद् भक्त्या सुभाग्यदम्|saumaṅgalya; in the morning
+UmamaheshwaraStotram|vivaha||verse|स सर्वसौभाग्य-फलानि भुङ्क्ते|saubhāgya, in the general sense; at the three sandhyās
+ArdhanarishwaraStotram|vivaha||verse|प्राप्नोति सौभाग्यमनन्तकालं|saubhāgya, in the general sense
+Vaidyanathashtakam|arogya|*|verse|जपेन्नामत्रयं नित्यं महारोगनिवारणम्|daily
+DhanvantariAshtottaraShatanamaStotram|arogya|*|verse|यः पठेत् सततं भक्त्या नीरोगः सुखभाग् भवेत्|
+DhanvantariStotram|arogya|*|custom||Dhanvantari, the physician of the gods; asked only in general terms in the stotra
+Shitalashtakam|arogya|*|verse|विस्फोटकभयं घोरं गृहे तस्य न जायते|smallpox and eruptions
+SuryaPratahSmaranaStotram|arogya|*|verse|स सर्वव्याधिनिर्मुक्तः परं सुखमवाप्नुयात्|every morning
+SuryaKavacham|arogya|*|verse|स रोगमुक्तो दीर्घायुः सुखं पुष्टिं च विन्दति|
+SuryaStavaraja|arogya|*|verse|पूजितोऽयं महामन्त्रः सर्वव्याधिहरः शुभः|at sunrise and sunset; Sāmba was healed by it
+DwadasharyaSuryaStuti|arogya|*|verse|पठतां भाग्य-समृद्धिः समस्त-रोग-क्षयश्च स्यात्|
+SuryaryaStotram|arogya||verse|निधिरेश दरिद्राणां रोगिणां परमौषधम्|
+SuryaSahasranamaStotram|arogya|*|verse|भूतिकारि दरिद्राणां कुष्ठिनां परमौषधम्|fevers and other diseases also
+AdityaHrdayam(Bhavishyottara)|arogya|*|verse|सर्वव्याधिमहारोगभूतबाधास्तथैव च|skin diseases, cholera, fevers; the eyes, if read on Sundays
+AdityaAshtottaraShatanamaStotram|arogya||verse|सर्वपापविनिर्मुक्तः सर्वरोगविवर्जितः|
+NarayanaKeshadipadantaVarnanam|arogya|*|prayer|स्फीतं लीलावतारैरिदमिह कुरुतामायुरारोग्यसौख्यम्|the poet himself was healed, by tradition
+SubrahmanyaBhujangam|arogya|*|verse|अपस्मारकुष्ठक्षयार्शःप्रमेह-|told of the vibhūti in the leaf at Tiruchendur, not of the recitation
+VakratundaMahaganapatiSahasranamaStotram|arogya||verse|सर्वं प्रशमयत्याशु स्तोत्रस्यास्य सकृज्जपः|a long list of diseases precedes
+VishnuSahasranamaStotram|arogya||verse|रोगार्तो मुच्यते रोगाद् बद्धो मुच्येत बन्धनात्|
+DurgaStotram|arogya||verse|श्रुत्वा स्तोत्रं वर्षमेकं सद्यो रोगात् प्रमुच्यते|consumption, leprosy, colic, fever; heard for a year
+DurgaAshtottaraShatanamaStotram|arogya||verse|रोगाद् विमुच्यते रोगी सुखमत्यन्तमश्नुते|
+ParashuramaKrtaDurgaStotram|arogya||verse|व्याधिग्रस्तो भवेन्मुक्तः स्तोत्रस्मरणमात्रतः|
+ArjunaKrtaDurgaStuti|arogya||verse|आरोग्यबलसम्पन्नो जीवेद् वर्षशतं तथा|on rising; long life
+VenkateshaAshtakam|arogya||verse|रोगार्तो मुच्यते रोगाद् बद्धो मुच्येत बन्धनात्|
+MunikrtaRamaStotram|arogya||verse|नश्यन्ति रोगा नश्यन्ति नश्यते पापसञ्चयः|
+DevaihKrtaRamaStotram|arogya||verse|न च दारिद्र्यसंयोगो न च व्याधिपराभवौ|morning or night
+RamaDwadashaNamaStotram|arogya||verse|अर्धरात्रे तु द्वादश्यां कुष्ठदारिद्र्यनाशनम्|at midnight on dvādaśī; skin disease
+HanumanChalisa|arogya||verse|नाशै रोग हरै सब पीरा|
+NavagrahaStotram|arogya||verse|ऐश्वर्यमतुलं तेषामारोग्यं पुष्टिवर्धनम्|
+MahaGaneshaPancharatnam|arogya||verse|अरोगतामदोषतां सुसाहितीं सुपुत्रतां|every morning; long life
+MatribhutaShatakam|arogya||verse|रोग्यायुरच्छशिवभक्ति धनर्द्धि विद्याः|health and long life
+SubrahmanyaShodashaNamaStotram|arogya||verse|आयुरारोग्यवश्यश्च धनधान्य-सुखावहम्|
+BrihaspatiStotram|arogya||verse|अरोगी बलवान् श्रीमान् पुत्रवान् स भवेन्नरः|and a hundred years
+RahuPanchavimshatiNamaStotram|arogya||verse|आरोग्यं पुत्रमतुलां श्रियं धान्यं पशूंस्तथा|and a hundred years
+GangaAshtottaraShatanamaStotram|arogya||verse|आरोग्यमतुलं सौख्यं लभते नात्र संशयः|on rising
+KaveriPrarthana|arogya||prayer|आयुष्यं देहि चाऽऽरोग्यं ऋणान्मुक्तं कुरुष्व माम्|while bathing
+ChandrashekharashtakamMarkandeya|arogya|*|verse|यत्र कुत्र च यः पठेन्न हि तस्य मृत्युभयं भवेत्|no fear of death; full life and health
+NityaShloka|arogya||verse|जीवेद् वर्षशतं प्राज्ञ अपमृत्युविवर्जितः|the cirañjīvi verses: long life, no untimely death
+ArdhanarishwaraStotram|arogya||verse|भक्त्या स मान्यो भुवि दीर्घजीवी|long life
+UmamaheshwaraStotram|arogya||verse|शतायुरन्ते शिवलोकमेति|long life
+EkadashamukhaHanumatKavacham|arogya||verse|द्विवारं वा त्रिवारं वा पठन्नायुष्यमाप्नुयात्|long life; two or three times a day
+PrajnavivardhanaKarttikeyaStotram|vidya|*|verse|प्रत्यूषं श्रद्धया युक्तो मूको वाचस्पतिर्भवेत्|at dawn; from Puṣya to Puṣya, ten times a day under an aśvattha
+VaniStavanam|vidya|*|verse|स पण्डितश्च मेधावी सुकविश्च भवेद् ध्रुवम्|for a year; Yājñavalkya regained his learning
+SaraswatiStotram(Agastya)|vidya|*|verse|सायं प्रातः पठेन्नित्यं षण्मासात् सिद्धिरुच्यते|evening and morning, six months; siddhi in general
+SaraswatiStotram(Brahma)|vidya|*|verse|सारस्वतो जनः पाठात् सकृदिष्टार्थलाभवान्|on trayodaśī, twenty-one times
+SaraswatiStotram(Brihaspati)|vidya|*|verse|तस्य कण्ठे सदा वासं करिष्यामि न संशयः|at the three sandhyās
+SaraswatiSahasranamaStotram|vidya|*|verse|सर्वविद्यानिधिः साक्षात् स एव भवति ध्रुवम्|at the three times of day
+VigneshwaraPrarthana|vidya||verse|विद्यारम्भे विवाहे च प्रवेशे निर्गमे तथा|at the beginning of study
+DakshinamurtiStotram|vidya||verse|ऐश्वर्यमायुर्लभते च विद्याम्|
+Ganashtakam|vidya||verse|सिद्‌ध्यन्ति सर्वकार्याणि विद्यावान् धनवान् भवेत्|
+GaneshaBhujangam|vidya||verse|गणेशप्रसादेन सिद्ध्यन्ति वाचो|power of speech; in the morning
+GauriDashakam|vidya||verse|वाचां सिद्धिं सम्पदमग्र्यां शिवभक्तिं|power of speech; in the morning
+LalitaPancharatnam|vidya||verse|विद्यां श्रियं विमलसौख्यमनन्तकीर्तिम्|in the morning
+KalyanaVrishtiStotram|vidya||verse|वाणी निर्मलसूक्तिभारभरिता जागर्ति दीर्घं वयः|power of speech; daily
+Ramashtakam|vidya||verse|विद्यां श्रियं विपुलसौख्यमनन्तकीर्तिं|
+VishvanathashtakamVyasa|vidya||verse|विद्यां श्रियं विपुलसौख्यमनन्तकीर्तिं|
+DurgaAshtottaraShatanamaStotram|vidya||verse|विद्यार्थी लभते विद्यां धनार्थी लभते धनम्|
+DurgaStotram|vidya||verse|विद्यावान् धनवांश्चैव स भवेन्नात्र संशयः|for a year
+ParashuramaKrtaDurgaStotram|vidya||verse|विद्यार्थी लभते विद्यां प्रजार्थी चाऽऽप्नुयात् प्रजाम्|
+GakaradiGanapatiSahasranamaStotram|vidya||verse|विद्यार्थी लभते विद्यां सत्यं सत्यं न संशयः|
+VakratundaMahaganapatiSahasranamaStotram|vidya||verse|मेधा प्रज्ञा धृतिः कान्तिः सौभाग्यमभिरूपता|
+SubrahmanyaShodashaNamaStotram|vidya||verse|कवित्वे च महाशस्त्रे विज्ञानार्थी फलं लभेत्|poetry and knowledge
+SuryaAshtottaraShatanamaStotram|vidya||verse|धृतिं च मेधां च स विन्दते पुमान्|at sunrise
+MatribhutaShatakam|vidya||verse|रोग्यायुरच्छशिवभक्ति धनर्द्धि विद्याः|
+TulasiAshtottaraShatanamaStotram|vidya||verse|लक्ष्मीपतिप्रसादेन सर्वविद्याप्रदं नृणाम्|
+HayagrivaAshtottaraShatanamaStotram|vidya|*|custom||Hayagrīva is आधारं सर्वविद्यानाम् in the dhyāna verse
+ShyamalaDandakam|vidya|*|story||Kālidāsa's first words after Kālī's grace
+LakshmiAshtottaraShatanamaStotram|dhana|*|verse|दारिद्र्यध्वंसनं कृत्वा सर्वमाप्नोत्ययत्नतः|three times a day for six months; or on Fridays for a year
+KanakadharaStavam|dhana|*|verse|गुणाधिका गुरुतरभाग्यभागिनो|daily; and the story of the golden āmalakas
+Mahalakshmyashtakam|dhana|*|verse|द्विकालं यः पठेन्नित्यं धनधान्यसमन्वितः|twice a day
+MahalakshmiStuti|dhana|*|verse|अलक्ष्मीः कालकर्णी च तद्गेहे न विशेत् क्वचित्|Agastya asks, Lakṣmī grants
+LakshmiStotram|dhana|*|verse|मां स्तोष्यति न तस्याहं भविष्यामि पराङ्मुखी|evening and morning
+ShriStotram(AgniPuranam)|dhana|*|verse|सुस्थिरत्वं च राज्यस्य सङ्ग्रामविजयादिकम्|Indra's boon; for the reciter भुक्तिमुक्तिदम्
+MahalakshmiKavacham|dhana|*|verse|नामत्रयमिदं जप्त्वा स याति परमां श्रियम्|
+AngarakaStotram|dhana|*|verse|ऋणं तस्य च दौर्भाग्यं दारिद्र्यं च विनश्यति|debt
+KartaviryarjunaStotram|dhana||verse|तस्य स्मरणमात्रेण गतं नष्टं च लभ्यते|what is lost is found
+KuberaAshtottaraShatanamaStotram|dhana|*|custom||the verse itself promises sons and grandsons: पुत्रपौत्रसुखी भवेत्
+SuryaryaStotram|dhana||verse|तस्य गेहं च देहं च पद्मा सत्यं न मुञ्चति|on saptamī, seven times
+AdityaHrdayam(Bhavishyottara)|dhana||verse|यज्जपान्मुच्यते जन्तुर्दारिद्र्यादाशु दुस्तरात्|
+SuryaAshtottaraShatanamaStotram|dhana||verse|स पुत्रदारान् धनरत्नसञ्चयान्|at sunrise
+AdityaAshtottaraShatanamaStotram|dhana||verse|पुत्रवान् धनवाञ्छ्रीमान् जायते स न संशयः|on Sundays
+SuryaSahasranamaStotram|dhana||verse|भूतिकारि दरिद्राणां कुष्ठिनां परमौषधम्|
+VakratundaMahaganapatiSahasranamaStotram|dhana||verse|दरिद्रतां समुन्मूल्य सप्तजन्मानुगामपि|for four months
+GakaradiGanapatiSahasranamaStotram|dhana||verse|तस्य वंशे स्थिरा लक्ष्मीः कदाऽपि न विमुञ्चति|
+Ganashtakam|dhana||verse|सिद्‌ध्यन्ति सर्वकार्याणि विद्यावान् धनवान् भवेत्|
+VenkateshaAshtakam|dhana||verse|अपुत्रो लभते पुत्रान् निर्धनो धनवान् भवेत्|
+RamaStava|dhana||verse|दरिद्रः श्रियमाप्नोति सत्त्ववाञ्शीलवान् भवेत्|
+MunikrtaRamaStotram|dhana||verse|मोक्षकामो लभेन्मोक्षं धनकामो धनं लभेत्|
+DevaihKrtaRamaStotram|dhana||verse|न च दारिद्र्यसंयोगो न च व्याधिपराभवौ|
+RamaDwadashaNamaStotram|dhana||verse|अर्धरात्रे तु द्वादश्यां कुष्ठदारिद्र्यनाशनम्|at midnight on dvādaśī
+SitaRamaStotram|dhana||verse|तस्य तौ तनुतां प्रीतौ सम्पदः सकला अपि|
+Ramashtakam|dhana||verse|विद्यां श्रियं विपुलसौख्यमनन्तकीर्तिं|
+RamaAshtottaraShatanamaStotram|dhana||verse|आनुकूल्यं च भूतानि स्थैर्यं यान्ति चलाः श्रियः|
+KrishnaAshtottaraShatanamaStotram|dhana||verse|धनावहं दरिद्राणां जयेच्छूनां जयावहम्|
+EkadashamukhaHanumatKavacham|dhana||verse|पुत्रदं धनदं चोग्रशत्रुसङ्घविमर्दनम्|
+ShivaMahimnaStotram|dhana||verse|प्रचुरतर-धनायुः पुत्रवान् कीर्तिमांश्च|
+ChandrashekharashtakamMarkandeya|dhana||verse|पूर्णमायुररोगितामखिलार्थसम्पदमादरं|
+VishvanathashtakamVyasa|dhana||verse|विद्यां श्रियं विपुलसौख्यमनन्तकीर्तिं|
+MatribhutaShatakam|dhana||verse|रोग्यायुरच्छशिवभक्ति धनर्द्धि विद्याः|
+LalitaPancharatnam|dhana||verse|विद्यां श्रियं विमलसौख्यमनन्तकीर्तिम्|
+KalyanaVrishtiStotram|dhana||verse|तस्य क्षोणिभुजो भवन्ति वशगा लक्ष्मीश्चिरस्थायिनी|
+GauriDashakam|dhana||verse|वाचां सिद्धिं सम्पदमग्र्यां शिवभक्तिं|
+DurgaStotram|dhana||verse|विद्यावान् धनवांश्चैव स भवेन्नात्र संशयः|for a year
+DurgaAshtottaraShatanamaStotram|dhana||verse|ऋणी ऋणाद् विमुच्येत ह्यपुत्रो लभते सुतम्|debt; land also
+ParashuramaKrtaDurgaStotram|dhana||verse|भ्रष्टराज्यो लभेद् राज्यं नष्टवित्तो धनं लभेत्|
+ArjunaKrtaDurgaStuti|dhana||verse|सङ्ग्रामे विजयेन्नित्यं लक्ष्मीं प्राप्नोति केवलाम्|
+GayatriStotram|dhana||verse|अपुत्रः प्राप्नुयात् पुत्रं धनार्थी धनमाप्नुयात्|
+SaraswatiSahasranamaStotram|dhana||verse|लभते सम्पदः सर्वाः पुत्रपौत्रादिसंयुताः|
+SantanagopalaStotram|dhana||verse|जपकाले पठेन्नित्यं पुत्रलाभं धनं श्रियम्|
+SubrahmanyaBhujangam|dhana||verse|स पुत्रान् कलत्रं धनं दीर्घमायुर्-|
+SubrahmanyaShodashaNamaStotram|dhana||verse|पुत्रार्थी पुत्रलाभं च धनार्थी लभते धनम्|
+KarttikeyaAshtottaraShatanamaStotram|dhana||verse|विवर्धते कुले लक्ष्मीस्तस्य यः प्रपठेदिमम्|
+ShukraChaturvimshatiNamaStotram|dhana||verse|प्राप्नोति नित्यमतुलां श्रियमीप्सितार्थान्|
+KetuPanchavimshatiNamaStotram|dhana||verse|धनधान्यपशूनां च भवेद् वृद्धिर्न संशयः|
+NavagrahaStotram|dhana||verse|ऐश्वर्यमतुलं तेषामारोग्यं पुष्टिवर्धनम्|
+KaveriPrarthana|dhana||prayer|आयुष्यं देहि चाऽऽरोग्यं ऋणान्मुक्तं कुरुष्व माम्|debt
+VishnuSahasranamaStotram|dhana||verse|अचलां श्रियमाप्नोति श्रेयः प्राप्नोत्यनुत्तमम्|
+AdityaHrdayam|jaya|*|verse|एतत् त्रिगुणितं जप्त्वा युद्धेषु विजयिष्यसि|three times
+ArjunaKrtaDurgaStuti|jaya|*|verse|विवादे जयमाप्नोति बद्धो मुच्यति बन्धनात्|disputes and battle
+YudhishthiraKrtaDurgaStotram|jaya|*|verse|भविष्यत्यचिरादेव सङ्ग्रामे विजयस्तव|Durgā's boon to Yudhiṣṭhira
+LakshmiNarayanaAshtottaraShatanamaStotram|jaya|*|verse|यः पठेत् प्रातरुत्थाय सर्वदा विजयी भवेत्|on rising
+Mahalakshmyashtakam|jaya||verse|त्रिकालं यः पठेन्नित्यं महाशत्रुविनाशनम्|three times a day
+MahalakshmiStuti|jaya||verse|सर्वत्र विजयश्चाऽस्तु विच्छदो माऽस्तु सन्ततेः|
+RamarakshaStotram|jaya||verse|अव्याहताज्ञः सर्वत्र लभते जयमङ्गलम्|
+RamaStava|jaya||verse|रणे जयमवाप्नोति न क्वचित् प्रतिहन्यते|
+DevaihKrtaRamaStotram|jaya||verse|तस्य वैरि पराभूतिर्न भविष्यति दारुणा|
+RamaAshtottaraShatanamaStotram|jaya||verse|जलानि स्थलतां यान्ति शत्रवो यान्ति मित्रताम्|enemies turn friends
+KrishnaAshtottaraShatanamaStotram|jaya||verse|धनावहं दरिद्राणां जयेच्छूनां जयावहम्|
+EkadashamukhaHanumatKavacham|jaya||verse|पुत्रदं धनदं चोग्रशत्रुसङ्घविमर्दनम्|
+DurgaAshtottaraShatanamaStotram|jaya||verse|शत्रुभ्यो न भयं तस्य तस्य शत्रुक्षयं भवेत्|
+SubrahmanyaShodashaNamaStotram|jaya||verse|कन्यार्थी लभते कन्यां जयार्थी लभते जयम्|
+VakratundaMahaganapatiSahasranamaStotram|jaya||verse|सङ्ग्राममार्गे सर्वेषामिदमेकं जयावहम्|
+SuryaSahasranamaStotram|jaya||verse|स जित्वा समरे शत्रूनभ्येति गृहमक्षतः|heard before going to battle
+AdityaHrdayam(Bhavishyottara)|jaya||verse|सर्वसिद्धिमवाप्नोति सर्वत्र विजयी भवेत्|
+VishnuSahasranamaStotram|jaya||verse|भजन्ति ये पुष्कराक्षं न ते यान्ति पराभवम्|
+ApaduddharakaDwadashamukhaHanumanStotram|bhaya|*|verse|पठेत् स्तोत्रं प्रमुच्येत भयेभ्यः सर्वतो नरः|beasts, thieves, floods, famine
+MargabandhuStotram|bhaya|*|verse|तस्यार्थसिद्धिं विधत्ते मार्गमध्येऽभयं चाऽऽशुतोषो महेशः|on setting out on a journey
+RamarakshaStotram|bhaya|*|verse|न द्रष्टुमपि शक्तास्ते रक्षितं रामनामभिः|
+ShivarakshaStotram|bhaya|*|verse|दूरादाशु पलायन्ते शिवनामाभिरक्षणाम्|evil spirits
+VenkateshaAshtakam|bhaya|*|verse|राजद्वारे पठेद् घोरे सङ्ग्रामे रिपुसङ्कटे|
+SankashtaNashanaStotram|bhaya|*|verse|स कदाचिन्न सङ्कष्टैः पीड्यते कृपया हरेः|
+ApaduddharanaStotram|bhaya|*|custom||the name; for distress of every kind
+DurgaChandraKalaStuti|bhaya|*|verse|सन्ध्ययोरनुसन्धेया सर्वापद्विनिवृत्तये|at both sandhyās, in bad times and places
+DurgaStotram|bhaya|*|verse|श्रुत्वा स्तोत्रं मासमेकं बन्धनान्मुच्यते ध्रुवम्|captivity: heard for a month; also fire, robbers, beasts
+YudhishthiraKrtaDurgaStotram|bhaya|*|verse|प्रवासे नगरे वाऽपि सङ्ग्रामे शत्रुसङ्कटे|travel, forests, sea, mountains
+ArjunaKrtaDurgaStuti|bhaya||verse|यक्षरक्षःपिशाचेभ्यो न भयं विद्यते सदा|
+ParashuramaKrtaDurgaStotram|bhaya||verse|राजद्वारे श्मशाने च कारागारे च बन्धने|
+AdityaHrdayam|bhaya||verse|कीर्तयन् पुरुषः कश्चिन्नावसीदति राघव|in danger, hardship, wilderness
+AdityaHrdayam(Bhavishyottara)|bhaya||verse|न तं व्यालाः प्रबाधन्ते न व्याधिभ्यो भयं भवेत्|
+SuryaSahasranamaStotram|bhaya||verse|नृपाग्नितस्करभयं व्याधितो न भयं भवेत्|bad dreams, captivity also
+KarttikeyaAshtottaraShatanamaStotram|bhaya||verse|दुःस्वप्नं न च पश्येत्स बद्धो मुच्येत बन्धनात्|
+SubrahmanyaShodashaNamaStotram|bhaya||verse|विवाहे दुर्गमे मार्गे दुर्जये च तथैव च|on a hard road
+HanumanChalisa|bhaya|*|verse|भूत पिशाच निकट नहिं आवै|captivity: a hundred recitations
+RamaStava|bhaya||verse|भूतवेतालकृत्याभिर्ग्रहैश्चापि न बाध्यते|
+RamaDwadashaNamaStotram|bhaya||verse|अरण्ये चैव सङ्ग्रामे अग्नौ भयनिवारणम्|
+MunikrtaRamaStotram|bhaya||verse|प्रयाणकाले पठतो न भीतिरुपजायते|on setting out
+SaraswatiStotram(Agastya)|bhaya||verse|चोरव्याघ्रभयं नास्ति पठतां शृण्वतामपि|
+NavagrahaStotram|bhaya||verse|नरनारीनृपाणां च भवेद् दुःस्वप्ननाशनम्|bad dreams
+KartaviryarjunaStotram|bhaya||verse|चोरादि-दुष्टभय-नाशम् इष्टदं तं|thieves
+VakratundaMahaganapatiSahasranamaStotram|bhaya||verse|शाकिनीडाकिनीरक्षोयक्षग्रहभयापहम्|
+VishnuSahasranamaStotram|bhaya||verse|दुर्गाण्यतितरत्याशु पुरुषः पुरुषोत्तमम्|
+NavagrahaStotram|graha|*|verse|ग्रहनक्षत्रजाः पीडास्तस्कराग्निसमुद्भवाः|
+NavagrahaPidaharaStotram|graha|*|prayer|आरोग्यं प्रददातु नो दिनकरश्चन्द्रो यशो निर्मलं|
+AdityaAshtottaraShatanamaStotram|graha|*|verse|पीडाशान्तिर्भवेत् तस्य ग्रहाणां च विशेषतः|Sun; on Sundays
+ChandraAshtavimshatiNamaStotram|graha|*|verse|ग्रहादीनां च सर्वेषां भवेच्चन्द्रबलं सदा|Moon; on Mondays
+AngarakaStotram|graha|*|verse|सर्वा नश्यति पीडा च तस्य ग्रहकृता ध्रुवम्|Mars; worship on Tuesdays
+BudhaPanchavimshatiNamaStotram|graha|*|verse|स्मृत्वा बुधं सदा तस्य पीडा सर्वा विनश्यति|Mercury; on Wednesdays
+BrihaspatiStotram|graha|*|verse|ब्राह्मणान् भोजयित्वा च पीडाशान्तिर्भवेद् गुरोः|Jupiter; worship on Thursdays
+ShukraChaturvimshatiNamaStotram|graha|*|verse|विषमस्थोऽपि भगवान् तुष्टः स्यान्नात्र संशयः|Venus
+ShanaishcharaAshtakam(Dasharatha)|graha|*|verse|शनैश्चरकृता पीडा न कदाचिद् भविष्यति|Saturn; on rising
+RahuPanchavimshatiNamaStotram|graha|*|verse|यः पठेन्महती पीडा तस्य नश्यति केवलम्|Rāhu
+KetuPanchavimshatiNamaStotram|graha|*|verse|तस्य नश्यति बाधा च सर्वा केतुप्रसादतः|Ketu
+SuryaGrahanaPidapariharaShlokam|graha|*|prayer|मज्जन्म-ऋक्षे मम राशि-संस्थे अर्कोऽपरागं शमयन्तु सर्वे|solar eclipse in one's own nakṣatra or rāśi
+ChandraGrahanaPidapariharaShlokam|graha|*|prayer|मज्जन्म-ऋक्षे मम राशि-संस्थे सोमोऽपरागं शमयन्तु सर्वे|lunar eclipse in one's own nakṣatra or rāśi
+RamaAshtottaraShatanamaStotram|graha||verse|अनुग्रहं ग्रहा यान्ति शान्तिमायान्त्युपद्रवाः|
+KalidoshanivaranaStotram|graha||verse|ऋतुपर्णस्य राजर्षेः कीर्तनं कलिनाशनम्|the ill of Kali, not of a planet
+VigneshwaraPrarthana|vighna|*|verse|सङ्ग्रामे सर्वकार्येषु विघ्नस्तस्य न जायते|study, wedding, entering, setting out
+Ganashtakam|vighna|*|verse|सिद्‌ध्यन्ति सर्वकार्याणि विद्यावान् धनवान् भवेत्|
+GanapatiGakaraAshtottaraShatanamaStotram|vighna|*|verse|यं यं कामयते कामं तं तं शीघ्रं प्रयच्छति|with dūrvā for twenty-one days
+GakaradiGanapatiSahasranamaStotram|vighna|*|verse|वाञ्छितं समवाप्नोति नात्र कार्या विचारणा|
+HanumatPancharatnam|vighna|*|prayer|रामदूत कृपसिन्धो मत्कार्यं साधय प्रभो|the verse असाध्यसाधक, for a hard task
+HanumanChalisa|vighna||verse|दुर्गम काज जगत के जेते|
+RamaStava|vighna||verse|निर्विघ्नं सर्वकार्येषु सर्वारम्भेषु वै नृणाम्|
+NavagrahaStotram|vighna||verse|दिवा वा यदि वा रात्रौ विघ्नशान्तिर्भविष्यति|
+YudhishthiraKrtaDurgaStotram|vighna||verse|तस्य सर्वाणि कार्याणि सिद्धिं यास्यन्ति पाण्डवाः|
+KarttikeyaAshtottaraShatanamaStotram|vighna||verse|विघ्नकारीणि तद्गेहे यत्रैवं संस्तुवन्ति माम्|
+SuryaryaStotram|vighna||verse|सिद्धिः सकलकार्याणां गाथेयं संसृता रवेः|
+SvadhaStotram|pitr|*|verse|श्राद्धकाले स्वधास्तोत्रं यः शृणोति समाहितः|heard at the śrāddha
+ShaktiAshtottaraShatadivyasthaniyaNamaStotram|pitr||verse|गोदाने श्राद्धकाले वा अहन्यहनि वा पुनः|recited at a śrāddha
+GangaStuti|pitr|*|verse|त्रयस्त्रिंशच्छतं पूर्वान् पितॄनथ पितामहान्|by worship of Gaṅgā with the mantra that follows
+Yamashtakam|anta|*|verse|यमात् तस्य भयं नास्ति सर्वपापात् प्रमुच्यते|no fear of Yama; on rising
+YamabhayanivaranaStotram|anta|*|prayer|कृतताडन परिपीडन मरणागमसमये|
+SubrahmanyaBhujangam|anta||prayer|प्रयाणोन्मुखे मय्यनाथे तदानीं|
+KausalyakrtaRamaStotram|anta|*|verse|स याति मम सारूप्यं मरणे मत्स्मृतिं लभेत्|remembrance of Rāma at death
+JatayukrtaRamaStotram|anta|*|verse|स याति मम सारूप्यं मरणे मत्स्मृतिं लभेत्|remembrance of Rāma at death
+ParashuramakrtaRamaStotram|anta||verse|त्वद्भक्तिस्तस्य विज्ञानं भूयादन्ते स्मृतिस्तव|remembrance of Rāma at death
+KrishnaAshtottaraShatanamaStotram|anta||verse|अन्ते कृष्णस्मरणदं भवतापत्रयापहम्|remembrance of Kṛṣṇa at death
+KrishnaNamaMahatmyam|anta||verse|प्रेतत्वं सोऽपि नाऽऽप्नोति अन्ते श्रीकृष्णकीर्तनात्|
+HariharaAshtottaraShatanamaStotram|anta||verse|कुर्यादिमांस्रजमहो स यमं न पश्येत्|
+BhishmaStuti|anta||story||Bhīṣma's last words
+VenkateshaAshtakam|papa||verse|त्रिकाले यः पठेन्नित्यं पापं तस्य न विद्यते|
+VenkateshaDwadashaNamaStotram|papa||verse|सर्वपापविनिर्मुक्तो विष्णोः सायुज्यमाप्नुयात्|
+AhalyakrtaRamaStotram|papa||verse|स मुच्यतेऽखिलैः पापैः परं ब्रह्माधिगच्छति|
+RamaStavarajaStotram|papa|*|verse|सर्वैः प्रमुच्यते पापैः कल्पायुतशतोद्भवैः|
+RamaAshtottaraShatanamaStotram|papa||verse|स सर्वैर्मुच्यते पापैः कल्पकोटिशतोद्भवैः|
+GayatriRamayanam|papa||verse|त्रिसन्ध्यं यः पठेन्नित्यं सर्वपापैः प्रमुच्यते|
+SankshepaRamayanam|papa||verse|यः पठेद् रामचरितं सर्वपापैः प्रमुच्यते|
+RamaHrdayam|papa||verse|ब्रह्महत्यादिपापानि बहुजन्मार्जितान्यपि|
+Krishnashtakam3|papa|*|verse|कोटिजन्मकृतं पापं स्मरणेन विनश्यति|on rising
+KrishnaNamaMahatmyam|papa|*|verse|युक्तो यदि महापापैरगम्यागमनादिभिः|
+DvadashaJyotirlingaStotram|papa|*|verse|सप्तजन्मकृतं पापं स्मरणेन विनश्यति|evening and morning
+Bilvashtakam|papa||verse|सर्वपापविनिर्मुक्तः शिवलोकमवाप्नुयात्|before Śiva
+ShivaMahimnaStotram|papa||verse|सर्वपापविनिर्मुक्तः शिवलोके महीयते|
+ShivaparadhaKshamapanaStotram|papa|*|prayer|क्षन्तव्यो मेऽपराधः शिव शिव शिव भो श्री-महादेव शम्भो|forgiveness
+KshamaPrarthana|papa|*|prayer|विहितमविहितं वा सर्वमेतत् क्षमस्व|forgiveness, at the end of worship
+GayatriStotram|papa||verse|महापापप्रशमनं महासिद्धिविदायकम्|
+SubrahmanyaAshtakam|papa||verse|कोटिजन्मकृतं पापं तत्क्षणादेव नश्यति|on rising
+SuryaMandalaStotram|papa||verse|सर्वपापविशुद्धात्मा सूर्यलोके महीयते|
+SuryaStavaraja|papa||verse|स्तौति मां प्रणतो भूत्वा सर्वपापैः प्रमुच्यते|
+AdityaHrdayam(Bhavishyottara)|papa||verse|पातकानि च सर्वाणि दहत्येव न संशयः|
+GangaStuti|papa|*|verse|दशपापहरा यस्मात् तस्माद् दशहरा स्मृता|the ten sins; Daśaharā
+Gangashtakam|papa|*|verse|सर्वपापविनिर्मुक्तो विष्णुलोकं स गच्छति|
+GangaAshtottaraShatanamaStotram|papa||verse|तस्य पापानि नश्यन्ति ब्रह्महत्यादिकान्यपि|
+KaveriPrarthana|papa||prayer|सर्वपापक्षयकरे मम पापं विनाशय|while bathing
+Yamashtakam|papa||verse|यमात् तस्य भयं नास्ति सर्वपापात् प्रमुच्यते|
+SvadhaStotram|papa||verse|मुच्यते सर्वपापेभ्यो वाजपेयफलं लभेत्|
+NityaShloka|papa||verse|पञ्चकं ना स्मरेन्नित्यं महापातकनाशनम्|the five kanyās
+ShaktiAshtottaraShatadivyasthaniyaNamaStotram|papa||verse|यः पठेच्छृणुयाद् वाऽपि सर्वपापैः प्रमुच्यते|
+SugrivakrtaRamaStotram|papa||verse|स ब्रह्महा सुरापो वा मुच्यते सर्वपातकैः|by the name of Rāma
+RamaGita|papa||verse|स मुच्यते पातकराशिभिः क्षणात्|
+ParabrahmaPratahSmaranam|moksha|*|verse|प्रातःकाले पठेद् यस्तु स गच्छेत् परमं पदम्|in the morning
+VishnuBhujangaprayataStotram|moksha|*|verse|समाश्रित्य योगं व्रजत्यच्युतं त्वाम्|
+LakshmiNrisimhaKarunarasaStotram|moksha|*|verse|ते यान्ति तत्-पद-सरोजमखण्ड-रूपम्|
+VenkateshaKaravalambaStotram|moksha||verse|ते प्राप्नुवन्ति परमां पदवीं मुरारेः|
+VenkateshaDwadashaNamaStotram|moksha||verse|सर्वपापविनिर्मुक्तो विष्णोः सायुज्यमाप्नुयात्|
+Ranganathashtakam|moksha||verse|रङ्गिसायुज्यमाप्नुयात्|on rising
+VishnuAshtottaraShatadivyasthaniyaNamaStotram|moksha|*|verse|स विधूयातिसंसारबन्धं याति हरेः पदम्|
+Govindashtakam|moksha|*|verse|गोविन्दं परमानन्दामृतम् अन्तःस्थं स तमभ्येति|
+Krishnashtakam2|moksha|*|verse|भवेत् स नन्दनन्दने भवे भवे सुभक्तिमान्|bhakti
+Achyutashtakam|moksha||verse|तस्य वश्यो हरिर्जायते सत्वरम्|bhakti
+HanumatPancharatnam|moksha||verse|चिरमिह निखिलान् भोगान् भुक्त्वा श्रीराम-भक्तिभाग् भवति|bhakti
+RamaHrdayam|moksha|*|verse|यः पठेत् सततं भक्त्या स मुक्तो नात्र संशयः|
+RamaGita|moksha|*|verse|मद्रूपमेति यदि मद्वचनेषु भक्तिः|
+KausalyakrtaRamaStotram|moksha||verse|स याति मम सारूप्यं मरणे मत्स्मृतिं लभेत्|
+JatayukrtaRamaStotram|moksha||verse|स याति मम सारूप्यं मरणे मत्स्मृतिं लभेत्|
+KabandhakrtaRamaStotram|moksha|*|verse|मां यान्ति नित्यानुभवानुमेयम्|
+VibhishanakrtaRamaStotram|moksha|*|verse|मत्प्रीतये ममाभीष्टं सारूप्यं समवाप्नुयात्|
+ParashuramakrtaRamaStotram|moksha||verse|त्वद्भक्तिस्तस्य विज्ञानं भूयादन्ते स्मृतिस्तव|bhakti
+ShivakrtaRamaStuti|moksha||verse|भवत्पदं यान्तु भवत्प्रसादात्|
+AhalyakrtaRamaStotram|moksha||verse|ध्यायन् मुक्तिमुपैति किं पुनरसौ स्वाचारयुक्तो नरः|
+SitaRamaStotram|moksha||verse|कृतं हनुमता पुण्यं स्तोत्रं सद्यो विमुक्ति-दम्|
+Ramashtakam|moksha||verse|सम्प्राप्य देहविलये लभते च मोक्षम्|
+Lingashtakam|moksha||verse|शिवलोकमवाप्नोति शिवेन सह मोदते|before Śiva
+ShivaPanchaksharaStotram|moksha||verse|शिवलोकमवाप्नोति शिवेन सह मोदते|before Śiva
+VishvanathashtakamVyasa|moksha||verse|शिवलोकमवाप्नोति शिवेन सह मोदते|before Śiva
+Bilvashtakam|moksha||verse|सर्वपापविनिर्मुक्तः शिवलोकमवाप्नुयात्|before Śiva
+ShivaPratahSmaranaStotram|moksha|*|verse|हित्वा पदं यान्ति तदेव शम्भोः|in the morning
+CharanashringarahitaNatarajaStotram|moksha|*|verse|स गच्छति परं न तु जनुर्जलनिधिं परमदुःखजनकं दुरितदम्|daily
+MrityunjayaManasaPuja|moksha||verse|प्रयाति श्रीमृत्युञ्जयपदमनेकाद्भुतपदम्|
+Dakshinamurtyashtakam|moksha|*|verse|सर्वात्मत्वमहाविभूतिसहितं स्यादीश्वरत्वं स्वतः|
+DakshinamurtiStotram(VrishabhaDevaKrtam)|moksha||verse|व्रजति चिरं ज्ञानवान् शम्भुलोकम्|
+Gurvashtakam|moksha|*|verse|लभेद् वाञ्छितार्थं पदं ब्रह्मसंज्ञं|
+ShivaSahasranamaStotram|moksha|*|verse|या गतिः साङ्ख्ययोगानां व्रजन्त्येतां गतिं तदा|
+ShivaSahasranamaStotram-VishnuKrtam|moksha||verse|जपेन्नाम्नां सहस्रं च स याति परमां गतिम्|
+MukaSarah|moksha||verse|आरोहत्यपवर्ग-सौध-वलभीमानन्द-वीची-मयीम्|
+KamakshiMahatmyam|moksha||verse|कोटिवर्णफलेनैव मुक्तिलोकं स गच्छति|
+SubrahmanyaPancharatnam|moksha||verse|अन्ते स गच्छति मुदा गुहसाम्यमेव|
+SubrahmanyaAshtakam|moksha||verse|ते सर्वे मुक्तिमायान्ति सुब्रह्मण्यप्रसादतः|
+SubrahmanyaBhujangam|moksha||verse|लभेत् स्कन्दसायुज्यमन्ते नरः सः|
+Narmadashtakam|moksha||verse|पुनर्भवा नरा न वै विलोकयन्ति रौरवम्|at the three times of day
+TriveniStotram|moksha||verse|तस्य वेणी प्रसन्ना स्याद् विष्णुलोकं स गच्छति|in the morning
+GangaStotram|moksha||verse|येषां हृदये गङ्गाभक्तिस्तेषां भवति सदा सुखमुक्तिः|
+GangaAshtottaraShatanamaStotram|moksha||verse|सोऽन्ते गङ्गामनुप्राप्य प्रयाति परमं पदम्|
+NityaShloka|moksha||verse|लभते सुतरां भक्तिम् अन्ते विष्णुपदं लभेत्|the sixteen names of Tulasī
+SitaAshtottaraShatanamaStotram|moksha||verse|स्तोत्राणामुत्तमं चेदं भुक्तिमुक्तिप्रदं नृणाम्|
