@@ -41,7 +41,7 @@ COLOPHON = [('ध्यात्मरामायणे', 'अध्यात�
     ('मत्स्यपुराणे', 'मत्स्यपुराणम्'), ('मात्स्ये', 'मत्स्यपुराणम्'), ('लिङ्गपुराणे', 'लिङ्गपुराणम्'), ('शिवपुराणे', 'शिवपुराणम्'), ('नारदपुराणे', 'नारदपुराणम्'), ('नारदीय', 'नारदपुराणम्'), ('गरुडपुराणे', 'गरुडपुराणम्'),
     ('मार्कण्डेयपुराणे', 'मार्कण्डेयपुराणम्'), ('साम्बपुराणे', 'साम्बपुराणम्'), ('रुद्रयामले', 'रुद्रयामलम्'), ('शिवरहस्ये', 'शिवरहस्यम्')]
 # the names a listener would look for; speakers inside a purana are in the title already
-AUTHOR = {'Bilvamangala': 'बिल्वमङ्गलः', 'Jayadeva': 'जयदेवः', 'Vedanta Deshika': 'वेदान्तदेशिकः', 'Varavaramuni': 'वरवरमुनिः', 'Prithivipati Suri': 'पृथिवीपतिसूरिः',
+AUTHOR = {'Prativadibhayankaram Annan': 'प्रतिवादिभयङ्करम् अण्णन्', 'Bilvamangala': 'बिल्वमङ्गलः', 'Jayadeva': 'जयदेवः', 'Vedanta Deshika': 'वेदान्तदेशिकः', 'Varavaramuni': 'वरवरमुनिः', 'Prithivipati Suri': 'पृथिवीपतिसूरिः',
     'Adi Shankaracharya': 'आदिशङ्कराचार्यः', 'Vallabhacharya': 'वल्लभाचार्यः', 'Ramanuja': 'रामानुजाचार्यः', 'Appayya Dikshita': 'अप्पय्यदीक्षितः', 'Patanjali': 'पतञ्जलिः', 'Pushpadanta': 'पुष्पदन्तः',
     'Kalidasa': 'कालिदासः', 'Tulasidas': 'तुलसीदासः', 'Sadashiva Brahmendra': 'सदाशिवब्रह्मेन्द्रः', 'Totakaracharya': 'तोटकाचार्यः', 'Kuresha': 'कूरेशः', 'Budha Kaushika': 'बुधकौशिकः',
     'Nrsimha Bharati': 'नृसिंहभारती', 'Anantarama Dikshita': 'अनन्तरामदीक्षितः', 'Chandrashekharendra Saraswati': 'चन्द्रशेखरेन्द्रसरस्वती', 'Bankim Chandra Chattopadhyay': 'बङ्किमचन्द्रः'}
