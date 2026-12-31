@@ -23,6 +23,10 @@ comments, and variants are `%` comments under their verse.
 | `HanumadDvadashanamaStotram.tex` | not traced; current in various sources | `stotras/hanuman/` |
 | `SnanaKaleSmaraniyaMantrah.tex` | per-verse notes (Skanda, Devībhāgavata, Garuḍa) | `stotras/dhyanam/` or a shared snāna include |
 | `agni-sahasranama/` | «अग्निसहस्रनामस्तोत्रम् अग्नि-अष्टोत्तरशतनामस्तोत्रं च», साम्बदीक्षित, Śrī Kāmakoṭi Kośasthānam, Madras, 1973 (published with the permission of Kāmakoṭi Prakāśanam) | stotras: a new `stotras/agni/`; Gaṇapati stava and aṣṭaka in `stotras/ganesha/` |
+| `vishnu/ChaturvimshatiMurtiStotram.tex` | Agni Purāṇa 48, pp. 116-117 (the Vedic Literature Collection PDF, decoded by lipi-drishti) | `stotras/vishnu/` |
+| `vishnu/PapapranashanaStotram.tex` | Agni Purāṇa 172, pp. 435-437 (the same; parallels in the Viṣṇu- and Garuḍa-purāṇas) | `stotras/vishnu/` |
+| `vishnu/VishnuPanjaram.tex` | Agni Purāṇa 269, pp. 671-672 (the same) | `stotras/vishnu/` |
+| `shiva/VasishthaKrtaLingaStotram.tex` | Agni Purāṇa 217, pp. 515-516 (the same) | `stotras/shiva/` |
 
 `agni-sahasranama/` also holds:
 - `transcription/`: the page-by-page transcription of the scans, which is the reference for proofreading.
