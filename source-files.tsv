@@ -1,4 +1,4 @@
-files	source
+files	source	kanda
 stotras/big/Gangavataranam.tex	ValmikiRamayanam-GitaPress
 stotras/big/KacchitSarga.tex	ValmikiRamayanam-GitaPress
 stotras/big/RamaPattabhisheka.tex	ValmikiRamayanam-GitaPress
@@ -33,3 +33,21 @@ stotras/vishnu/KashyapakrtaVishnuStuti.tex	ValmikiRamayanam-GitaPress
 drafts/krishna/KuntiStuti.tex	-
 stotras/dhyanam/MahabharataDhyanam.tex	-
 drafts/krishna/GajendraMoksha.tex	-
+stotras/adhyatma-ramayana-stotras/AgastyakrtaRamaStuti.tex	AdhyatmaRamayanam	3
+stotras/adhyatma-ramayana-stotras/BharadwajakrtaRamaStuti.tex	AdhyatmaRamayanam	6
+stotras/adhyatma-ramayana-stotras/DevaStuti.tex	AdhyatmaRamayanam	6
+stotras/adhyatma-ramayana-stotras/JanakakrtaRamaStuti.tex	AdhyatmaRamayanam	1
+stotras/adhyatma-ramayana-stotras/JatayukrtaRamaStotram.tex	AdhyatmaRamayanam	3
+stotras/adhyatma-ramayana-stotras/KabandhakrtaRamaStotram.tex	AdhyatmaRamayanam	3
+stotras/adhyatma-ramayana-stotras/KausalyakrtaRamaStotram.tex	AdhyatmaRamayanam	1
+stotras/adhyatma-ramayana-stotras/NaradaStuti.tex	AdhyatmaRamayanam	6
+stotras/adhyatma-ramayana-stotras/NavavidhabhaktiVarnanam.tex	AdhyatmaRamayanam	3
+stotras/adhyatma-ramayana-stotras/ParashuramakrtaRamaStotram.tex	AdhyatmaRamayanam	1
+stotras/adhyatma-ramayana-stotras/RamaGita.tex	AdhyatmaRamayanam	7
+stotras/adhyatma-ramayana-stotras/RamaHrdayam.tex	AdhyatmaRamayanam	1
+stotras/adhyatma-ramayana-stotras/ShivakrtaRamaStuti.tex	AdhyatmaRamayanam	6
+stotras/adhyatma-ramayana-stotras/SugrivakrtaRamaStotram.tex	AdhyatmaRamayanam	4
+stotras/adhyatma-ramayana-stotras/SutikshnakrtaRamaStotram.tex	AdhyatmaRamayanam	3
+stotras/adhyatma-ramayana-stotras/VibhishanakrtaRamaStotram.tex	AdhyatmaRamayanam	6
+stotras/adhyatma-ramayana-stotras/ViradhakrtaRamaStotram.tex	AdhyatmaRamayanam	3
+stotras/rama/AhalyakrtaRamaStotram.tex	AdhyatmaRamayanam	1

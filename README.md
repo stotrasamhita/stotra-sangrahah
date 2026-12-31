@@ -142,6 +142,6 @@ The indices by use come from three tables, one row per stotra and heading with t
 The daily verses in `NityaShloka.tex` are indexed one by one, under नित्यस्मरणानि.
 `--report` lists what it worked out itself, and where the recorded metre and the scanned one differ. `scripts/chandas.py FILE` scans one stotra.
 
-## Verses of the Vālmīki Rāmāyaṇa
+## Verses of the Vālmīki and Adhyātma Rāmāyaṇas
 
-The numbered verses (`%5-13-59`, or a printed number) come from [ValmikiRamayanam-GitaPress](https://github.com/stotrasamhita/ValmikiRamayanam-GitaPress). **Correct them there, not here:** once a day `sync_verses.py` of [itihaasa-styles](https://github.com/stotrasamhita/itihaasa-styles) copies the verses that have changed and pushes them to this repository. `source-files.tsv` lists the files this applies to (add a new one there), `source-exceptions.tsv` the verses that differ on purpose. Ādityahṛdayam and Brahmakṛta-Rāmastava follow the recited text and are left out; the readings of the edition are in their footnotes.
+The numbered verses (`%5-13-59`, `%1-44`, or a printed number) come from [ValmikiRamayanam-GitaPress](https://github.com/stotrasamhita/ValmikiRamayanam-GitaPress) and [AdhyatmaRamayanam](https://github.com/stotrasamhita/AdhyatmaRamayanam). **Correct them there, not here:** once a day `sync_verses.py` of [itihaasa-styles](https://github.com/stotrasamhita/itihaasa-styles) copies the verses that have changed and pushes them to this repository. `source-files.tsv` lists the files this applies to (add a new one there), `source-exceptions.tsv` the verses that differ on purpose. Ādityahṛdayam and Brahmakṛta-Rāmastava follow the recited text and are left out; the readings of the edition are in their footnotes.
