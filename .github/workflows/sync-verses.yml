@@ -1,0 +1,13 @@
+# Once a day: copy the verses that have changed in the full texts, and push them. See itihaasa-styles/sync_verses.py.
+name: Sync verses
+on:
+  schedule:
+    - cron: '31 20 * * *'   # about 2 in the morning in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    uses: stotrasamhita/itihaasa-styles/.github/workflows/sync-verses.yml@main
