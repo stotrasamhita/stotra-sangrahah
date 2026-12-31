@@ -125,8 +125,8 @@ def main():
         return
     out = ['% Written by scripts/indices.py: do not edit. Run it again after changing stotras.tex or a metadata block.']
     for e in es:
-        m = [', '.join(e['chandas'][:2]), *e['source'][:1], *e['author'][:1]]; m = [x for x in m if x]
-        if m and ':' not in e['file']: out.append('\\stotradata{%s}{%s}' % (e['file'], '\\mdot '.join(m)))
+        m = [', '.join(e['chandas'][:2]), ''.join(e['source'][:1]), ''.join(e['author'][:1])]
+        if any(m) and ':' not in e['file']: out.append('\\stotradata{%s}{\\stotraline{%s}{%s}{%s}}' % (e['file'], *m))
     open('stotra-data.tex', 'w', encoding='utf-8').write('\n'.join(out) + '\n'); out = out[:1]
     def index(title, field, order=None, least=1):
         g = collections.defaultdict(list)
@@ -138,7 +138,7 @@ def main():
             if len(g[k]) < least: continue
             out.append('\\indexgroup{%s}' % k); out.extend('\\indexentry{%s}{%s}' % (e['title'], e['file']) for e in sorted(g[k], key=lambda e: key(e['title'])))
         out.append('}')
-    index('स्तोत्रप्रकारसूची', 'kind', KIND_ORDER); index('देवतासूची', 'deity'); index('छन्दःसूची', 'chandas'); index('मूलग्रन्थसूची', 'source'); index('कर्तृसूची', 'author')
+    index('स्तोत्रप्रकारसूची', 'kind', KIND_ORDER); index('देवतासूची', 'deity'); index('छन्दःसूची', 'chandas'); index('मूलग्रन्थसूची', 'source'); index('कविसूची', 'author')
     import phala    # indices/phala.tsv, kala.tsv, kshetra.tsv: what each stotra is recited for, when, and where
     for table, note in (('phala', 'फलश्रुतौ नोक्तम्, आचारात् कथातो वा'), ('kala', 'स्तोत्रे नोक्तम्, आचारात् कथातो वा'), ('kshetra', 'स्तोत्रे नोक्तम्, आचारात् कथातो वा')):
         rows, errors = phala.load(table)

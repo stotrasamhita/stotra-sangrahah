@@ -23,6 +23,25 @@
 \renewcommand{\storyline}[4]{\par\addvspace{3pt}\noindent\hyperlink{#4}{\parbox{\linewidth}{\raggedright\fs{13.5}{18}\hangindent1em #1\hskip.5em\null{\color{gold}\leaders\hbox to .5em{\hss.\hss}\hfill}\nobreak\enspace\textcolor{accent}{\dn{#3}}}}\par}
 \newcommand{\stotracontents}{\clearpage\thispagestyle{opening}\markright{अनुक्रमणिका}\phantomsection\hypertarget{idx:book}{}\pdfbookmark[0]{अनुक्रमणिका}{toc}%
   {\centering\color{accent}\fb{29}{40}अनुक्रमणिका\par\vspace{4pt}\usebox{\kG}\par}\vspace{2mm}{\columnsep10mm\columnseprule0pt\begin{multicols}{2}\@starttoc{toc}\end{multicols}}\clearpage}
+% ---------- page head: the group on the left, the stotra on the right, over a gold line; a page without a group has only its name, in the middle
+\geometry{top=12.5mm,headheight=26pt,headsep=2.6mm}
+\fancypagestyle{run}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyhead[C]{\hyperlink{idx:\PartIndex}{\parbox{\linewidth}{\color{accent}\fs{12.5}{15}\hbox to\linewidth{\hfil\rightmark\hfil}\vskip2.5pt{\color{gold}\hrule height1.1pt}}}}\fancyfoot[C]{\foot}}
+\pagestyle{run}
+% ---------- title of a stotra: between two ornaments, with the metre, source and author (\stotradata) under it.
+% At the top of a page the line of the head stands for the upper ornament.
+\newif\ifsm@top  \let\sm@line\@empty  \definecolor{soft}{HTML}{8A6A5A}
+\newcommand{\sm@need}{\Needspace{88mm}\ifdim\pagetotal=\z@\global\sm@toptrue\else\global\sm@topfalse\fi}
+\newcommand{\sm@upper}{\ifsm@top\vspace*{3pt}\else\usebox{\kG}\par\vspace{9pt}\fi\color{accent}}
+\newcommand{\sm@label}[2]{\mbox{\textcolor{gold}{#1}\enspace#2}}
+\newcommand{\stotraline}[3]{% metre, source, author; on two lines when too long for one
+  \def\sm@a{\ifblank{#1}{}{\sm@label{छन्दः}{#1}}}\def\sm@b{\ifblank{#2}{}{\sm@label{मूलम्}{#2}}\ifboolexpr{test{\ifblank{#2}} or test{\ifblank{#3}}}{}{\mdot}\ifblank{#3}{}{\sm@label{कविः}{#3}}}%
+  \ifboolexpr{test{\ifblank{#1}} or (test{\ifblank{#2}} and test{\ifblank{#3}})}{\sm@a\sm@b}{\sbox0{\sm@a\mdot\sm@b}\ifdim\wd0>.92\linewidth\sm@a\par\sm@b\else\sm@a\mdot\sm@b\fi}\par}
+\newcommand{\sm@lower}{\ifx\sm@line\@empty\vspace{8pt}\else\vspace{2pt}{\fs{14}{20}\color{soft}\sm@line}\vspace{-3pt}\global\let\sm@line\@empty\fi\usebox{\kH}}
+\newcommand{\sm@patch}[2]{\patchcmd{\sect}{#1}{#2}{}{\PackageError{stotramahodadhi}{\string\sect\space has changed in itihaasa.sty}{}}}
+\sm@patch{\Needspace{75mm}}{\sm@need}
+\sm@patch{\ifdefempty{\Part}{}{\Part\mdot}}{\ifdefempty{\Part}{}{\Part\hfill}}
+\sm@patch{\usebox{\kG}\par\vspace{9pt}\color{accent}{\fs{15}{20}\Book\ifdefempty{\Part}{}{\mdot\Part}\par}\vspace{9pt}}{\sm@upper}
+\sm@patch{\vspace{8pt}\usebox{\kH}}{\sm@lower}
 % ---------- one stotra.  A \chapt in a stotra file is a stotra outside the groups.
 % The first title of a file is marked for the indices, and the metre, source and author are set under it (\stotrametafalse leaves them out).
 \newif\ifstotrameta \stotrametatrue
@@ -30,7 +49,7 @@
 \let\sm@file\@empty  \let\sm@sect\sect
 \let\sm@cur\@empty  \newcount\sm@n    % the titles after the first in a file are \label{f:file:2}, ...
 \renewcommand{\sect}[1]{\ifx\sm@file\@empty\sm@sect{#1}\ifx\sm@cur\@empty\else\global\advance\sm@n1 \label{f:\sm@cur:\the\sm@n}\fi\else
-  \ifstotrameta\ifcsdef{sm@m@\sm@file}{\clearmeta\letcs\sA{sm@m@\sm@file}\global\let\sA\sA\global\MetaWaitstrue}{}\fi
+  \ifstotrameta\ifcsdef{sm@m@\sm@file}{\global\letcs\sm@line{sm@m@\sm@file}}{}\fi
   \sm@sect{#1}\label{f:\sm@file}\global\let\sm@file\@empty\fi}
 \let\sm@dnsub\dnsub    % the two verses for eclipses have only a small title
 \renewcommand{\dnsub}[1]{\sm@dnsub{#1}\ifx\sm@file\@empty\else\phantomsection\label{f:\sm@file}\global\let\sm@file\@empty\fi}
