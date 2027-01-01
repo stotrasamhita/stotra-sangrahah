@@ -1,2 +1,3 @@
 AdhyatmaRamayanam d12eb7dc4a4dec43af429f14c903069a6b2de343 2026-12-31
+Bhagavatam-GitaPress 95ff8ceeb3061003bfd679fdc553354ca0069638 2026-12-31
 ValmikiRamayanam-GitaPress f774cafe5742e11ea5a9b4c735534422cf571fb0 2026-12-31
