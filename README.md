@@ -18,7 +18,7 @@ Most stotra texts were originally sourced from [sanskritdocuments.org](http://sa
 
 | Book | Master file | List of stotras | What goes in |
 |---|---|---|---|
-| `स्तोत्रसङ्ग्रहः` (revised edition) | `shloka.tex` | `stotras-sangrahah.tex` | A **closed list**, based on the third edition (December 27, 2013) with a few later favourites; about 490 pages |
+| `स्तोत्रसङ्ग्रहः` (revised edition) | `shloka.tex` | `stotras-sangrahah.tex` | A **closed list** of 152 stotras, based on the third edition (December 27, 2013) and in its order, with some later favourites; about 470 pages |
 | `स्तोत्रमहोदधिः` | `stotramahodadhi.tex` | `stotras.tex` | The large collection, with a selection from the source books below |
 
 **New stotras are added to `stotras.tex` only.** Do not add them to `stotras-sangrahah.tex`: that book is meant to stay small. Text corrections are made in the files under `stotras/`, and so reach both books.
