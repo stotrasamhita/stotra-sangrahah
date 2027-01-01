@@ -1,4 +1,4 @@
-# Once a day: copy the verses that have changed in the full texts, and push them. See itihaasa-styles/sync_verses.py.
+# Once a day: copy the verses that have changed in the full texts, and push them. See stotra-utils/sync_verses.py.
 name: Sync verses
 on:
   schedule:
@@ -10,4 +10,4 @@ permissions:
 
 jobs:
   sync:
-    uses: stotrasamhita/itihaasa-styles/.github/workflows/sync-verses.yml@main
+    uses: stotrasamhita/stotra-utils/.github/workflows/sync-verses.yml@main

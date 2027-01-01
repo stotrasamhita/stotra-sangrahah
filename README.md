@@ -35,7 +35,7 @@ The complete stutis of each source have repositories of their own; the mahodadhi
 
 ### Format variants
 
-Each book is built in several page-size variants, one `.tex`/`.pdf` pair each, since a layout that works on a phone screen doesn't work on a printed page. `स्तोत्रमहोदधिः` has print and Kindle variants under the same suffixes (`stotramahodadhi-print.tex`, `stotramahodadhi-kindle.tex`), but no 6×9. Its Kindle Scribe edition is `stotramahodadhi-itihaasa.tex`, in the ornate design of [itihaasa-styles](https://github.com/stotrasamhita/itihaasa-styles); keep that repository beside this one to build it. It takes its list from `stotras.tex`, like the other variants. The variants of `स्तोत्रसङ्ग्रहः`:
+Each book is built in several page-size variants, one `.tex`/`.pdf` pair each, since a layout that works on a phone screen doesn't work on a printed page. `स्तोत्रमहोदधिः` has print and Kindle variants under the same suffixes (`stotramahodadhi-print.tex`, `stotramahodadhi-kindle.tex`), but no 6×9. Its Kindle Scribe edition is `stotramahodadhi-itihaasa.tex`, in the ornate design of [stotra-utils](https://github.com/stotrasamhita/stotra-utils); keep that repository beside this one to build it. It takes its list from `stotras.tex`, like the other variants. The variants of `स्तोत्रसङ्ग्रहः`:
 
 | Source | Output | Trim size | Notes |
 |---|---|---|---|
@@ -71,7 +71,7 @@ To build a given edition, run XeLaTeX (ideally via `latexmk`) on the correspondi
 ```sh
 latexmk -xelatex shloka.tex          # default edition -> shloka.pdf
 latexmk -xelatex stotramahodadhi.tex # the full collection
-latexmk -xelatex stotramahodadhi-itihaasa.tex  # the same, ornate Kindle Scribe edition (needs ../itihaasa-styles)
+latexmk -xelatex stotramahodadhi-itihaasa.tex  # the same, ornate Kindle Scribe edition (needs ../stotra-utils)
 latexmk -xelatex shloka-6x9.tex      # 6x9in print edition
 latexmk -xelatex shloka-kindle.tex   # Kindle paperback edition
 ```
@@ -144,4 +144,4 @@ The daily verses in `NityaShloka.tex` are indexed one by one, under नित्
 
 ## Verses of the Vālmīki and Adhyātma Rāmāyaṇas
 
-The numbered verses (`%5-13-59`, `%1-44`, or a printed number) come from [ValmikiRamayanam-GitaPress](https://github.com/stotrasamhita/ValmikiRamayanam-GitaPress), [AdhyatmaRamayanam](https://github.com/stotrasamhita/AdhyatmaRamayanam) and [Bhagavatam-GitaPress](https://github.com/stotrasamhita/Bhagavatam-GitaPress). **Correct them there, not here:** once a day `sync_verses.py` of [itihaasa-styles](https://github.com/stotrasamhita/itihaasa-styles) copies the verses that have changed and pushes them to this repository. `source-files.tsv` lists the files this applies to (add a new one there), `source-exceptions.tsv` the verses that differ on purpose. Ādityahṛdayam and Brahmakṛta-Rāmastava follow the recited text and are left out; the readings of the edition are in their footnotes.
+The numbered verses (`%5-13-59`, `%1-44`, or a printed number) come from [ValmikiRamayanam-GitaPress](https://github.com/stotrasamhita/ValmikiRamayanam-GitaPress), [AdhyatmaRamayanam](https://github.com/stotrasamhita/AdhyatmaRamayanam) and [Bhagavatam-GitaPress](https://github.com/stotrasamhita/Bhagavatam-GitaPress). **Correct them there, not here:** once a day `sync_verses.py` of [stotra-utils](https://github.com/stotrasamhita/stotra-utils) copies the verses that have changed and pushes them to this repository. `source-files.tsv` lists the files this applies to (add a new one there), `source-exceptions.tsv` the verses that differ on purpose. Ādityahṛdayam and Brahmakṛta-Rāmastava follow the recited text and are left out; the readings of the edition are in their footnotes.
