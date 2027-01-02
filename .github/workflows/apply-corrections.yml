@@ -1,0 +1,14 @@
+# Once a day, and when "Run workflow" is pressed: put the editor's corrections from the review site
+# (https://stotrasamhita.github.io/lipi-drishti/stotrasamhita/) into the text. See stotra-utils/apply_corrections.py.
+name: Apply corrections
+on:
+  schedule:
+    - cron: '41 19 * * *'   # about 1 in the morning in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    uses: stotrasamhita/stotra-utils/.github/workflows/apply-corrections.yml@main

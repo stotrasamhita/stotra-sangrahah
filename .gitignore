@@ -103,5 +103,5 @@ _build/
 __pycache__/
 *.pyc
 
-## itihaasa-styles working copy of the file being read
+## stotra-utils working copy of the file being read
 *-tagged.tmp
