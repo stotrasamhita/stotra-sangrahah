@@ -22,7 +22,7 @@ Like the root book, several of these booklets are built in more than one page-si
 
 `rebuildPDFs.bat` at this level is a Windows batch script that rebuilds a subset of these booklets (currently `stotramanjari`'s several parts and `nityaparayanam`'s editions) by `cd`-ing into each folder and running `latexmk -xelatex <target>` there, logging to `rebuild.log`. It's a convenience script covering the booklets that are rebuilt most often, not an exhaustive build-everything target — to build any individual booklet (including ones not listed in the script), `cd` into its folder and run `latexmk -xelatex <name>.tex` (or the XeLaTeX toolchain described in the root README) directly.
 
-[`shloka-book-v3.pdf`](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/compilations/shloka-book-v3.pdf) at this level is the third edition of `स्तोत्रसङ्ग्रहः`, as compiled on December 27, 2013 (406 pages). The current revised edition is based on it; the current builds live at the repository root (`shloka*.pdf`, `stotramahodadhi*.pdf`).
+[`shloka-book-v3.pdf`](https://github.com/stotrasamhita/stotra-sangrahah/blob/master/compilations/shloka-book-v3.pdf) at this level is the third edition of `स्तोत्रसङ्ग्रहः`, as compiled on December 27, 2013 (406 pages). The current fourth edition is based on it; the current builds live at the repository root (`shloka*.pdf`, `stotramahodadhi*.pdf`).
 
 ## PDF index
 

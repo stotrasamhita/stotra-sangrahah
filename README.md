@@ -18,7 +18,7 @@ Most stotra texts were originally sourced from [sanskritdocuments.org](http://sa
 
 | Book | Master file | List of stotras | What goes in |
 |---|---|---|---|
-| `स्तोत्रसङ्ग्रहः` (revised edition) | `shloka.tex` | `stotras-sangrahah.tex` | A **closed list** of 157 stotras, based on the third edition (December 27, 2013) and in its order, with some later favourites; about 480 pages |
+| `स्तोत्रसङ्ग्रहः` (fourth edition) | `shloka.tex` | `stotras-sangrahah.tex` | A **closed list** of 157 stotras, based on the third edition (December 27, 2013) and in its order, with some later favourites; about 480 pages |
 | `स्तोत्रमहोदधिः` | `stotramahodadhi.tex` | `stotras.tex` | The large collection, with a selection from the source books below |
 
 **New stotras are added to `stotras.tex` only.** Do not add them to `stotras-sangrahah.tex`: that book is meant to stay small. Text corrections are made in the files under `stotras/`, and so reach both books.
@@ -92,7 +92,7 @@ The second edition (February 2011) added several large stotras — *Saundarya La
 
 The (revised) third edition preface is shorter, noting the addition of more stotras — *Kāmākṣī Suprabhātam*, *Dakṣiṇāmūrti Aṣṭakam*, *Santāna-gopāla Stotram*, *Dāmodarāṣṭakam*, *Āpaduddhāraṇa Dvādaśa-mukha Hanumān Stotram*, *Ranganātha Gadyam*, and enough *śatanāma* (108-name) stotras that they were moved into a section of their own — and thanks **Sāketh** again, this time by name for proofreading the *Gakārādi Gaṇapati Sahasranāma Stotram* and for encoding many of the *aṣṭottara-śatanāma* stotras.
 
-The third edition is dated December 27, 2013. The book kept growing after that, to 730 pages by December 2026. It was then split in two: `स्तोत्रसङ्ग्रहः` went back to a list close to the third edition (`preface-revised.tex`), and the full collection became `स्तोत्रमहोदधिः` (`preface-mahodadhi.tex`).
+The third edition is dated December 27, 2013. The book kept growing after that, to 730 pages by December 2026. It was then split in two: `स्तोत्रसङ्ग्रहः` went back to a list close to the third edition, as its fourth edition (`preface-revised.tex`), and the full collection became `स्तोत्रमहोदधिः` (`preface-mahodadhi.tex`).
 
 Typesetting relies heavily on XeLaTeX and the Sanskrit 2003 font, with LaTeX macros originally developed by H. L. Prasād, and early-edition encoding done with Itranslator 2003 and the Mudgala Sanskrit input method.
 
